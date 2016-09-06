@@ -26,11 +26,13 @@ Participation in the Open MPI project is both formal and informal.
   * 2nd week of July
   * 2nd week of October
 
-Each calendar year a review of all current Members will take place.  Any Member of the group not actively participating in the technical and administrative activities of the community can be moved to "inactive" status by vote of the ASC. This retains their membership status, but indicates that they will no longer be counted towards quorum in votes. Members can request a move to "inactive" status if they intend to enter into a period of inactivity. Members on inactive status may request a return to active status at any time.
+Each calendar year a review of all current Members will take place.  Any Member of the group not actively participating in the technical and administrative activities of the community can be moved to "inactive" status, or removed from membership due to prolonged inactive status, by vote of the ASC. A move to "inactive" retains membership status, but indicates that the Member will no longer be counted towards quorum in votes. Members can request a move to "inactive" status if they intend to enter into a period of inactivity. Members on inactive status may request a return to active status at any time.
+
+Individual members who subsequently join Member organizations will be absorbed into the larger organization's membership. This likewise applies to individuals who are affiliated with an existing Member organization (e.g., as a contractor), but are not direct employees of that organization. Individuals requesting membership that are affiliated with multiple Open MPI members can be granted individual Member status by vote of the ASC. This is intended to preclude undue influence in voting procedures by an organization with multiple individual members.
 
 A review is conducted of all individual contributors who have commit access in the Open MPI source code repositories to identify and remove those who are no longer active in the project.  These annual reviews occur in the 2nd week of July.
 
-All contributors (formal or informal) filing pull requests or committing to an Open MPI code repository are required to sign the contribution with the phrase "Signed-off-by: \<name\>" to indicate that they have read and understand the Contributor's Declaration (described below), and agree to its terms. Contributions not meeting this requirement will _not_ be accepted into an Open MPI code base repository.
+All contributors (formal or informal) filing pull requests or committing to an Open MPI code repository are required to sign the contribution with the phrase "Signed-off-by: \<name\> and \<either email or Github ID\>" to indicate that they have read and understand the Contributor's Declaration (described below), and agree to its terms. Contributions not meeting this requirement will _not_ be accepted into an Open MPI code base repository.
 
 
 Administrative Steering Committee (ASC)
@@ -65,7 +67,7 @@ The following roles must be assigned and agreed upon by the administrative steer
 Release Manager
 -----
 
-  * One or more Release Managers are assigned per release of the Open MPI software
+  * One or more Release Managers are assigned per release series of the Open MPI software. Coordination and scheduling of releases in the series are delegated to the Release Manager(s) by the ASC, subject to guidance regarding needs on the part of Members.
   * Document and publish the entire process (start to end), including delegation
   * For each release, lead the establishment of release criteria
   * On a weekly basis, track progress/status (bugs, performance, etc.)
@@ -87,7 +89,7 @@ Meeting Organizer
   * Solicits agenda items for weekly teleconferences
   * Chairs the meeting
 
-Technical Leadership Committees
+Technical Steering Committees
 =====
 
 The Administrative Steering Committee has the right to assemble and authorize Technical Steering Committees to perform technical functions as necessary as well as to disassemble these committees when they are no longer necessary.  These Technical Steering Committees may be general and permanent, e.g., architectural review committee, or specific and temporary, e.g., a Supercomputing organizing committee or per release technical team.
@@ -98,7 +100,7 @@ License
 Open MPI is distributed under the New BSD license, listed below.
 Note that the phrase "above copyright notice" in the license text
 refers to the current list of copyrights that appear above the
-license text in the [license file](https://github.com/jsquyres/ompi-test/blob/master//trunk/LICENSE) of the Open MPI main source code
+license text in the [license](https://github.com/open-mpi/ompi/blob/master/LICENSE) file of the Open MPI main source code
 repository.
 
 Redistribution and use in source and binary forms, with or without
@@ -116,13 +118,13 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 Contributor's Declaration
 ===
 
-Open MPI has adopted the same requirements for using the signed-off-by process as the Linux kernel. Each proposed contribution to the Open MPI code base must include the text "Signed-off-by:" followed by the contributor's name. This is a developer's certification that he or she has the right to submit the patch for inclusion into the project, and indicates agreement to the Developer's Certificate of Origin:
+Open MPI has adopted the same requirements for using the signed-off-by process as the Linux kernel. Each proposed contribution to the Open MPI code base must include the text "Signed-off-by:" followed by the contributor's name and either email address or Github ID. This is a developer's certification that he or she has the right to submit the patch for inclusion into the project, and indicates agreement to the Developer's Certificate of Origin:
 
 "By making a contribution to this project, I certify that:
 
-   * The contribution was created in whole or in part by me and I have the right to submit it under the open source license indicated in the file; or
-   * The contribution is based upon previous work that, to the best of my knowledge, is covered under an appropriate open source license and I have the right under that license to submit that work with modifications, whether created in whole or in part by me, under the same open source license (unless I am permitted to submit under a different license), as indicated in the file; or
+   * The contribution was created in whole or in part by me and I have the right to submit it under the Open MPI open source [license](https://github.com/open-mpi/ompi/blob/master/LICENSE); or
+   * The contribution is based upon previous work that, to the best of my knowledge, is covered under an appropriate open source license and I have the right under that license to submit that work with modifications, whether created in whole or in part by me, under the Open MPI open source [license](https://github.com/open-mpi/ompi/blob/master/LICENSE) (unless I am permitted to submit under a different license); or
    * The contribution was provided directly to me by some other person who certified (a), (b) or (c) and I have not modified it.
-   * I understand and agree that this project and the contribution are public and that a record of the contribution (including all personal information I submit with it, including my sign-off) is maintained indefinitely and may be redistributed consistent with this project or the open source license(s) involved."
+   * I understand and agree that this project and the contribution are public and that a record of the contribution (including all personal information I submit with it, including my sign-off) is maintained indefinitely and may be redistributed consistent with this project and the open source license(s) involved."
 
 Proposed contributions failing to include the "Signed-off-by:" certification will _not_ be accepted into any Open MPI code repository. The community reserves the right to revert any commit inadvertently made without the required certification.
