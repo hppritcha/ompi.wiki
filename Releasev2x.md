@@ -44,7 +44,7 @@ Must-have Features for 2.0.X
 Must-have Features for the 2.1 Series
 -----
 
-* PMIx 2.0 integration (Intel, MLNX) - already in master
+* PMIx 2.0 integration (Intel, MLNX) - already in master [Issue #2072](https://github.com/open-mpi/ompi/issues/2072)
 * Open SHMEM 1.3 compliance [PR #1041](https://github.com/open-mpi/ompi-release/pull/1041) and [PR #1042](https://github.com/open-mpi/ompi-release/pull/1042)
 * mpool/rcache rewrite (LANL) - already in master
 * BTL/OpenIB across different subnets [PR #1043](https://github.com/open-mpi/ompi-release/pull/1043)
