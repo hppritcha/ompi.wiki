@@ -46,18 +46,16 @@
         - `yoda` needs to be updated for BTL 3.0
         - 2.1 will not be released until `yoda` is fixed
         - Propose: Remove `yoda` from 2.1, and move to `ucx`
+        - Raises the question: _Does it make sense to keep OSHMEM in Open MPI if `yoda` is removed?_
      - [[Issue 1831|https://github.com/open-mpi/ompi/issues/1831]]
    * [[Blocker 2.1.0 issues|https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3Ablocker+milestone%3Av2.1.0]]
      - [[Issue 2072|https://github.com/open-mpi/ompi/issues/2072]]
      - [[Issue 2067|https://github.com/open-mpi/ompi/issues/2067]]
 
-* Ralph sent out proposed language for new Contributor agreement.  Need to talk to legal departments.
-   * We've always had [[by-laws on wiki|https://github.com/open-mpi/ompi/wiki/Admistrative-rules]]
-   * Folks should comment, so we don't iterate with legal too many times.
-   * Once we've finalize, we need to have an official vote.
-
-
 ### New Agenda Items:
+* New Contributor agreement
+  - https://github.com/open-mpi/ompi/wiki/Proposed-New-Bylaws
+  - [[by-laws on wiki|https://github.com/open-mpi/ompi/wiki/Admistrative-rules]]
 * [[EuroMPI 2016|http://www.eurompi2016.ed.ac.uk/]] In Edinburgh - Spet 25-28
   - [[MPI Forum|http://www.eurompi2016.ed.ac.uk/mpi-forum]]: Sept. 21-23
   - People might be traveling next week
