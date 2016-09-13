@@ -16,6 +16,7 @@
 * Ryan Grant
 * Sylvain Jeaugey
 * Todd Kordenbrock
+* Geoff Paulsen
 
 ---
 ## Agenda
@@ -35,13 +36,16 @@
      - Discussion on a few other other items
    * [[Blocker 2.0.2 issues|https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3Ablocker+milestone%3Av2.0.2]]
      - [[Issue 2075|https://github.com/open-mpi/ompi/issues/2075]]
-       - Non-issue since `SIGSEGV` is not forwarded.
+        - Non-issue since `SIGSEGV` is not forwarded.
      - [[Issue 2049|https://github.com/open-mpi/ompi/issues/2049]]
-       - Ticket updated
+        - Ticket updated
      - [[Issue 2030|https://github.com/open-mpi/ompi/issues/2030]]
         - MTT seems to be the only place to reproduce
         - Might be a debug build related issue in usage of `opal_list_remove_item`
      - [[Issue 2028|https://github.com/open-mpi/ompi/issues/2028]]
+        - `yoda` needs to be updated for BTL 3.0
+        - 2.1 will not be released until `yoda` is fixed
+        - Propose: Remove `yoda` from 2.1, and move to `ucx`
      - [[Issue 1831|https://github.com/open-mpi/ompi/issues/1831]]
    * [[Blocker 2.1.0 issues|https://github.com/open-mpi/ompi/issues?q=is%3Aopen+is%3Aissue+label%3Ablocker+milestone%3Av2.1.0]]
      - [[Issue 2072|https://github.com/open-mpi/ompi/issues/2072]]
