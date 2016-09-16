@@ -118,7 +118,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 Contributor's Declaration
 ===
 
-Open MPI has adopted requirements modeled on the signed-off-by process as described in Section 11 of the Linux kernel document on [Submitting Patches](https://www.kernel.org/doc/Documentation/SubmittingPatches). Each proposed contribution to the Open MPI code base must include the text "Signed-off-by:" followed by the contributor's name and either email address or Github ID. This is a developer's certification that he or she has the right to submit the patch for inclusion into the project, and indicates agreement to the Developer's Certificate of Origin:
+Open MPI has adopted requirements based on the signed-off-by process as described in Section 11 of the Linux kernel document on [Submitting Patches](https://www.kernel.org/doc/Documentation/SubmittingPatches). Each proposed contribution to the Open MPI code base must include the text "Signed-off-by:" followed by the contributor's name and either email address or Github ID. This is a developer's certification that he or she has the right to submit the patch for inclusion into the project, and indicates agreement to the Developer's Certificate of Origin:
 
 "By making a contribution to this project, I certify that:
 
