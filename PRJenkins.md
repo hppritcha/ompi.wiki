@@ -1,5 +1,7 @@
 ## Setting up your own Jenkins PR Builder
 
+### NOTE: AS OF SEPTEMBER 2016, THIS PAGE IS A BIT STALE; WE NO LONGER HAVE AN `ompi-release` REPO. THIS PAGE NEEDS TO BE UPDATED.
+
  * Interested in registering a Jenkins slave node with the [Open MPI community Jenkins](https://jenkins.open-mpi.org/)? Then contact us on the devel list.
  * Are you behind a firewall? See [[these instructions|PRJenkinsSetupFirewall]] for one solution.
 
