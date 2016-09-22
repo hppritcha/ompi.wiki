@@ -44,15 +44,15 @@ Must-have Features for 2.0.X
 Must-have Features for the 2.1 Series
 -----
 
-* PMIx 2.0 integration (Intel, MLNX) - already in master [Issue #2072](https://github.com/open-mpi/ompi/issues/2072)
-* Open SHMEM 1.3 compliance [PR #1041](https://github.com/open-mpi/ompi-release/pull/1041) and [PR #1042](https://github.com/open-mpi/ompi-release/pull/1042)
+* PMIx 2.0 integration (Intel, MLNX) - partially in master [Issue #2072](https://github.com/open-mpi/ompi/issues/2072).  Will require porting to the v2.x branch.
+* Open SHMEM 1.3 compliance [issue #2109 tracking multiple PRs](https://github.com/open-mpi/ompi/issues/2109)
 * mpool/rcache rewrite (LANL) - already in master
-* BTL/OpenIB across different subnets [PR #1043](https://github.com/open-mpi/ompi-release/pull/1043)
 * HCOLL datatypes - already in master
-* usNIC BTL thread safety [PR #1326](https://github.com/open-mpi/ompi-release/pull/1326) and libfabric 1.4 support
-* Lustre performance [PR #987](https://github.com/open-mpi/ompi-release/pull/987)
-* Better CMA support detection [PR #1306] (https://github.com/open-mpi/ompi-release/pull/1306)
-* mpirun command line options ehancements [PR #1317](https://github.com/open-mpi/ompi-release/pull/1317)
+* Better CMA support detection / make CMA the default in vader [PR #1306] (https://github.com/open-mpi/ompi-release/pull/1306)
+* <del> BTL/OpenIB across different subnets [PR #1043](https://github.com/open-mpi/ompi-release/pull/1043)</del>
+* <del> usNIC BTL thread safety [PR #1326](https://github.com/open-mpi/ompi-release/pull/1326) and libfabric 1.4 support</del>
+* <del> Lustre performance [PR #987](https://github.com/open-mpi/ompi-release/pull/987)</del>
+* <del>mpirun command line options ehancements [PR #1317](https://github.com/open-mpi/ompi-release/pull/1317)</del>
 * <del> pending PRs (Nathan's free list work) (DONE) </del>
 * <del>Multi-rail performance in OB1?  What happened? (WONT FIX)</del>
 * <del>Support for thread-based asynchronous progress for BTLs (DONE) </del>
