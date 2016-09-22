@@ -29,11 +29,6 @@ Sub-projects:
  * [Hwloc devel:](http://www.open-mpi.org/mailman/listinfo.cgi/hwloc-devel) For developer discussions about Hwloc
  * [Hwloc commits:](http://www.open-mpi.org/mailman/listinfo.cgi/hwloc-svn) Mail is sent to this list for every push to Github.
 
- * [PMIx announcements:](http://www.open-mpi.org/mailman/listinfo.cgi/pmix-announce) For announcements of new releases of the PMIx library
- * [PMIx users:](http://www.open-mpi.org/mailman/listinfo.cgi/pmix-users) For user-level questions / discussions about PMIx
- * [PMIx devel:](http://www.open-mpi.org/mailman/listinfo.cgi/pmix-devel) For developer discussions about PMIx
- * [PMIx commits:](http://www.open-mpi.org/mailman/listinfo.cgi/pmix-svn) Mail is sent to this list for every push to Github.
-
 Private lists
 =====
 
