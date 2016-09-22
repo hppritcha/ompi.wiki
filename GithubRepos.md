@@ -3,6 +3,8 @@ Open MPI Git repositories
 
 As of September 2014, Github does not support fine-grained directory-based ACLs inside Git repositories.
 
+### NOTE: AS OF SEPTEMBER 2016, THIS PAGE IS A BIT STALE; WE NO LONGER HAVE AN `ompi-release` REPO. THIS PAGE NEEDS TO BE UPDATED.
+
 As such, to continue Open MPI's long tradition of only allowing Release Managers and Gatekeepers to write to release branches, Open MPI has two Git repositories:
 
 1. https://github.com/open-mpi/ompi This is the main repository for active development.  Active Open MPI developers have push access to this repository.  There is only ***one*** branch in this repository: `master`.
