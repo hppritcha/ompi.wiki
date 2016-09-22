@@ -308,6 +308,8 @@ Fixing a Bug In Both `master` and `v1.8`
 
 ***A.K.A.*** Fixing a bug in master and then submitting a pull request to get it over to the appropriate release branch.
 
+### NOTE: THIS SECTION IS A BIT STALE; WE NO LONGER HAVE AN `ompi-release` REPO. THIS SECTION NEEDS TO BE UPDATED.
+
 In general, the sequence of steps are:
 
 1. Start by performing the steps in the previous subsection to fix the bug on `master`.
