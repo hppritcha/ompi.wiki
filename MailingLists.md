@@ -10,7 +10,6 @@ The public lists are open to all, but every list requires a subscription in orde
  * [Development discussions:](http://www.open-mpi.org/mailman/listinfo.cgi/devel) For developer discussions about Open MPI
  * [Commits:](http://www.open-mpi.org/mailman/listinfo.cgi/ompi-commites) Mail is sent to this list for every push to Github in the following repositories:
     * [ompi](https://github.com/open-mpi/ompi)
-    * [ompi-release](https://github.com/open-mpi/ompi-release)
     * [ompi-tests](https://github.com/open-mpi/ompi-tests)
     * [ompi-www](https://github.com/open-mpi/ompi-www)
     * [ompi-docs](https://github.com/open-mpi/ompi-docs)
