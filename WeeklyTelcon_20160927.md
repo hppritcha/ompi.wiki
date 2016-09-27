@@ -32,9 +32,7 @@
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.2]]
    * 2.0.2 in preparation
      - All just bugfixes, no time table yet.
-     - Will create branch 2.0.x
-     - Looks like PRs are non-controversial, just waiting for reviews.
-     - 2.x branch will see the 2.1.0 PRs merged in once the 2.0.x branch is created
+     - just progressing.
    * 2.1.0
      - Sept 30th deadline
      - Was hoping to get 2.1.0 PRs in, before we merge GIT repos.
@@ -89,6 +87,10 @@
       * Could package UCX along side with other transports and let the market decide.
       * Want to continue this discussion about OSHMEM importance included with Open MPI project.
    * We need to have an important discussion about future of MPI / OSHMEM.
+
+* Discussion on Giles onexit [[PR2121|https://github.com/open-mpi/ompi/pull/2121]]
+   * Seems okay, not sure what the purpose of it.
+   * Need to ask Giles why he wants this.
 
 * SPI - http://www.spi-inc.org/
    * getting people to approve of these.
