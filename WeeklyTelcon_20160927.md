@@ -12,6 +12,7 @@
 * Artem Polyakov
 * Brad Benton
 * Todd Kordenbrock
+* Nathan
 
 ---
 ## Agenda
@@ -34,8 +35,27 @@
      - All just bugfixes, no time table yet.
      - just progressing.
    * 2.1.0
-     - Sept 30th deadline
+     - Sept 30th deadline for New Features.  Jeff sent email last Wed or Thursday.
+     - Mpool Rcache re-write [[PR2101|https://github.com/open-mpi/ompi/pull/2101]].  Nathan reverted all of the spot fixes, and then applied all of them.
+        - Nathan has 2 more PRs for trivial features he'd like to add.
+           - Add flag enumerator to mca base - one of the cherry-picks will be much harder if it goes in before.
+           - Been on master for many months, but many many cherry-picks, so PLEASE review.
+        - Affects every BTL, been couple of different 
+        - Goals: clear interface between mpool and rcache.  supports memkind.
+        - orthogonal to memhooks, because only affects internal allocations.
+        - confusing, because it used to be very confusing, but NOW is separating this out.  All explicit, allocations, and then separate registrations.
      - Was hoping to get 2.1.0 PRs in, before we merge GIT repos.
+     - C++ wrappers for OSHMEM - Failed Jenkins but passes by hand.  Resolve before merging.
+     - One sided
+     - -disable
+     - PMIx 2.0
+        - Ralph is out this week and maybe more.
+        - Need to move ahead, and TRY to make progress.
+        - Give feedback to Ralph that we should try to keep PRs out there for a couple of days so developers on other side of the world have time to comment.
+        - Hard deadline of Friday on PMIx PR _____.  
+        - Then will pull into ompi master.  Test. then PR it to v2.1.0.
+     - In Master can use PMIx 2.0 with external.  In Master, internal component has already upgraded to 3.0.
+     - IBM and Mellanox, along with Nathan and Howard (LLNL) will meet to discuss getting this work done quickly for OMPI 2.1.0.
    * Looked at a prototype of the merged GITHUB repo called [[ompi-all-the-branches|https://github.com/open-mpi/ompi-all-the-branches]]
      - Review mechanism is web-only.
      - Blocking on OSHMEM - needs rebasing.
