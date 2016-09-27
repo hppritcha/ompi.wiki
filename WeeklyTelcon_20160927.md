@@ -91,6 +91,8 @@
 * Discussion on Giles onexit [[PR2121|https://github.com/open-mpi/ompi/pull/2121]]
    * Seems okay, not sure what the purpose of it.
    * Need to ask Giles why he wants this.
+* Discussion on configure variable for renaming libmpi to something else.  (intended for IBM or other vendors).
+   * could so something like --with-ident-string (configure time build / vendor type option)
 
 * SPI - http://www.spi-inc.org/
    * getting people to approve of these.
