@@ -4,28 +4,29 @@
 
 ## Attendees
 * Geoff Paulsen
-* 
+* Jeff Squyres
+* Brad Benton
+* David Solt
+* Edgar Gabriel
+* Howard Pritchard
+* Josh Hursey
+* Joshua Ladd
+* Nathan Hjelm
+* Ryan Grant
+* Sylvain Jeaugey
+* Todd Kordenbrock
+
 
 ---
 ## Agenda
 ### Review 1.10
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.5]]
 * 1.10.4
-   * Nothing new.  No drivers yet. 
-
-
-### Combining of Repos from ompi-release into ompi repo.
-* milestones fields have been used in two different ways.
-   * PR against Master, what should we use milestone field for?  which release branch to target?
-   * can only set 0 or 1 milestones.
-* No other real fallout of repo combining
+   * Still Nothing new.  No one raised any issues at this time.
 
 ### Review 2.0.x
 * [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
-* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.0.2]]
-   * 2.0.2 in preparation
-     - All just bugfixes, no time table yet.
-     - just progressing.
+* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.1.0]]
    * 2.1.0
      - Sept 30th deadline for New Features.  Jeff sent email last Wed or Thursday.
      - Mpool Rcache re-write [[PR2101|https://github.com/open-mpi/ompi/pull/2101]].  Nathan reverted all of the spot fixes, and then applied all of them.
