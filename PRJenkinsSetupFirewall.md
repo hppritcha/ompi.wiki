@@ -64,6 +64,8 @@ crontab -e
         -> Default Value: https://gist.github.com
         -> Description: Initial URL for HitHub
 ```
+ * (Suggested) Additional Behaviors
+   - Wipe out repository & force clone
  * Configure the Pull Request Builder
 ```text
   -> "GitHub Pull Request Builder"
@@ -71,15 +73,17 @@ crontab -e
      -> "Advanced"
         -> Trigger phrase (replace 'ibm' with your org): .*bot:(ibm:)?retest.*
         -> Skip build phrase: .*\[skip\W+ci\].*
-        -> Crontab line: H/5 * * * *
-        -> White list: open-mpi
-        -> Build every pull request automatically without asking (Dangerous!).
+        -> Crontab line (poll every 5 min): H/5 * * * *
+        -> White list: open-mpi (your bot name)
+        -> List of organizations. Their members will be whitelisted.: open-mpi
+        -> (check) Build every pull request automatically without asking (Dangerous!).
         -> Whitelist Target Branches: master
      -> Poll SCM
-        -> Schedule: H/5 * * * *
+        -> Schedule (should match earlier crontab line): H/5 * * * *
      -> "Trigger Setup"
         -> "Update commit status during build"
            # The "Commit Status Context" is what is displayed to GitHub next to the build status.
+           # Usually seen as the "Details" link
            # So if you have multiple Jenkins jobs that run on a PR then distinguish them via
            # this string.
            Commit Status Context: YOUR-COMPANY-CI
@@ -88,7 +92,7 @@ crontab -e
            Commit Status URL: ${GISTURL}
            Commit Status Build Triggered:
            Commit Status Build Started:
-       -> "Build Status Messages"
+       -> "Build Status Messages" (optional if you want it to add a comment on failed builds)
           Build Result: Failure
           Message: "Test Failed! Some friendly string to put in the Comment field of the PR"
 ```
@@ -143,6 +147,7 @@ rm $WORKSPACE/.in-progress.txt
 source $PATH_TO_OMPI_TESTS/jenkins/bin/post-build.sh
 ```
    - "Set build status on GitHub commit"
+     - Leave "Content" blank, Select "FAILURE" in "Result on failure"
 
 
 ## Assorted notes (work in progress - not formatted correctly)
