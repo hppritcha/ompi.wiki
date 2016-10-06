@@ -15,12 +15,12 @@ If you have testing equipment behind a firewall then it can be difficult to use 
  * Setup your **(Internal)Jenkins**
  * Install the following packages on **(Internal)Jenkins**
    - [GitHub Pull Request Builder](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+pull+request+builder+plugin)
-     - This plugin monitors GitHub for pull requests, and updates the status/comments as approprate.
-   - [EnvInject] (https://github.com/jenkinsci/envinject-plugin
-   https://wiki.jenkins-ci.org/display/JENKINS/EnvInject+Plugin)
+     - This plugin monitors GitHub for pull requests, and updates the status/comments as appropriate.
+   - [EnvInject] (https://github.com/jenkinsci/envinject-plugin)
+     - https://wiki.jenkins-ci.org/display/JENKINS/EnvInject+Plugin
      - This plugin will allow us to inject variables from one part of the build into another. Necessary to pass around the *gist* ID and URL along with a few other context variables.
-   - [PostBuildScript](https://github.com/jenkinsci/postbuildscript-plugin
-   https://wiki.jenkins-ci.org/display/JENKINS/PostBuildScript+Plugin)
+   - [PostBuildScript](https://github.com/jenkinsci/postbuildscript-plugin)
+     - https://wiki.jenkins-ci.org/display/JENKINS/PostBuildScript+Plugin
      - This will allow us to push the output even if the build fails, and before GitHub is updated.
  * You will want setup a GitHub user with a *personal access token* that allows
    - `repo` access (for the pull request builder)
