@@ -47,7 +47,7 @@ $EDITOR $PATH_TO_OMPI_TESTS/jenkins/bin/config.inc
 # Setup a crontab entry for the following script
 crontab -e
 # This script removes gists older than N days (Defined in config.inc)
-0 8 * * * $PATH_TO_OMPI_TESTS/jenkins/bin/clean-history.sh
+0 8 * * * $PATH_TO_OMPI_TESTS/jenkins/bin/clean-history.sh $PATH_TO_OMPI_TESTS/jenkins/bin/config.inc
 ```
 
 ### Setting up the **(Internal)Jenkins** Job
