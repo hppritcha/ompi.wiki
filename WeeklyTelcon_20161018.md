@@ -21,8 +21,8 @@
 ## Agenda
 ### Review 1.10
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.5]]
-* 1.10.4
-   * Still Nothing new.  No one raised any issues at this time.
+* 1.10.x
+   * Still no drivers for a 1.10.5.
 
 ### Review 2.0.x
 * [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
@@ -31,8 +31,26 @@
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.1.0]]
    * 2.1.0
      - PMIx 1.2.0 stuff.  Artem has been working away.  Thinks we have final set of commits needed, and stacked up.
-        - Looking to merge tomorrow and test.
-        - Hope to have a PR on Friday (optimistically)
+        - Backward compatibility Fix (not Rosetta Feature).
+        - Error handling, Return code cleanup, job info.
+        - Since this is slipping out of October, would it be less risky for a NEWER version of PMIx?
+           - Open MPI 2.1.0, do we want to Skip PMIx 1.2.0, and go straight to PMIx 2.0.0?
+           - Open MPI want's dstore functionality, and potentially some of the APIs IBM was asking for.
+           - Depends on timing.
+           - Ralph still working on cross compatibility code (ready well before January).
+           - If trying to get Open MPI 2.1.0 in December, then intermediate PMIX 1.2.0 or PMIX 2.0.0 may be better.
+           - What is limiting factor of going to HEAD?
+           - Without Rosetta Stone, not getting additional functionality of going to PMIx HEAD.
+           - PMIX 2.0 or HEAD (3.0) Open MPI would have to change OPAL framework level, and ORTE integration. 
+               - Backend of existing APIs are stable, but new APIs to support those.
+           - If going to use PMIx 1.2, then these two don't have to change.
+           - Do we expect major perturbation after PMIx 3.0?   (Only new APIs, no changes to APIs expected).
+               - in PMIx 1.2 there were 2 APIs that CHANGEd (not just added).
+        - Cherry-picking our way to PMI-x HEAD would be a HUGE amount of work, but drop-in, might not be as much work.
+        - It's really in IBM's camp.  Ralph is working in PMIx camp, ready by thanksgiving.
+        - Josh is taking leadership for PMIx 1.2 and 2.0 streams.  How much work is it to make this ready, along with Mellanox.
+           - Josh Hursey will talk internally and then with Mellanox, and then Ralph.
+
         - ABI support IBM wants for Queries, not in 1.x
         - Will NOT change the PMIx Framework, but will update the PMIx component.
         - PMIx external should not need changes.
