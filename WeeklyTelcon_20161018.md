@@ -70,18 +70,30 @@ schedule.
       * SPI's Official notice to mailling list had some issues.  Some non-board members only finding out yesterday.
       * General population needs to know, in case they know about possible pending lawsuits against new members.
 
+* Discussion about Nightly snapshot versioning.
+   * Complicated tarball naming is confusing.
+   * Jeff proposed a nomenclature.
+   * Giles had a proposal about git describe, but concern that might add more confusion.
+   * people generally okay with Jeff's proposal, but need to ensure MTT does the right thing.
+
+* MTT - only Cisco and ____ testing v2.0.x.  Others are testing v2.x (reported as v2.0.1-...)
+   * Others please test both v2.0.x and v2.x
+
+* MTT downtime 3 hours - no downtime today, try for Friday
+   * Might need to force a DNS update afterwards
+   * Josh H will send out reminder email before and after it's moved.
+
+* OMPI BOFF is moved to Wed Night at super-computing.
+
 * New Contribution agreement / Consent agreement / Bylaws.
+   * Patent clause protection change proposal.  - Could put this language in the disclaimer signoff.
+      * either don't care or want to change this.
    * Official notice: Members will hold a formal vote in 2 weeks (Oct 25) to vote on new bylaws.
    * Comment that driver for this is no longer there, since they've become a member.
    * Comment that this new bylaw is driving towards way other open source projects are managing this.
    * Comment that 2 week notice for official votes is highly preferable.
    * Geoff Paulsen will send out notice, and ask for comments to devel mailing list.
    * Geoff Paulsen will send out voting notice to devel-core for Oct 25th vote.
-
-
-* [[EuroMPI 2016|http://www.eurompi2016.ed.ac.uk/]] In Edinburgh - Spet 25-28
-  - [[MPI Forum|http://www.eurompi2016.ed.ac.uk/mpi-forum]]: Sept. 21-23
-  - People might be traveling next week
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
