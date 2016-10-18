@@ -51,21 +51,10 @@
         - Josh is taking leadership for PMIx 1.2 and 2.0 streams.  How much work is it to make this ready, along with Mellanox.
            - Josh Hursey will talk internally and then with Mellanox, and then Ralph.
 
-        - ABI support IBM wants for Queries, not in 1.x
-        - Will NOT change the PMIx Framework, but will update the PMIx component.
-        - PMIx external should not need changes.
-        - Probably should update the Open MPI master, before we put them into the 2.x branch of Open MPI.
-     - Ralph would like to update OMPI master with PMIx master to get coverage for features that are coming in with PMIx 1.2.0.
-        - This will cause some changes for components that call PMIx, but worth it to get test coverage in master before PMIX 1.2.0 rev.
-     - Ralph would like to get Roseta stone done in next 2 weeks for super computing.
-     - PMIx dstore configure off by default for 2.1.0, but on in master now to get better testing.
-     - Schedule - looking risky for end of month.
-        - yoda work won't happen until after PMIx work is complete and in.
-        - Coming up to supercomputing
-        - Two blocker issues, that have to be done.
-        - Mellanox wants OMPI 2.1.0 out by end of month.
-        - IBM needs content, but early 2017 is possibly okay, but want to be sensitive of Mellanoxes need too.
-        - Community would like to do As soon as possible, just realizing the challenges of end of the year schedule.
+[[PR 2181|https://github.com/open-mpi/ompi/pull/2181]] - Lazy wait in 2.x - busy waiting experimenting with giving more timeslice to app / transport, rather than busy waiting.
+
+
+schedule.
      - Discussed PR2176 - Add an experimental ability to skip the RTE barriers.
         - Mellanox says UCX supports this, so it would be nice on UCX.  
            - Need to tell people this won't work if not using UCX (or network that doesn't need it)
