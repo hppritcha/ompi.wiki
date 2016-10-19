@@ -46,7 +46,7 @@ Must-have Features for the 2.1 Series
 
 * PMIx 2.0 integration (Intel, MLNX) - partially in master [Issue #2072](https://github.com/open-mpi/ompi/issues/2072).  Will require porting to the v2.x branch. (this may not happen, may use PMIx 1.2 instead)
 * <del> OpenSHMEM 1.3 compliance (MLNX) - [issue #2109 tracking multiple PRs](https://github.com/open-mpi/ompi/issues/2109) (DONE) </del>
-* mpool/rcache rewrite (LANL) - already in master
+* <del> mpool/rcache rewrite (LANL) - already in master (DONE) </del>
 * <del> HCOLL datatypes (MLNX) - already in master (DONE) </del>
 * Better CMA support detection / make CMA the default in vader (LANL) - [PR #1306] (https://github.com/open-mpi/ompi-release/pull/1306)
 * <del> BTL/OpenIB across different subnets [PR #1043](https://github.com/open-mpi/ompi-release/pull/1043) (DONE)</del>
