@@ -45,14 +45,14 @@ Must-have Features for the 2.1 Series
 -----
 
 * PMIx 2.0 integration (Intel, MLNX) - partially in master [Issue #2072](https://github.com/open-mpi/ompi/issues/2072).  Will require porting to the v2.x branch. (this may not happen, may use PMIx 1.2 instead)
-* <del> OpenSHMEM 1.3 compliance (MLNX) - [issue #2109 tracking multiple PRs](https://github.com/open-mpi/ompi/issues/2109) </del>
+* <del> OpenSHMEM 1.3 compliance (MLNX) - [issue #2109 tracking multiple PRs](https://github.com/open-mpi/ompi/issues/2109) (DONE) </del>
 * mpool/rcache rewrite (LANL) - already in master
-* <del> HCOLL datatypes (MLNX) - already in master </del>
+* <del> HCOLL datatypes (MLNX) - already in master (DONE) </del>
 * Better CMA support detection / make CMA the default in vader (LANL) - [PR #1306] (https://github.com/open-mpi/ompi-release/pull/1306)
-* <del> BTL/OpenIB across different subnets [PR #1043](https://github.com/open-mpi/ompi-release/pull/1043)</del>
-* <del> usNIC BTL thread safety [PR #1326](https://github.com/open-mpi/ompi-release/pull/1326) and libfabric 1.4 support</del>
-* <del> Lustre performance [PR #987](https://github.com/open-mpi/ompi-release/pull/987)</del>
-* <del>mpirun command line options ehancements [PR #1317](https://github.com/open-mpi/ompi-release/pull/1317)</del>
+* <del> BTL/OpenIB across different subnets [PR #1043](https://github.com/open-mpi/ompi-release/pull/1043) (DONE)</del>
+* <del> usNIC BTL thread safety [PR #1326](https://github.com/open-mpi/ompi-release/pull/1326) and libfabric 1.4 support (DONE) </del>
+* <del> Lustre performance [PR #987](https://github.com/open-mpi/ompi-release/pull/987) (DONE) </del>
+* <del>mpirun command line options ehancements [PR #1317](https://github.com/open-mpi/ompi-release/pull/1317) (DONE)</del>
 * <del> pending PRs (Nathan's free list work) (DONE) </del>
 * <del>Multi-rail performance in OB1?  What happened? (WONT FIX)</del>
 * <del>Support for thread-based asynchronous progress for BTLs (DONE) </del>
@@ -63,7 +63,7 @@ Desirable-to-have Features for 2.1 (but may go in to a 2.2)
 ----
 
 * Awesome bug fixes from IBM
-* direct AMO support in OSC/RDMA (compartmentalized) - partially in master
+* <del> direct AMO support in OSC/RDMA (compartmentalized) - partially in master  (DONE)</del>
 * TCP latency went up and bandwidth(rendezvous) went way down.  What happened?  Maybe in 2.x series sometime... (AWS)
 * better CUDA support (UTK/Nvidia working on this, BTL, ob1 specific, follow-on for a collectives)
 * MPI I/O support MPI_THREAD_MULTIPLE (IBM, UH)
