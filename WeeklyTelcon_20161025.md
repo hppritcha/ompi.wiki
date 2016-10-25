@@ -96,6 +96,7 @@
 * Sandia: yes
 * Nvidia: yes
 * Intel: yes
+* Inria: yes
 
 * AMD likes it, but contributor
 * Amazon: no opinion
