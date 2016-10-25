@@ -87,6 +87,7 @@
    * Geoff Paulsen will send out notice, and ask for comments to devel mailing list.
    * Geoff Paulsen will send out voting notice to devel-core for Oct 25th vote.
 
+Members:
 * IBM: yes
 * Cisco: yes
 * ORNL: yes
@@ -97,8 +98,10 @@
 * Nvidia: yes
 * Intel: yes
 * Inria: yes
+Total: 10
 
-* AMD likes it, but contributor
+Contributors (no voting privlidges):
+* AMD: yes
 * Amazon: no opinion
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
