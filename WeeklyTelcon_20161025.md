@@ -6,14 +6,16 @@
 * Geoff Paulsen
 * Jeff Squyres
 * Brad Benton
-* Brian
+* Brian Barrett
 * Edgar Gabriel
 * Geoffroy Vallee
 * Howard Pritchard
 * Josh Hursey
 * Joshua Ladd
-* Ralph
+* Nathan Hjelm
+* Ralph Castain
 * Ryan Grant
+* Sylvain Jeaugey
 * Todd Kordenbrock
 
 
@@ -29,7 +31,7 @@
    * [[#2234 COMM_SPAWN broken|https://github.com/open-mpi/ompi/issues/2234]]: status?
    * [[1831#: Communication rate degradation|https://github.com/open-mpi/ompi/issues/1831]]: status?
    * 2.0.2 schedule:
-     * Close this Friday, Oct 28
+     * Close bugs this Friday, Oct 28
      * Aim to release Fri Nov 4
 
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.1.0]]
