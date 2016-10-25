@@ -62,7 +62,7 @@
 * Master dev
   * [[PR #2285|https://github.com/open-mpi/ompi/pull/2285]]: enabling orte to use libfabric
     * Please go test it!
-    * Will check to see what flavor of messaging it uses
+    * Uses RDM messaging
     * @hppritcha would like to test, but will not be able to test until next week
 
 * SPI - http://www.spi-inc.org/
@@ -88,7 +88,6 @@
    * Geoff Paulsen will send out voting notice to devel-core for Oct 25th vote.
 
 Members:
-* IBM: yes
 * Cisco: yes
 * ORNL: yes
 * UH: yes
@@ -98,11 +97,21 @@ Members:
 * Nvidia: yes
 * Intel: yes
 * Inria: yes
-Total: 10
+* Dresden: absent
+* HLRS: absent
+* Tennessee: absent
+* Indiana: absent
+* RIST: absent
 
-Contributors (no voting privlidges):
+Totals:
+* Yes: 9
+* No: 0
+* Abstain/not present: 5
+
+Contributors (no voting privileges):
 * AMD: yes
 * Amazon: no opinion
+* IBM: yes
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
