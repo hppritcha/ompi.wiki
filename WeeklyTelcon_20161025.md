@@ -76,18 +76,19 @@
 
 * OMPI BOF is Wed Night at SC16
 
-* New Contribution agreement / Consent agreement / Bylaws.
-   * Patent clause protection change proposal.
-      * Could put this language in the disclaimer signoff.
-      * Either don't care or want to change this.
-   * Official notice: Members will hold a formal vote in 2 weeks (Oct 25) to vote on new bylaws.
-   * Comment that driver for this is no longer there, since they've become a member.
-   * Comment that this new bylaw is driving towards way other open source projects are managing this.
-   * Comment that 2 week notice for official votes is highly preferable.
-   * Geoff Paulsen will send out notice, and ask for comments to devel mailing list.
-   * Geoff Paulsen will send out voting notice to devel-core for Oct 25th vote.
+### New Contribution agreement / Consent agreement / Bylaws.
 
-Members:
+* Patent clause protection change proposal.
+   * Could put this language in the disclaimer signoff.
+   * Either don't care or want to change this.
+* Official notice: Members will hold a formal vote in 2 weeks (Oct 25) to vote on new bylaws.
+* Comment that driver for this is no longer there, since they've become a member.
+* Comment that this new bylaw is driving towards way other open source projects are managing this.
+* Comment that 2 week notice for official votes is highly preferable.
+* Geoff Paulsen will send out notice, and ask for comments to devel mailing list.
+* Geoff Paulsen will send out voting notice to devel-core for Oct 25th vote.
+
+Voting results; members:
 * Cisco: yes
 * ORNL: yes
 * UH: yes
@@ -108,7 +109,7 @@ Totals:
 * No: 0
 * Abstain/not present: 5
 
-Contributors (no voting privileges):
+Contributors (no voting privileges, but who expressed an opinion):
 * AMD: yes
 * Amazon: no opinion
 * ARM: conceptual ok
