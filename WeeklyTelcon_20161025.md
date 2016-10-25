@@ -59,6 +59,12 @@
      * Yoda BTL fixes: status?
        * Boris has been doing some testing.  Just finding a fragmentation issue so far -- should be a 1-line change.  Working on it, but should be able to open a PR soon.
 
+* Master dev
+  * [[PR #2285|https://github.com/open-mpi/ompi/pull/2285]]: enabling orte to use libfabric
+    * Please go test it!
+    * Will check to see what flavor of messaging it uses
+    * @hppritcha would like to test, but will not be able to test until next week
+
 * SPI - http://www.spi-inc.org/
    * Still waiting for official invitation
 
@@ -71,14 +77,28 @@
 * OMPI BOF is Wed Night at SC16
 
 * New Contribution agreement / Consent agreement / Bylaws.
-   * Patent clause protection change proposal.  - Could put this language in the disclaimer signoff.
-      * either don't care or want to change this.
+   * Patent clause protection change proposal.
+      * Could put this language in the disclaimer signoff.
+      * Either don't care or want to change this.
    * Official notice: Members will hold a formal vote in 2 weeks (Oct 25) to vote on new bylaws.
    * Comment that driver for this is no longer there, since they've become a member.
    * Comment that this new bylaw is driving towards way other open source projects are managing this.
    * Comment that 2 week notice for official votes is highly preferable.
    * Geoff Paulsen will send out notice, and ask for comments to devel mailing list.
    * Geoff Paulsen will send out voting notice to devel-core for Oct 25th vote.
+
+* IBM: yes
+* Cisco: yes
+* ORNL: yes
+* UH: yes
+* LANL: yes
+* Mellanox: yes
+* Sandia: yes
+* Nvidia: yes
+* Intel: yes
+
+* AMD likes it, but contributor
+* Amazon: no opinion
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
