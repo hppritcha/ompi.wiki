@@ -111,6 +111,7 @@ Totals:
 Contributors (no voting privileges):
 * AMD: yes
 * Amazon: no opinion
+* ARM: conceptual ok
 * IBM: yes
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
