@@ -70,7 +70,12 @@
   * @hppritcha would like to test, but will not be able to test until next week
 
 ## SPI - http://www.spi-inc.org/
-   * Still waiting for official invitation
+   * On November Agenda (next week).
+   * Guy who heads up conservancy has been emailing Ralph.
+      * Ralph filled out Conservancy form as well (no obligation)
+   * Big difference between SPI and conservancy.  SPI is all volunteer, Conservancy has 4 fulltime staff.
+   * SPI is still a lot of confusion.  switched to use Conservancy financing.
+   * Ralph pointed out that at most they'll get like $100 from us (10% fee).
 
 ## Discussion about Nightly snapshot versioning.
    * Jeff proposed a nomenclature.  Has not been implemented yet.
@@ -80,6 +85,8 @@
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * Not seeing Morning MTT reports, or tarball generation email or coverity.
+* 2.0.x series, still haven't some failures.  Cisco has 2041 failures (1800ish is OSHMEM)
+* 
 
 ### MTT Dev status:
 * 
