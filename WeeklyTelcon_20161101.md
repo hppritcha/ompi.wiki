@@ -44,6 +44,8 @@
    * Yoda:
      * If the fix is a one-liner, can we get it in v2.0.x?
      * Looks like fragmentation.  Yes.  Josh Ladd's team is driving.
+   * Might push-back MPI_Dims of 0
+   * Might push-back https://github.com/open-mpi/ompi/pull/2250
 
 ### Review 2.x: v2.1.0
 * [[All issues and pull requests for v2.1.0|https://github.com/open-mpi/ompi/milestones/v2.1.0]]
