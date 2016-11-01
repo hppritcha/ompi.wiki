@@ -26,18 +26,21 @@
    * [[#1831: Communication rate degradation|https://github.com/open-mpi/ompi/issues/1831]]: status?
      * Arm's graph doesn't show 2.0.x results.  Will have to ask.
    * C++ compile error -- missing a PR from master (remove useless / duplicate commit).  It's on v2.1.
-     * PR'ed the fix to v2.0.x.
+     * PR'ed the fix to v2.0.x.  DONE.
    * v2.0.2 schedule:
      * Close bugs this Friday, Oct 28
      * Aim to release Fri Nov 4
    * Do we *require* IPoIB for the openib BTL?
+     * No, Nathan will reply to email.
      * If so, we should document it.
      * https://github.com/open-mpi/ompi/issues/2326
    * Should we remove `--enable-btl-openib-failover?`
      * @swise has volunteered to remove the code.
      * https://github.com/open-mpi/ompi/issues/2228
+     * Yes, remove this, we don't have a PML that would support this.
    * New issue from yesterday: neighborhood collectives
      * https://github.com/open-mpi/ompi/issues/2324
+     * Neighbor gatherv and Neighbor Igatherv. - Giles asked for test case this morning.
    * Yoda:
      * how did the testing go last week?
      * If the fix is a one-liner, can we get it in v2.0.x?
