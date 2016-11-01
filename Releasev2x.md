@@ -48,7 +48,7 @@ Must-have Features for the 2.1 Series
 * <del> OpenSHMEM 1.3 compliance (MLNX) - [issue #2109 tracking multiple PRs](https://github.com/open-mpi/ompi/issues/2109) (DONE) </del>
 * <del> mpool/rcache rewrite (LANL) - already in master (DONE) </del>
 * <del> HCOLL datatypes (MLNX) - already in master (DONE) </del>
-* Better CMA support detection / make CMA the default in vader (LANL) - [PR #1306] (https://github.com/open-mpi/ompi-release/pull/1306)
+* Better CMA support detection / make CMA the default in vader (LANL) - [PR #2216] (https://github.com/open-mpi/ompi/pull/2216)
 * <del> BTL/OpenIB across different subnets [PR #1043](https://github.com/open-mpi/ompi-release/pull/1043) (DONE)</del>
 * <del> usNIC BTL thread safety [PR #1326](https://github.com/open-mpi/ompi-release/pull/1326) and libfabric 1.4 support (DONE) </del>
 * <del> Lustre performance [PR #987](https://github.com/open-mpi/ompi-release/pull/987) (DONE) </del>
