@@ -15,24 +15,25 @@
 ### Review 2.0.x
 * [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
    * [[#2234 COMM_SPAWN broken|https://github.com/open-mpi/ompi/issues/2234]]: status?
-     * Perhaps the problem is in the MPI layer...?  Not really sure that it's in the PMIx layer.
-     * Need someone to look at the MPI layer.
-     * @hjelmn mentions that we re-wrote a bunch of comm CID stuff on master and brought it to v2.1.
-     * Ralph confirmed: v2.1 and v2.0 both failing COMM_SPAWN
-       * Ralph looks: PMIx between the two are identical.
-       * Nathan marked [[2215|https://github.com/open-mpi/ompi/pull/2215]] a blocker -- it's the CID rewrite stuff.
-       * Jeff will check out this PR and try it out to see if it fixes the problem.
-       * If this fixes the problem, Nathan thinks it might not be hard to port this to v2.0.x.
-       * Side effect: fixing scaling of COMM_SPLIT_TYPE.  Yay!
+     * Jeff confirmed that [[2215|https://github.com/open-mpi/ompi/pull/2215]] CID rewrite stuff fixes the issue for v2.x.
+     * Nathan to look at seeing if we can get a smaller version for v2.0.x.
      * Report from Orion P: we need to fix COMM_SPAWN for v2.0.x
    * [[#1831: Communication rate degradation|https://github.com/open-mpi/ompi/issues/1831]]: status?
      * Arm's graph doesn't show 2.0.x results.  Will have to ask.
    * C++ compile error -- missing a PR from master (remove useless / duplicate commit).  It's on v2.1.
-     * Missing this commit on v2.0.x: c530b0a07c79e40eccf054bfc29260fcf93f54df
-     * Jeff will file a PR for this.
+     * PR'ed the fix to v2.0.x.
    * v2.0.2 schedule:
      * Close bugs this Friday, Oct 28
      * Aim to release Fri Nov 4
+   * Do we *require* IPoIB for the openib BTL?
+     * If so, we should document it.
+     * https://github.com/open-mpi/ompi/issues/2326
+   * Should we remove `--enable-btl-openib-failover?`
+     * @swise has volunteered to remove the code.
+     * https://github.com/open-mpi/ompi/issues/2228
+   * Yoda:
+     * how did the testing go last week?
+     * If the fix is a one-liner, can we get it in v2.0.x?
 
 * [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.1.0]]
    * 2.1.0
