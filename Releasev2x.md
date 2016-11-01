@@ -44,7 +44,7 @@ Must-have Features for 2.0.X
 Must-have Features for the 2.1 Series
 -----
 
-* PMIx 2.0 integration (Intel, MLNX) - partially in master [Issue #2072](https://github.com/open-mpi/ompi/issues/2072).  Will require porting to the v2.x branch. (this may not happen, may use PMIx 1.2 instead)
+* PMIx 2.0 integration (Intel, MLNX) - partially in master [Issue #2072](https://github.com/open-mpi/ompi/issues/2072).  Will require porting to the v2.x branch. (this may not happen, may use PMIx 1.2 instead) - [PR to bring PMIx v1.2 into OMPI v2.1](https://github.com/open-mpi/ompi/pull/2286)
 * <del> OpenSHMEM 1.3 compliance (MLNX) - [issue #2109 tracking multiple PRs](https://github.com/open-mpi/ompi/issues/2109) (DONE) </del>
 * <del> mpool/rcache rewrite (LANL) - already in master (DONE) </del>
 * <del> HCOLL datatypes (MLNX) - already in master (DONE) </del>
