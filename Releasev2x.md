@@ -69,7 +69,7 @@ Desirable-to-have Features for 2.1 (but may go in to a 2.2)
 * MPI I/O support MPI_THREAD_MULTIPLE (IBM, UH)
 * New coll tuned component (UTK)
 * Missing MPI I/O routines in ROMIO: MPI_File_iread_all, etc. (relies on generalized request MPICH-specific extensions) (IBM, UH)
-* Configury enhancements for modified library names, sonames, etc. (IBM)
+* <del> Configury enhancements for modified library names, sonames, etc. (IBM) (DONE) [PR #2139](https://github.com/open-mpi/ompi/pull/2139)</del>
 
 Desirable-to-have Features for 2.1/2.2 (but may go in to a future release)
 ----
