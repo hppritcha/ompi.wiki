@@ -10,6 +10,8 @@
 ### Review 1.10.x: v1.10.5
 * [[All issues and pull requests for v1.10.x|https://github.com/open-mpi/ompi/milestones/v1.10.5]]
 * 1.10.x
+   * Ralph committed a few things yesterday.
+   * 4 PRs still here, waiting for reviews (Jeff).
    * Still no drivers for a 1.10.5.
 
 ### Review 2.0.x: v2.0.2
