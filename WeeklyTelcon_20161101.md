@@ -31,6 +31,8 @@
    * Should we remove `--enable-btl-openib-failover?`
      * @swise has volunteered to remove the code.
      * https://github.com/open-mpi/ompi/issues/2228
+   * New issue from yesterday: neighborhood collectives
+     * https://github.com/open-mpi/ompi/issues/2324
    * Yoda:
      * how did the testing go last week?
      * If the fix is a one-liner, can we get it in v2.0.x?
