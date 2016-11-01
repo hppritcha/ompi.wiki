@@ -21,6 +21,7 @@
    * [[#2234 COMM_SPAWN broken|https://github.com/open-mpi/ompi/issues/2234]]: status?
      * Jeff confirmed that [[2215|https://github.com/open-mpi/ompi/pull/2215]] CID rewrite stuff fixes the issue for v2.x.
      * Nathan to look at seeing if we can get a smaller version for v2.0.x.
+        * Maybe don't include Comm_Split_Type, just 
      * Report from Orion P: we need to fix COMM_SPAWN for v2.0.x
    * [[#1831: Communication rate degradation|https://github.com/open-mpi/ompi/issues/1831]]: status?
      * Arm's graph doesn't show 2.0.x results.  Will have to ask.
