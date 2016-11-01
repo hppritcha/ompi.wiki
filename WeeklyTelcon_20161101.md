@@ -85,8 +85,7 @@
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * Not seeing Morning MTT reports, or tarball generation email or coverity.
-* 2.0.x series, still haven't some failures.  Cisco has 2041 failures (1800ish is OSHMEM)
-* 
+* 2.0.x series, still having some failures.  Cisco has 2041 failures (1800ish is OSHMEM)
 
 ### MTT Dev status:
 * 
