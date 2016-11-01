@@ -8,12 +8,14 @@
 ---
 ## Agenda
 ### Review 1.10
-* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v1.10.5]]
+* [[All issues and pull requests for v1.10.x|https://github.com/open-mpi/ompi-release/milestones/v1.10.5]]
 * 1.10.x
    * Still no drivers for a 1.10.5.
 
 ### Review 2.0.x
+* [[All issues and pull requests for v2.0.2|https://github.com/open-mpi/ompi-release/milestones/v2.0.2]]
 * [[Wiki|https://github.com/open-mpi/ompi/wiki/Releasev20]]
+* Known / ongoing issues to discuss
    * [[#2234 COMM_SPAWN broken|https://github.com/open-mpi/ompi/issues/2234]]: status?
      * Jeff confirmed that [[2215|https://github.com/open-mpi/ompi/pull/2215]] CID rewrite stuff fixes the issue for v2.x.
      * Nathan to look at seeing if we can get a smaller version for v2.0.x.
@@ -37,72 +39,32 @@
      * how did the testing go last week?
      * If the fix is a one-liner, can we get it in v2.0.x?
 
-* [[Milestones|https://github.com/open-mpi/ompi-release/milestones/v2.1.0]]
-   * 2.1.0
-     * PMIx 1.2.0: status?
-       * [[PR 2286|https://github.com/open-mpi/ompi/pull/2286]]: will update to PMIx v1.2.0rc1.  Testing is looking good.  Two outstanding issues -- both should be done this week:
-         * Update to Get
-         * One thing Boris is working on.
-       * Estimate release PMIx v1.2.0 this time next week.
-       * People please try it out!
-     * Yoda BTL fixes: status?
-       * Boris has been doing some testing.  Just finding a fragmentation issue so far -- should be a 1-line change.  Working on it, but should be able to open a PR soon.
+### Review 2.x
+* 2.1.0
+* [[All issues and pull requests for v2.1.0|https://github.com/open-mpi/ompi-release/milestones/v2.1.0]]
+* Known / ongoing issues:
+   * PMIx 1.2.0: status?
+     * [[PR 2286|https://github.com/open-mpi/ompi/pull/2286]]: will update to PMIx v1.2.0rc1.  Testing is looking good.  Two outstanding issues -- both should be done this week:
+       * Update to Get
+       * One thing Boris is working on.
+     * Estimate release PMIx v1.2.0 this time next week.
+     * People please try it out!
+   * Yoda BTL fixes: status?
+    * Boris has been doing some testing.  Just finding a fragmentation issue so far -- should be a 1-line change.  Working on it, but should be able to open a PR soon.
 
-* Master dev
-  * [[PR #2285|https://github.com/open-mpi/ompi/pull/2285]]: enabling orte to use libfabric
-    * Please go test it!
-    * Uses RDM messaging
-    * @hppritcha would like to test, but will not be able to test until next week
+### Master review
+* [[PR #2285|https://github.com/open-mpi/ompi/pull/2285]]: enabling orte to use libfabric
+  * Please go test it!
+  * Uses RDM messaging
+  * @hppritcha would like to test, but will not be able to test until next week
 
-* SPI - http://www.spi-inc.org/
+## SPI - http://www.spi-inc.org/
    * Still waiting for official invitation
 
-* Discussion about Nightly snapshot versioning.
+## Discussion about Nightly snapshot versioning.
    * Jeff proposed a nomenclature.  Has not been implemented yet.
 
-* MTT change to AWS
-   * Status
-
-* OMPI BOF is Wed Night at SC16
-
-### New Contribution agreement / Consent agreement / Bylaws.
-
-* Patent clause protection change proposal.
-   * Could put this language in the disclaimer signoff.
-   * Either don't care or want to change this.
-* Official notice: Members will hold a formal vote in 2 weeks (Oct 25) to vote on new bylaws.
-* Comment that driver for this is no longer there, since they've become a member.
-* Comment that this new bylaw is driving towards way other open source projects are managing this.
-* Comment that 2 week notice for official votes is highly preferable.
-* Geoff Paulsen will send out notice, and ask for comments to devel mailing list.
-* Geoff Paulsen will send out voting notice to devel-core for Oct 25th vote.
-
-Voting results; members:
-* Cisco: yes
-* ORNL: yes
-* UH: yes
-* LANL: yes
-* Mellanox: yes
-* Sandia: yes
-* Nvidia: yes
-* Intel: yes
-* Inria: yes
-* Dresden: absent
-* HLRS: absent
-* Tennessee: absent
-* Indiana: absent
-* RIST: absent
-
-Totals:
-* Yes: 9
-* No: 0
-* Abstain/not present: 5
-
-Contributors (no voting privileges, but who expressed an opinion):
-* AMD: yes
-* Amazon: no opinion
-* ARM: conceptual ok
-* IBM: yes
+## Note: OMPI BOF is Wed Night at SC16
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
 * 
