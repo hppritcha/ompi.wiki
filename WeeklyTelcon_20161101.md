@@ -50,7 +50,7 @@
      * Estimate release PMIx v1.2.0 this time next week.
      * People please try it out!
    * Yoda BTL fixes: status?
-    * Boris has been doing some testing.  Just finding a fragmentation issue so far -- should be a 1-line change.  Working on it, but should be able to open a PR soon.
+     * Boris has been doing some testing.  Just finding a fragmentation issue so far -- should be a 1-line change.  Working on it, but should be able to open a PR soon.
 
 ### Master review
 * [[PR #2285|https://github.com/open-mpi/ompi/pull/2285]]: enabling orte to use libfabric
