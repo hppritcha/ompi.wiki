@@ -8,12 +8,12 @@
 ---
 ## Agenda
 ### Review 1.10.x: v1.10.5
-* [[All issues and pull requests for v1.10.x|https://github.com/open-mpi/ompi-release/milestones/v1.10.5]]
+* [[All issues and pull requests for v1.10.x|https://github.com/open-mpi/ompi/milestones/v1.10.5]]
 * 1.10.x
    * Still no drivers for a 1.10.5.
 
 ### Review 2.0.x: v2.0.2
-* [[All issues and pull requests for v2.0.2|https://github.com/open-mpi/ompi-release/milestones/v2.0.2]]
+* [[All issues and pull requests for v2.0.2|https://github.com/open-mpi/ompi/milestones/v2.0.2]]
 * [[Desired / must-haves for v2.1.x series|https://github.com/open-mpi/ompi/wiki/Releasev2x#must-have-features-for-20x]]
 * Known / ongoing issues to discuss
    * [[#2234 COMM_SPAWN broken|https://github.com/open-mpi/ompi/issues/2234]]: status?
@@ -40,7 +40,7 @@
      * If the fix is a one-liner, can we get it in v2.0.x?
 
 ### Review 2.x: v2.1.0
-* [[All issues and pull requests for v2.1.0|https://github.com/open-mpi/ompi-release/milestones/v2.1.0]]
+* [[All issues and pull requests for v2.1.0|https://github.com/open-mpi/ompi/milestones/v2.1.0]]
 * [[Desired / must-haves for v2.1.x series|https://github.com/open-mpi/ompi/wiki/Releasev2x#must-have-features-for-the-21-series]]
 * Known / ongoing issues to discuss
    * PMIx 1.2.0: status?
