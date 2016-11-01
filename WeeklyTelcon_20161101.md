@@ -25,6 +25,7 @@
      * Report from Orion P: we need to fix COMM_SPAWN for v2.0.x
    * [[#1831: Communication rate degradation|https://github.com/open-mpi/ompi/issues/1831]]: status?
      * Arm's graph doesn't show 2.0.x results.  Will have to ask.
+     * MTL owners need to do similar test to compare, and see if this is a blocker for v2.0.x
    * C++ compile error -- missing a PR from master (remove useless / duplicate commit).  It's on v2.1.
      * PR'ed the fix to v2.0.x.  DONE.
    * v2.0.2 schedule:
@@ -50,6 +51,10 @@
 ### Review 2.x: v2.1.0
 * [[All issues and pull requests for v2.1.0|https://github.com/open-mpi/ompi/milestones/v2.1.0]]
 * [[Desired / must-haves for v2.1.x series|https://github.com/open-mpi/ompi/wiki/Releasev2x#must-have-features-for-the-21-series]]
+   * Reviewed this today (Nov 1st)
+   * MPI-IO - no good MT test for MPI_IO - Edger would like this.
+   * Possible we'll see something for new coll_tuned component.
+   * 
 * Known / ongoing issues to discuss
    * PMIx 1.2.0: status?
      * [[PR 2286|https://github.com/open-mpi/ompi/pull/2286]]: will update to PMIx v1.2.0rc1.  Testing is looking good.  Two outstanding issues -- both should be done this week:
@@ -57,9 +62,7 @@
        * One thing Boris is working on.
      * Estimate release PMIx v1.2.0 this time next week.
      * People please try it out!
-   * Yoda BTL fixes: status?
-     * Boris has been doing some testing.  Just finding a fragmentation issue so far -- should be a 1-line change.  Working on it, but should be able to open a PR soon.
-
+ 
 ### Master review
 * [[PR #2285|https://github.com/open-mpi/ompi/pull/2285]]: enabling orte to use libfabric
   * Please go test it!
@@ -73,9 +76,10 @@
    * Jeff proposed a nomenclature.  Has not been implemented yet.
 
 ## Note: OMPI BOF is Wed Night at SC16
+   * 5:30 - Asked a number of people for content, and others to talk.
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
-* 
+* Not seeing Morning MTT reports, or tarball generation email or coverity.
 
 ### MTT Dev status:
 * 
