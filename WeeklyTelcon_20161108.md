@@ -68,7 +68,12 @@
    * Don't know if it's the psm component or the CM component.
    * Performance on v2.x and master is good.  v2.0.x is worst, v1.10.x is best.
       * Perhaps something from Request refactor didn't get back ported correctly?
-
+   * Fixed the BLTs, but not the MTLs.  Something in that code path is not right.
+   * Is this a blocker for a 2.0.2 release?  From Intel perspective, would like it to be a blocker.
+      * It's weird that it only affects larger 64KB messages.
+   * Hard to tell if it's in the PSM library, or in the Open MPI code-path.
+   * If we see the Genie provider is impacted, then we know it's probably Open MPI.
+      * Should get data by tomorrow.
 
 
 ### Master review
