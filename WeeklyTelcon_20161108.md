@@ -64,6 +64,11 @@
  
 * Can we delete ompi-pmix2-integration repo?
 * Performance issue 1831.
+   * PSM2 and also libfabric.
+   * Don't know if it's the psm component or the CM component.
+   * Performance on v2.x and master is good.  v2.0.x is worst, v1.10.x is best.
+      * Perhaps something from Request refactor didn't get back ported correctly?
+
 
 
 ### Master review
