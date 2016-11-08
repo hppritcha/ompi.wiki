@@ -19,7 +19,8 @@
 * [[All issues and pull requests for v2.0.2|https://github.com/open-mpi/ompi/milestones/v2.0.2]]
 * [[Desired / must-haves for v2.0.x series|https://github.com/open-mpi/ompi/wiki/Releasev2x#must-have-features-for-20x]]
 * Known / ongoing issues to discuss
-   * [[#2234 COMM_SPAWN broken|https://github.com/open-mpi/ompi/issues/2234]]: status?
+   * [[#2234 COMM_SPAWN broken|https://github.com/open-mpi/ompi/issues/2234]]: 
+     * nathan just filed a PR on this yesterday.
      * Jeff confirmed that [[2215|https://github.com/open-mpi/ompi/pull/2215]] CID rewrite stuff fixes the issue for v2.x.
      * Nathan to look at seeing if we can get a smaller version for v2.0.x.
         * Maybe don't include Comm_Split_Type, just 
