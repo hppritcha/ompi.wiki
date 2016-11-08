@@ -14,36 +14,24 @@
    * Some PRs still here, waiting for reviews (Jeff).
    * Did we ever fix signal handler?
 
-
 ### Review 2.0.x: v2.0.2
 * [[All issues and pull requests for v2.0.2|https://github.com/open-mpi/ompi/milestones/v2.0.2]]
 * [[Desired / must-haves for v2.0.x series|https://github.com/open-mpi/ompi/wiki/Releasev2x#must-have-features-for-20x]]
 * Known / ongoing issues to discuss
    * [[#2234 COMM_SPAWN broken|https://github.com/open-mpi/ompi/issues/2234]]: 
      * nathan just filed a PR on this yesterday.
-     * Jeff confirmed that [[2215|https://github.com/open-mpi/ompi/pull/2215]] CID rewrite stuff fixes the issue for v2.x.
-     * Nathan to look at seeing if we can get a smaller version for v2.0.x.
-        * Maybe don't include Comm_Split_Type, just 
-     * Report from Orion P: we need to fix COMM_SPAWN for v2.0.x
-   * [[#1831: Communication rate degradation|https://github.com/open-mpi/ompi/issues/1831]]: status?
-     * Arm's graph doesn't show 2.0.x results.  Will have to ask.
-     * MTL owners need to do similar test to compare, and see if this is a blocker for v2.0.x
-   * C++ compile error -- missing a PR from master (remove useless / duplicate commit).  It's on v2.1.
-     * PR'ed the fix to v2.0.x.  DONE.
    * v2.0.2 schedule:
-     * Close bugs this Friday, Oct 28
-     * Aim to release Fri Nov 4
-   * Do we *require* IPoIB for the openib BTL?
-     * No, Nathan will reply to email.
-     * If so, we should document it.
-     * https://github.com/open-mpi/ompi/issues/2326
-   * Should we remove `--enable-btl-openib-failover?`
-     * @swise has volunteered to remove the code.
-     * https://github.com/open-mpi/ompi/issues/2228
-     * Yes, remove this, we don't have a PML that would support this.
+     * IBM jenkins is down, due to lost Filesystem.
+   * Josh found something with idup with MT
+     * Nathan's comm_spawn fix should fix this too.
    * New issue from yesterday: neighborhood collectives
      * https://github.com/open-mpi/ompi/issues/2324
      * Neighbor gatherv and Neighbor Igatherv. - Giles asked for test case this morning.
+   * Nonuniformed datatypes in base and tuned.
+     * same issue in tuned, but can shut off
+     * assuming same count at all ranks.  "Fix" is to turn off the logic based on count, with mca to turn on if really know your app sends same counts at all ranks.
+     * ibcast stuff is just a work around.
+     * libnbc also has this same issue.  So whatever fix, fix both blocking and non-blocking.
    * Yoda:
      * If the fix is a one-liner, can we get it in v2.0.x?
      * Looks like fragmentation.  Yes.  Josh Ladd's team is driving.
@@ -65,6 +53,10 @@
      * Estimate release PMIx v1.2.0 this time next week.
      * People please try it out!
  
+* Can we delete ompi-pmix2-integration repo?
+* Performance issue 1831.
+
+
 ### Master review
 * [[PR #2285|https://github.com/open-mpi/ompi/pull/2285]]: enabling orte to use libfabric
   * Please go test it!
