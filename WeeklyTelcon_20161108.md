@@ -96,16 +96,15 @@
   * Uses RDM messaging
   * @hppritcha would like to test, but will not be able to test until next week
 
-## SPI - http://www.spi-inc.org/
-   * On November Agenda (next week).
+## SPI - http://www.spi-inc.org
+   * On November 14th Agenda.
    * Guy who heads up conservancy has been emailing Ralph.
       * Ralph filled out Conservancy form as well (no obligation)
    * Big difference between SPI and conservancy.  SPI is all volunteer, Conservancy has 4 fulltime staff.
    * SPI is still a lot of confusion.  switched to use Conservancy financing.
    * Ralph pointed out that at most they'll get like $100 from us (10% fee).
 
-## Discussion about Nightly snapshot versioning.
-   * Jeff proposed a nomenclature.  Has not been implemented yet.
+## No meeting next week, we WILL have a meeting Nov 22nd!
 
 ## Note: OMPI BOF is Wed Night at SC16
    * 5:30 - Asked a number of people for content, and others to talk.
@@ -115,7 +114,10 @@
 * 2.0.x series, still having some failures.  Cisco has 2041 failures (1800ish is OSHMEM)
 
 ### MTT Dev status:
-* 
+* We've been losing a little bit of data up until now.  A major serialization difference in versions.  Josh fixed.
+* Not getting morning MTT result emails.  Jeff looked into that last week, and went back and forth with Brian.
+   * mail to gmail gets there, mail to cisco doesn't get there.
+   * Ralph thinks, there is a new security thing called SPF, if you don't have things setup correctly on server, some sites (google is not one) will reject email (not even return).  Setting on server side, to say that I'm spoofing this domain name, to get systems to accept it.
 
 ### Open MPI Developer's Meeting
 * 
