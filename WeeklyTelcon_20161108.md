@@ -71,9 +71,12 @@
    * Fixed the BLTs, but not the MTLs.  Something in that code path is not right.
    * Is this a blocker for a 2.0.2 release?  From Intel perspective, would like it to be a blocker.
       * It's weird that it only affects larger 64KB messages.
+   * Only single threaded build.
    * Hard to tell if it's in the PSM library, or in the Open MPI code-path.
    * If we see the Genie provider is impacted, then we know it's probably Open MPI.
       * Should get data by tomorrow.
+      * If it also affects u-genie, then it's probably Open MPI, and should be an Open MPI 2.0.x blocker.
+   
 
 
 ### Master review
