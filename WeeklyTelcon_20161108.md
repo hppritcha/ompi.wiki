@@ -77,6 +77,17 @@
       * Should get data by tomorrow.
       * If it also affects u-genie, then it's probably Open MPI, and should be an Open MPI 2.0.x blocker.
    
+### Open MPI v2.1
+* Where are we on PMIx?
+   * performance difference between two different types of machines, especially when a lot of core counts.
+   * Not going to happen before super computing.
+* Job Info in PMIx v1.2 - Artem is working on.  Should go into PMIx master in next day or so.
+   * Will get another RC after datastore.
+   * Nathan can run a launch scaling test, but not a data scaling test.
+   * Any data could help.  Without datastore, will probably die about 512 nodes @ 272ppn.
+* A few other PRs on 
+   * [[PR #2354| https://github.com/open-mpi/ompi/pull/2354]] - Can Artem explain what this is for?
+   * [[PR #2365| https://github.com/open-mpi/ompi/pull/2365 ]] - Slurm bindings, Open MPI doesn't recognize that it's binding, and does it's own thing.  Had fixed this in skitzo framework.  In the ESS we can make more intellegent decision, but this meant we had to bring over SLURM ESS, and added one new Skitzo framework call.  Change in Orte Init to open up skitzo.  This allows us to detect slurm bindings, but also allowed us to fix singletons in a slurm environment.  Since singleton ESS doesn't recognize it's in a SLURM environment.
 
 
 ### Master review
