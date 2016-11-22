@@ -54,12 +54,12 @@
 * We were requested to make two lists:
   1. Features that we anticipate we could port to a v2.2.x release
   1. Features that we anticipate would be too difficult to port to a v2.2.x release
-* Here's Jeff Sq's first cut at these two lists -- please expand / fill out during the call:
+* Here are the lists as discussed on the con-call:
   1. Features that we anticipate we could port to a v2.2.x release
      * Improved collective performance (new “tuned” module)
      * Enable Linux CMA shared memory support by default
   1. Features that we anticipate would be too difficult to port to a v2.2.x release
-     * THREAD_MULTIPLE improvements for MTLs
+     * THREAD_MULTIPLE improvements for MTLs (not sure about this being difficult)
      * Revamped CUDA support
      * PMIx 3.0 integration
      * MPI_ALLOC_MEM integration with memkind
