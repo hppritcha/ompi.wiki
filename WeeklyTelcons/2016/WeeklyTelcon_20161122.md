@@ -61,7 +61,7 @@
   1. Features that we anticipate would be too difficult to port to a v2.2.x release
      * THREAD_MULTIPLE improvements for MTLs (not sure about this being difficult)
      * Revamped CUDA support
-     * PMIx 3.0 integration
+     * PMIx 3.0 integration (actually rhc doesn't think this would be hard but questions whether we should do it if PMIx 3.0 functionality is not being used)
      * MPI_ALLOC_MEM integration with memkind
      * OpenMP affinity / placement integration
   1. Features that are not in `master` yet but might come in soon(ish) that would make keeping the branches in sync difficult.
