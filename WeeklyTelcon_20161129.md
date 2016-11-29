@@ -76,7 +76,7 @@
    * Should we do 2.2 or 3.0?  Poll to the community.
       * 87% said go for 3.0.
    * Went way too long
-   * Bad time slot, since we only had half of people we normally do.
+   * Bad time slot (not sure why), since we only had half of people we normally do.
 
 ### Status Updates:
 *
