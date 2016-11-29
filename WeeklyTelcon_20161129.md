@@ -3,14 +3,27 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
-* 
-* 
+* Geoff Paulsen IBM
+* Jeff Squyres Cisco
+* Artem Polyakov Mellanox
+* Josh Hursey IBM
+* Joshua Ladd Mellanox
+* Ralph
+* Ryan Grant 
+* Sylvain Jeaugey
+* Howard 
 
 ---
 ## Agenda
 ### Review 1.10
-* Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.3>
+* Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.5>
+   * 10 open PRs on 1.10.5 - Newly changed in GITHUB - look closely under topic, should say if it's been approved).  2 approved, and 7 review required, and 1 pushed back.
+   * The ones that are approved are urgent.
+      * Schedule a release in January of 1.10.5.
+   * Nathan's looking at a segv in PSM2, but not PSM.  He will create issue after reproducing.
+   * Not the known issue with PSM2 - Something about interrupt handler.
+
+
 
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
