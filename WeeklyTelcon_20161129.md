@@ -24,11 +24,15 @@
    * Not the known issue with PSM2 - Something about interrupt handler.
 
 
-
 ### Review 2.0.x
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
 * Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
-   *
+* Known / ongoing issues to discuss
+   #2411 STAT Debugger:  PR #2411.
+   * Any other blockers for 2.0.x? 
+      * blocker: HColl Context Free (PR on 1.10.5, but Mellanox will PR to 2.0.x in next 2 days)
+   * Coll_Lib_NBC - need george's review.
+   
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
 
