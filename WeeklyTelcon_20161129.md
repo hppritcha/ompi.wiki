@@ -28,7 +28,9 @@
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
 * Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
 * Known / ongoing issues to discuss
-   #2411 STAT Debugger:  PR #2411.
+   * STAT Debugger:  PR #2411.
+      * Ralph added 2 more commits to his fork, but need LLNL to test (they're out for 1 week).
+      * Not a blocker for 2.0.x (IBM can pull directly into Spectrum MPI).
    * Any other blockers for 2.0.x? 
       * blocker: HColl Context Free (PR on 1.10.5, but Mellanox will PR to 2.0.x in next 2 days)
    * Coll_Lib_NBC - need george's review.  Adds thread protection for opal_lists.  Josh says that George isn't sure if it's complete.
