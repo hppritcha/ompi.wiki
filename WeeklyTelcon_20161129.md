@@ -63,10 +63,20 @@
       * Jeff will make a ticket for few remaining OSHMEM failures.
 * Sylvain seeing a bunch of errors in master oob/ud components
    * mostly timeouts.  not sure if hanging, or really slow.
-   * 
+* Josh - turned on Jenkins testing at IBM, may result in timeouts.  Using PGI on PPC64.
+
 
 ### MTT Dev status:
-*
+* Put up a PR for combinatorial executor.  Still a bug in submitter.
+* Telcom tomorrow.
+
+* Face to Face in January - https://github.com/open-mpi/ompi/wiki/Meeting-2017-01
+
+* SC BOF
+   * Should we do 2.2 or 3.0?  Poll to the community.
+      * 87% said go for 3.0.
+   * Went way too long
+   * Bad time slot, since we only had half of people we normally do.
 
 ### Status Updates:
 *
