@@ -31,7 +31,7 @@
    #2411 STAT Debugger:  PR #2411.
    * Any other blockers for 2.0.x? 
       * blocker: HColl Context Free (PR on 1.10.5, but Mellanox will PR to 2.0.x in next 2 days)
-   * Coll_Lib_NBC - need george's review.
+   * Coll_Lib_NBC - need george's review.  Adds thread protection for opal_lists.  Josh says that George isn't sure if it's complete.
    
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.0>
    *
