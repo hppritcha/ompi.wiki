@@ -78,6 +78,12 @@
    * Went way too long
    * Bad time slot (not sure why), since we only had half of people we normally do.
 
+* PMIx update -  Decided to do a PMIx 2.0 release (what was going to be PMIx 3.0) - January time frame.
+* libevent update - they have put out an RC for 2.1.7 (OMPI 2.x is on libevent 2.0)
+   * 2 years of code changes, though most are not in our usage path.
+   * Still some, somewhat scarey changes in main path, so need to test well.  evaluate before adding to OMPI 2.x
+   * There is an external component for libevent, so there is that option.
+
 ### Status Updates:
 *
 
