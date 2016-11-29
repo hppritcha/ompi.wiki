@@ -60,8 +60,10 @@
    * mail from our AWS instance is not getting to us.
 * Biggest failures we saw in 2.0.x and 2.1.x
    * OSHMEM - BTL fix, fixed  a bunch of things, but still a few errors (Segv), Put or Get not registered location.
-      * needs investigation.
-
+      * Jeff will make a ticket for few remaining OSHMEM failures.
+* Sylvain seeing a bunch of errors in master oob/ud components
+   * mostly timeouts.  not sure if hanging, or really slow.
+   * 
 
 ### MTT Dev status:
 *
