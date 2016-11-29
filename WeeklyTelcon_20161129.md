@@ -47,6 +47,8 @@
 
 * OMPI 2.1
    * THE blocking issue is PMIx.
+   * The BSD patcher - Nathan's been asked to work on it.  Graceful fail is fine.
+
 
 
 
@@ -54,7 +56,11 @@
    *
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
-* 
+* No morning messages still.  Need to pester Brian about.  Apparently not allowed to make changes until after the new year.
+   * mail from our AWS instance is not getting to us.
+* Biggest failures we saw in 2.0.x and 2.1.x
+   * OSHMEM - BTL fix, fixed  a bunch of things, but still a few errors (Segv), Put or Get not registered location.
+      * needs investigation.
 
 
 ### MTT Dev status:
