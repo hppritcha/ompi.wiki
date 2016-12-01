@@ -13,6 +13,7 @@
 Please both register (link to register: TBD) and add your name to the wiki list below if you are coming to the meeting:
 
 1. Ralph Castain (Intel)
+2. George Bosilca (UTK)
 
 # Topics Still To Discuss
 
