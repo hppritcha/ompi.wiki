@@ -1,8 +1,8 @@
 # January 2017 Open MPI Developer's Meeting
 
 # Logistics:
-* Start: 9am, ...
-* Finish: 1pm, ...
+* Start: 9am, Jan 24th
+* Finish: 1pm, Jan 26th
 * Location: TBD, San Jose, CA, USA
 * Attendance fee: NONE
 
