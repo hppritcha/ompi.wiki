@@ -14,6 +14,7 @@ Please both register (link to register: TBD) and add your name to the wiki list 
 
 1. Ralph Castain (Intel)
 2. George Bosilca (UTK)
+3. Shinji Sumimoto (Fujitsu)
 
 # Topics Still To Discuss
 
