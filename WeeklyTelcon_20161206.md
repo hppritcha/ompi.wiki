@@ -65,17 +65,26 @@
       * Issue a SIGTERM, go into a timer event, to issue the SIGKILL.
       * mpirun and daemon exit and leave the event library, and never fire the timer event to finish cleanup.
       * why we're getting zombies.  Not trivial to solve.  Ralph going to work on some more this week.
-   * STAT Debugger:  PR #2411.
-      * Ralph added 2 more commits to his fork, but need LLNL to test (they're out for 1 week).
-      * Not a blocker for 2.0.x (IBM can pull directly into Spectrum MPI).
-   * Any other blockers for 2.0.2? 
+      * Is this a blocker?  yes, because now remote procs will now only get a SIGTERM, but not a SIGKILL.
+      * A regression from 1.8 behavior.
+      * Ralph has an idea for a simpler fix, should have it today.
+   * Any other blockers for 2.0.2?
+      * Open a new [Issue 2505](https://github.com/open-mpi/ompi/issues/2505) - osc_pt2pt **wrong answer**.  Pretty vanilla one sided test case.
       * blocker: HColl Context Free (PR on 1.10.5, but Mellanox will PR to 2.0.x in next 2 days)
-   * Coll_Lib_NBC - need george's review.  Adds thread protection for opal_lists.  Josh says that George isn't sure if it's complete.
-   * PR 2461 - in 2.x 
-   * If people are not testing with Async modex + _____, maybe they should.
+         * Still not in master - wondering if there is a reason.  No one at Mellanox has merged it into Master.
+         * Artem will talk to josh to pull into master.
+   * Giles pushed a bunch to master, and was curious if it was an accident.
+   * Question - Accidental push to master is possible.  May want to look at the direction of going through PR.
+      * Add to face to face agenda.
+
+* Next week SPI director will be on call.
+
+   * If people are not testing with PMIx Async modex + drop through barriers, maybe they should.
       * for libraries that want all endpoints in Init, using PMIx_Dstore shows 15% improvement.
-* Schedule - Looking for release of 2.0.2 end of week.  If everything goes well.
-   
+   * Collect the data fixed in master.
+   * Mellanox is testing 2.1.  until this fix comes in, collect the data.  with UCX, any back-end would work.
+      * because on first message will block until endpoint is available.
+
 * PMIx update
    * A couple of outstanding issues with the dstore.
       * performance on power architecture.
