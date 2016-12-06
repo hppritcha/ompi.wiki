@@ -38,8 +38,13 @@
    * If we want to sign a contract for venue, they make sure that subproject has the funds to pay if no one comes to venue.
 * No fundraising requirements on member projects.
    * Just help projects come up with ways to fund themselves.  Inkscape, twisted, piepie, Selineum.
-
-
+* Software licensing
+   * Available if there are problems.
+   * Some Copy-left ask for help with enforcement.
+   * Some have had to relicense.
+   * A lot of licensing expertise.
+   * Have helped with attribution requirements of permissive licensing.
+   * require that the software is "free" and "open" based on ____ definitions.
 
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.5>
