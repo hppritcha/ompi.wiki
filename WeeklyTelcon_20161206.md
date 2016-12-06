@@ -6,7 +6,7 @@
 * Geoff Paulsen
 * Artem Polyakov
 * Jeff Squyres
-* Karen (Conservancy)
+* Karen (Software Freedom Conservancy)
 * Josh Hursey
 * Ralph
 * Todd Kordenbrock
