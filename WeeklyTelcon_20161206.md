@@ -84,6 +84,7 @@
 * OMPI 2.1
    * THE blocking issue is PMIx.
    * The BSD patcher - Nathan's been asked to work on it.  Graceful fail is fine.
+   * Fuzzy, estimate for End of January.
 
 
 
