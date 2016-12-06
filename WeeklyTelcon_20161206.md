@@ -6,15 +6,41 @@
 * Geoff Paulsen
 * Artem Polyakov
 * Jeff Squyres
-* Karen (Software Freedom Conservancy)
+* Karen (Executive Director - Software Freedom Conservancy)
 * Josh Hursey
 * Ralph
-* Todd Kordenbrock
-* Slyvian Jeaugey
+* Todd Kordenbrock (HPE @ Sandia)
+* Slyvian Jeaugey Nvidia.
 
 
 ---
 ## Agenda
+### [Conservancy](https://sfconservancy.org/) (Karen) 
+* Introductions.
+* Do you have a feel for if the Conservancy would want to invite us?
+   * Yes, your application looks good, and would expect that they would invite us.
+* We have an invite from SPI that expires in January, that drives the Open MPI time-table.
+   * Karen will try to speed up an invite, so we know if we have an invite.
+* SPI and Conservancy are different organizations, as they have different functions.
+   * Chances are you'll need one or the other, but need to consider what we need.
+* Differences:
+   * SPI is a different legal model.  Just affiliating with SPI.  To use SPI to hold funds, and disperses it similarly on a grant making process (case-by-case).  It's a loose affiliation.
+   * SPI is more bare-bones, will do finances, but not it's main push.
+   * Conservancy has paid people, but SPI is volunteers.
+   * Organizations become a part of Conservancy.  The project has a legal status.  Conservancy can then execute contracts for them.
+      * Have hired contractors, do paperwork.
+   * 10% from projects (doesn't cover 1% of Conservancy costs).  Have to do extra fund raising.
+* corporate members - 
+   * Require projects to establish governance mechanisms.
+   * We need an official body in place to
+* Decided we don't need different legal protections to safeguard different projects from one another.
+   * Charity, and unlikely target for lawsuit.
+   * If we want to sign a contract for venue, they make sure that subproject has the funds to pay if no one comes to venue.
+* No fundraising requirements on member projects.
+   * Just help projects come up with ways to fund themselves.  Inkscape, twisted, piepie, Selineum.
+
+
+
 ### Review 1.10
 * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.5>
    * 10 open PRs on 1.10.5 - Newly changed in GITHUB - look closely under topic, should say if it's been approved).  2 approved, and 7 review required, and 1 pushed back.
