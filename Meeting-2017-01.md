@@ -16,6 +16,7 @@ Please both register (link to register: TBD) and add your name to the wiki list 
 2. George Bosilca (UTK)
 3. Shinji Sumimoto (Fujitsu)
 4. Howard Pritchard (LANL)
+5. Geoff Paulsen (IBM)
 
 # Topics Still To Discuss
 
@@ -33,3 +34,6 @@ Please both register (link to register: TBD) and add your name to the wiki list 
   * Default settings for v3.x
     * async modex = ON
     * no RTE barrier on init = ON
+  * What if any upgrade path for existing applications?  Recompile / relink applications?  Command line differences?
+* Performance improvements from master over v2.x?  Where do we need to work?
+* OMPIO improvements?
