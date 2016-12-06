@@ -59,7 +59,12 @@
 * Wiki: <https://github.com/open-mpi/ompi/wiki/Releasev20>
 * Blocker Issues: <https://github.com/open-mpi/ompi/issues?utf8=%E2%9C%93&q=is%3Aopen+milestone%3Av2.0.0+label%3Ablocker>
 * Known / ongoing issues to discuss
-   * 
+   * Signal - Hey, I'm seeing procs get killed with SIGKILL, but not being first hit by SIGTERM first.
+      * Ralph fixed, but then requirements changed.
+   * Other problem - Revealed the real problem.
+      * Issue a SIGTERM, go into a timer event, to issue the SIGKILL.
+      * mpirun and daemon exit and leave the event library, and never fire the timer event to finish cleanup.
+      * why we're getting zombies.  Not trivial to solve.  Ralph going to work on some more this week.
    * STAT Debugger:  PR #2411.
       * Ralph added 2 more commits to his fork, but need LLNL to test (they're out for 1 week).
       * Not a blocker for 2.0.x (IBM can pull directly into Spectrum MPI).
