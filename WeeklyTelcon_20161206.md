@@ -72,10 +72,14 @@
 * Schedule - Looking for release of 2.0.2 end of week.  If everything goes well.
    
 * PMIx update
-   * putting job data in the shared memory dstore.
-   * PR for this, shows memory improvements.
-   * Seeing some performance problems on Power Arch.  dstore is actually showing degradation.
-   * next week would be earliest for possible RC.
+   * A couple of outstanding issues with the dstore.
+      * performance on power architecture.
+      * Should help memory footprint at scale.
+   * Hope to roll a new 1.2 RC2 by friday.
+   * Will update PMIx and Open MPI master.
+   * On track for January Open MPI v2.1? PMIx and integrated with embedded.
+   * Josh and Artem feels like mid-january. of PMIx 1.2 + integration in Open MPI v2.1.0.
+
 
 * OMPI 2.1
    * THE blocking issue is PMIx.
