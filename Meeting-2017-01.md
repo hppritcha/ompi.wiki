@@ -3,7 +3,12 @@
 # Logistics:
 * Start: 9am, Jan 24th
 * Finish: 1pm, Jan 26th
-* Location: TBD, San Jose, CA, USA
+* Location:
+  * Cisco Building 2, 3800 Zanker Road, San Jose, California 95134
+  * Tuesday: Tihany conference room
+  * Wednesday: Szeged conference room
+  * Thursday: Esztergom conference room
+
 * Attendance fee: NONE
 
 # Location:
@@ -13,10 +18,11 @@
 Please both register (link to register: TBD) and add your name to the wiki list below if you are coming to the meeting:
 
 1. Ralph Castain (Intel)
-2. George Bosilca (UTK)
-3. Shinji Sumimoto (Fujitsu)
-4. Howard Pritchard (LANL)
-5. Geoff Paulsen (IBM)
+1. George Bosilca (UTK)
+1. Shinji Sumimoto (Fujitsu)
+1. Howard Pritchard (LANL)
+1. Geoff Paulsen (IBM)
+1. Jeff Squyres (Cisco)
 
 # Topics Still To Discuss
 
