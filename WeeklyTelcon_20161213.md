@@ -57,13 +57,6 @@
          * Nathan: that sounds like it could be it.  Can call Fence, but either in an epoch or not in an epoch.  When you try to do a true extent, we return the wrong extent, and wrong lower bound.  OMPI was seeing true
 
 
-
-   * If people are not testing with PMIx Async modex + drop through barriers, maybe they should.
-      * for libraries that want all endpoints in Init, using PMIx_Dstore shows 15% improvement.
-   * Collect the data fixed in master.
-   * Mellanox is testing 2.1.  until this fix comes in, collect the data.  with UCX, any back-end would work.
-      * because on first message will block until endpoint is available.
-
 * PMIx update
    * Last changes went in.  Josh is rolling a new RC.
    * Josh will update a PR for the v2.x branch.
@@ -99,22 +92,10 @@
 
 
 ### MTT Dev status:
-* Put up a PR for combination executor.  Still a bug in submitter.
-* Telcom tomorrow.
 
+### Next face-to-face
 * Face to Face in January - https://github.com/open-mpi/ompi/wiki/Meeting-2017-01
 
-* SC BOF
-   * Should we do 2.2 or 3.0?  Poll to the community.
-      * 87% said go for 3.0.
-   * Went way too long
-   * Bad time slot (not sure why), since we only had half of people we normally do.
-
-* PMIx update -  Decided to do a PMIx 2.0 release (what was going to be PMIx 3.0) - January time frame.
-* libevent update - they have put out an RC for 2.1.7 (OMPI 2.x is on libevent 2.0)
-   * 2 years of code changes, though most are not in our usage path.
-   * Still some, somewhat scarey changes in main path, so need to test well.  evaluate before adding to OMPI 2.x
-   * There is an external component for libevent, so there is that option.
 
 ### Status Updates:
 *
