@@ -23,6 +23,10 @@ Please both register (link to register: TBD) and add your name to the wiki list 
 1. Howard Pritchard (LANL)
 1. Geoff Paulsen (IBM)
 1. Jeff Squyres (Cisco)
+1. Andrew Friedley (Intel)
+1. Annu Dasari (Intel)
+1. Artem Polyakov (Mellanox)
+1. Nathan Hjelmn (LANL)
 
 # Topics Still To Discuss
 
