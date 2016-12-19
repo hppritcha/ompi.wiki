@@ -45,5 +45,8 @@ Please both register (link to register: TBD) and add your name to the wiki list 
     * async modex = ON
     * no RTE barrier on init = ON
   * What if any upgrade path for existing applications?  Recompile / relink applications?  Command line differences?
+    * If no need to rev major version, should we?
+  * Binary / API backards compatibility testing?  per commit?
 * Performance improvements from master over v2.x?  Where do we need to work?
-* OMPIO improvements?
+* OMPIO improvements - MPI persistant request extentions to allow picking up newer ROMIO (IBM?)
+* Moving verbosity, enable, priority, (and other?) parameters into the MCA super class to be shared across all MCA components?
