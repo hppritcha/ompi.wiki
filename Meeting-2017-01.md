@@ -42,11 +42,15 @@ Please both register (link to register: TBD) and add your name to the wiki list 
   * Select release managers
   * When do we branch?
   * Default settings for v3.x
-    * async modex = ON
-    * no RTE barrier on init = ON
+    * async modex = ON?
+    * no RTE barrier on init = ON?
   * What if any upgrade path for existing applications?  Recompile / relink applications?  Command line differences?
     * If no need to rev major version, should we?
-  * Binary / API backards compatibility testing?  per commit?
+  * Binary / API backwards compatibility testing?  per commit?
 * Performance improvements from master over v2.x?  Where do we need to work?
-* OMPIO improvements - MPI persistant request extentions to allow picking up newer ROMIO (IBM?)
+* OMPIO improvements - MPI persistent request extensions to allow picking up newer ROMIO (IBM?)
 * Moving verbosity, enable, priority, (and other?) parameters into the MCA super class to be shared across all MCA components?
+* Memory footprint reduction
+  * Critical on large-scale, complex architectures
+  * HWLOC topology tree is a driver - can we devise strategies for not holding this object in memory for the entire execution?
+  * See [this PR](https://github.com/open-mpi/ompi/pull/2629) for details and possible solutions
