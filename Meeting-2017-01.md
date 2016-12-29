@@ -28,6 +28,7 @@ Please both register (link to register: TBD) and add your name to the wiki list 
 1. Artem Polyakov (Mellanox)
 1. Nathan Hjelmn (LANL)
 1. Matias Cabral (Intel)
+1. Geoffroy Vallee (ORNL)
 
 # Topics Still To Discuss
 
