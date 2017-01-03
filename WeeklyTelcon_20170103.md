@@ -42,6 +42,7 @@
       * Need to have Nathan confirm that master branch works, then Ralph can backport memory fix to PMIx 1.2.x.
    * Ralph can look at other simple things to improve memory footprint.
 * PMIx 2.0 doesn't address memory footprint.
+* PMIx master now has new better integration with debuggers in PMIx reference server.  Will be MPIR v2 based, but just renaming of PMIx calls.
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
 * Need PMIx 1.2.x.  Don't want to go to PMIx 2.0 in Open MPI v2.1.x
