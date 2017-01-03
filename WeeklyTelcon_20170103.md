@@ -25,7 +25,8 @@
 * Over holidays Howard put out a v2.0.2 RC2
    * Tests all passed on x86.  Took forever for loop-spawn to pass.
    * Solaris compilers had some issues with dynamics.
-
+* discussed [issue 2644](https://github.com/open-mpi/ompi/issues/2644)
+   * Is this a blocker?  No, but would like a 2.0.3 to fix this.  May take a while to fix.
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
 *
