@@ -52,6 +52,7 @@ Generic Git information:
 
 ## Weekly Telecon Agendas / Meetings
 
+* [[Weekly Telecons - 2017|WeeklyTelcon-2017]]
 * [[Weekly Telecons - 2016|WeeklyTelcon-2016]]
 * [[Weekly Telecons - 2015|WeeklyTelcon-2015]]
 
