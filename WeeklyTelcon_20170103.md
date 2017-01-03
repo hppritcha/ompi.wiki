@@ -21,7 +21,7 @@
 ### Review [Milestones v1.10.6](https://github.com/open-mpi/ompi-release/milestones/v1.10.6)
 * Jeff created a non-blocker Issue/PR for a missing include, should PR to v1.10.x
 
-### Review [Milestones v2.0.2](https://github.com/open-mpi/ompi-release/milestones/v2.0.2)
+### Review [Milestones v2.0.2](https://github.com/open-mpi/ompi/milestones/v2.0.2)
 * Over holidays Howard put out a v2.0.2 RC2
    * Tests all passed on x86.  Took forever for loop-spawn to pass.
    * Solaris compilers had some issues with dynamics.
@@ -39,7 +39,7 @@
    * Ralph can look at other simple things to improve memory footprint.
 * PMIx 2.0 doesn't address memory footprint.
 
-### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
+### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
 * Need PMIx 1.2.x.  Don't want to go to PMIx 2.0 in Open MPI v2.1.x
 
 
