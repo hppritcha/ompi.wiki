@@ -31,6 +31,8 @@
    * Howard will talk to Jeff about this.
 * Discussed https://github.com/open-mpi/ompi/issues/2616 and https://github.com/open-mpi/ompi/issues/2643
    * fixed https://github.com/open-mpi/ompi/pull/2625 (dup of 2616?)
+* Also discussed https://github.com/open-mpi/ompi/issues/1654
+   * Nathan will look at this week to see if it's a blocker for v2.0.2.
 
 ### PMIx update
 * PMIx 1.2.0 was released
