@@ -9,20 +9,19 @@
 
 ---
 ## Agenda
-### Review Open Blockers
-   * All blockers <https://github.com/open-mpi/ompi/labels/blocker>
+### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
+   *
  
-### Review 1.10.x
-   * Milestones: <https://github.com/open-mpi/ompi-release/milestones/v1.10.6>
-
-### Review 2.0.x
-* Milestones: <https://github.com/open-mpi/ompi-release/milestones/v2.0.2>
-   * 
-
-### Review 2.x
+### Review [Milestones v1.10.6](https://github.com/open-mpi/ompi-release/milestones/v1.10.6)
    *
 
-### Re[Review Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
+### Review [Milestones v2.0.2](https://github.com/open-mpi/ompi-release/milestones/v2.0.2)
+   * 
+
+### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
+   *
+
+### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
    *
 
 ### Review Master MTT testing (https://mtt.open-mpi.org/)
