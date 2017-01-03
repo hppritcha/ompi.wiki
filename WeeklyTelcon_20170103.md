@@ -22,7 +22,7 @@
 ### Review 2.x
    *
 
-### Review Master PRs
+### Review Master PRs <https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster>
    * Is there a way to just query all PRs that are open (un-merged) with target of master?
 
 
