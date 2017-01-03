@@ -33,6 +33,16 @@
 ### MTT Dev status:
 *
 
+### Unique Topics
+   * complete the SPI on-boarding process
+      * move funds, domains, etc.
+   * MTT problems
+      * server “stalled” over holiday
+      * no daily summaries being delivered
+   * Nightly build problems
+      * no build report messages
+
+
 ### Status Updates:
 *
 
