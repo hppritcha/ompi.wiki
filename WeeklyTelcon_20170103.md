@@ -29,6 +29,7 @@
    * Is this a blocker?  No, but would like a 2.0.3 to fix this.  May take a while to fix.
 * Had to do some hacking to build_rpm.sh script.
    * Howard will talk to Jeff about this.
+* Discussed https://github.com/open-mpi/ompi/issues/2616 and https://github.com/open-mpi/ompi/issues/2643
 
 ### PMIx update
 * PMIx 1.2.0 was released
@@ -48,7 +49,11 @@
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-*
+* MTT problems
+   * server “stalled” over holiday
+      * There is a script that runs every year to generate a new table.
+      * Though Josh did that a few weeks ago.  Josh 
+   * no daily summaries being delivered (Brian will look at it)
 
 ### MTT Dev status:
 *
@@ -57,9 +62,6 @@
 ### Exceptional topics
 * complete the SPI on-boarding process
    * move funds, domains, etc.
-* MTT problems
-   * server “stalled” over holiday
-   * no daily summaries being delivered
 * Nightly build problems
    * no build report messages
 
