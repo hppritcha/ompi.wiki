@@ -25,14 +25,16 @@
    *
 
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-* 
-
+   *
 
 ### MTT Dev status:
-*
+   *
+
+### Exceptional topics
+   *
 
 ### Status Updates:
-*
+   *
 
 ---
 ### Status Update Rotation
