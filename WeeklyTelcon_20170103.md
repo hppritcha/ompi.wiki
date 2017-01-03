@@ -27,6 +27,8 @@
    * Solaris compilers had some issues with dynamics.
 * discussed [issue 2644](https://github.com/open-mpi/ompi/issues/2644)
    * Is this a blocker?  No, but would like a 2.0.3 to fix this.  May take a while to fix.
+* Had to do some hacking to build_rpm.sh script.
+   * Howard will talk to Jeff about this.
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
 *
