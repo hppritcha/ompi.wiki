@@ -30,6 +30,7 @@
 * Had to do some hacking to build_rpm.sh script.
    * Howard will talk to Jeff about this.
 * Discussed https://github.com/open-mpi/ompi/issues/2616 and https://github.com/open-mpi/ompi/issues/2643
+   * fixed https://github.com/open-mpi/ompi/pull/2625 (dup of 2616?)
 
 ### PMIx update
 * PMIx 1.2.0 was released
