@@ -35,7 +35,7 @@
 * PMIx 1.2.1
    * found an unexpected thing that boris and artem fixed.
    * Some memory footprint things to fix (really bad on KNL or other high PPN nodes)
-      * Need to have Nathan confirm that v1.2.1 branch works.
+      * Need to have Nathan confirm that master branch works, then Ralph can backport memory fix to PMIx 1.2.x.
    * Ralph can look at other simple things to improve memory footprint.
 * PMIx 2.0 doesn't address memory footprint.
 
