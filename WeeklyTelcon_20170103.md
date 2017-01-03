@@ -30,8 +30,18 @@
 * Had to do some hacking to build_rpm.sh script.
    * Howard will talk to Jeff about this.
 
+### PMIx update
+* PMIx 1.2.0 was released
+* PMIx 1.2.1
+   * found an unexpected thing that boris and artem fixed.
+   * Some memory footprint things to fix (really bad on KNL or other high PPN nodes)
+      * Need to have Nathan confirm that v1.2.1 branch works.
+   * Ralph can look at other simple things to improve memory footprint.
+* PMIx 2.0 doesn't address memory footprint.
+
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
-*
+* Need PMIx 1.2.x.  Don't want to go to PMIx 2.0 in Open MPI v2.1.x
+
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 *
