@@ -8,10 +8,10 @@
 * Artem Polyakov (Mellanox)
 * Edgar Garbriel
 * Geoffroy Vallee
-* George
+* George (UTK)
 * Howard
 * Ralph
-* Sylvain Jeaugey
+* Sylvain Jeaugey (Nvidia)
 * Todd Kordenbrock
 * Geoff Paulsen
 
@@ -65,12 +65,17 @@
 ### Exceptional topics
 * complete the SPI on-boarding process
    * move funds, domains, etc.
-* Nightly build problems
-   * no build report messages
+* Jeff and Ralph will discuss and make it happen.
 
 ---
 ### Status Updates:
-*
+* Cisco -
+* ORNL - David Bernholt - manage folks who contribute to OMPI in past.
+   * New project - new Exa scale project.
+      * Whole proposal - would be happy to show a few slides, in an upcoming telecon or face to face.
+   * Wants to get more connected with OMPI team.  Most folks have been off for last few weeks.
+* UTK - focus on thread safety and GPU support.
+* Nvidia - Did some heavy modifications on their MTT cluster before Christmas.  Seems a bit slower, and not sure why.  Need to look at that.
 
 ### Status Update Rotation
 1. Cisco, ORNL, UTK, NVIDIA
