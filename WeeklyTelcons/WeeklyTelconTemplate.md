@@ -11,7 +11,7 @@
 ## Agenda
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
    *
- 
+
 ### Review [Milestones v1.10.6](https://github.com/open-mpi/ompi-release/milestones/v1.10.6)
    *
 
