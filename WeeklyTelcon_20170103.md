@@ -3,20 +3,29 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
-* 
-* 
+* David Bernholt (Oakridge)
+* Jeff Squyres (Cisco)
+* Artem Polyakov (Mellanox)
+* Edgar Garbriel
+* Geoffroy Vallee
+* George
+* Howard
+* Ralph
+* Sylvain Jeaugey
+* Todd Kordenbrock
+* Geoff Paulsen
 
 ---
 ## Agenda
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
-*
-
 ### Review [Milestones v1.10.6](https://github.com/open-mpi/ompi-release/milestones/v1.10.6)
-*
+* Jeff created a non-blocker Issue/PR for a missing include, should PR to v1.10.x
 
 ### Review [Milestones v2.0.2](https://github.com/open-mpi/ompi-release/milestones/v2.0.2)
-* 
+* Over holidays Howard put out a v2.0.2 RC2
+   * Tests all passed on x86.  Took forever for loop-spawn to pass.
+   * Solaris compilers had some issues with dynamics.
+
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
 *
