@@ -57,4 +57,6 @@ Please both register (link to register: TBD) and add your name to the wiki list 
   * HWLOC topology tree is a driver - can we devise strategies for not holding this object in memory for the entire execution?
   * See [this PR](https://github.com/open-mpi/ompi/pull/2629) for details and possible solutions
 * Jeff/Howard: issue / PR cleanup
-  * Let's review all old issues and PRs.  For those that are still relevant, let's assign milestones.
+  * Let's review all old issues and PRs.
+  * For those that are still relevant, let's assign milestones.
+  * And let's close those that are no longer relevant.
