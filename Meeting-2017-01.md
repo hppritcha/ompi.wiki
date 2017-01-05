@@ -60,3 +60,6 @@ Please both register (link to register: TBD) and add your name to the wiki list 
   * Let's review all old issues and PRs.
   * For those that are still relevant, let's assign milestones.
   * And let's close those that are no longer relevant.
+* OMPI v2.1 planning
+  * PMIx v1.2.1 or v2.0?
+    * Memory footprint reductions required for scalability - how urgent in a release branch?
