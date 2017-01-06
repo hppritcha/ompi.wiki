@@ -33,6 +33,7 @@ Please both register (link to register: TBD) and add your name to the wiki list 
 
 # Topics Still To Discuss
 
+* Overview of new DOE Exascale (ECP) project focusing on Open MPI
 * Should we allow variadiac macros?  They're part of C99.
   * E.g., OBJ_NEW to allow constructors with arguments.
 * `btl`s are opened even if `pml` and `osc` components will not use them.
