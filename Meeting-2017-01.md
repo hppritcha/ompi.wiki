@@ -63,3 +63,5 @@ Please both register (link to register: TBD) and add your name to the wiki list 
 * OMPI v2.1 planning
   * PMIx v1.2.1 or v2.0?
     * Memory footprint reductions required for scalability - how urgent in a release branch?
+* OpenMP + OMPI
+  * Can we use PMIx to coordinate binding between the layers and the RM?
