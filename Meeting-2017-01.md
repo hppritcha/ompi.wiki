@@ -67,3 +67,4 @@ Please both register (link to register: TBD) and add your name to the wiki list 
     * Memory footprint reductions required for scalability - how urgent in a release branch?
 * OpenMP + OMPI
   * Can we use PMIx to coordinate binding between the layers and the RM?
+* Performance Regression Monitoring options (e.g. a dashboard?)
