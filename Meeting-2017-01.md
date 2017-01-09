@@ -68,4 +68,6 @@ Please both register (link to register: TBD) and add your name to the wiki list 
     * Memory footprint reductions required for scalability - how urgent in a release branch?
 * OpenMP + OMPI
   * Can we use PMIx to coordinate binding between the layers and the RM?
-
+* Do we still care about 32 bit on x86 platforms?
+  * I.e., should we disable it in configure?
+  * Only asking just to trim cases that we don't care about -- there's no specific technical reason to kill / keep 32 bit on x86.
