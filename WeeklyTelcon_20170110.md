@@ -33,16 +33,17 @@
 
 ---
 ### Exceptional topics
-*
+* Progress thread in v2.0.x - always off?  Should we remove all code that references it?  Do we need configury to enable?  something else?
+
 
 ---
 ### Status Updates:
 *
 
 ### Status Update Rotation
-1. Cisco, ORNL, UTK, NVIDIA
 1. Mellanox, Sandia, Intel
 1. LANL, Houston, IBM, Fujitsu
+1. Cisco, ORNL, UTK, NVIDIA
 
 ---
 ### Back to 2017 [[WeeklyTelcon-2017]]
