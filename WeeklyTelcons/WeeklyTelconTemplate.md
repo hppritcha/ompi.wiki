@@ -3,9 +3,17 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
-* 
-* 
+* Geoff Paulsen
+* Jeff Squyres
+* Artem Polyakov
+* Brian Barrett
+* George
+* Howard
+* josh Hursey
+* Josh Ladd
+* Ralph
+* Ryan Grant (SNL)
+* Todd Kordenbrock
 
 ---
 ## Agenda
