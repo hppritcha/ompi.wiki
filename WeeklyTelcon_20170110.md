@@ -76,6 +76,9 @@
    * orte is locked to yes, ompi is locked to off.
    * not in v2.x series.
    * George - Right now only TCP supports an internal progress thread.
+   * Issue is that `OPAL_ENABLE_PROGRESS_THREADS` is hard coded to `0` [here](https://github.com/open-mpi/ompi/blob/master/config/opal_configure_options.m4#L505-L509) and displayed to the user via `ompi_info` [here](https://github.com/open-mpi/ompi/blob/master/ompi/tools/ompi_info/param.c#L301-L307)
+      * Since that is always displayed as `no` it can be misleading to the user.
+      * There are a number of places in the code that still reference this variable, but are effectively dead code.
 * Still everything on track for January face to face?
    * Yes, wiki page updated with location.
 
