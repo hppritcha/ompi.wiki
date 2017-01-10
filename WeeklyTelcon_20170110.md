@@ -30,7 +30,13 @@
 ### Review [Milestones v2.0.2](https://github.com/open-mpi/ompi-release/milestones/v2.0.2)
 * Will need another RC to fix issue 2678/2679 (master) not merged yet.
    * AMD save/restore all bits of register.  Only happens with -fPIC and -O(2? or 3?)
-
+   * will merge 2.0.2 of this after CI finishes.
+* Building for Ubuntu, had to set built in atomics for ppc64 to get FIFO to work.
+   * Issue 2677 - But when we try atomics for ppc64 with -m32, make distcheck find another issue.
+      * on ppc use a much faster algo.  Nathan will look at.
+   * Think we dealt with on Master, but may not have brought over.
+      * Nathan added a check to see if 64bit was there.  Saw similar on Intel 32bit virtual machine.
+   
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
 *
