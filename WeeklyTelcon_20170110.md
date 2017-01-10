@@ -3,9 +3,17 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* 
-* 
-* 
+* Geoff Paulsen
+* Jeff Squyres
+* Artem Polyakov
+* Brian Barrett
+* George
+* Howard
+* josh Hursey
+* Josh Ladd
+* Ralph
+* Ryan Grant (SNL)
+* Todd Kordenbrock
 
 ---
 ## Agenda
@@ -13,10 +21,14 @@
 *
 
 ### Review [Milestones v1.10.6](https://github.com/open-mpi/ompi-release/milestones/v1.10.6)
-*
+* Ralph put in the approved stuff this morning.
+* Still 7 PRs that need review.
+* No schedule yet.
+* Want to check that 2678 doesn't impact 1.10, but think it might.
 
 ### Review [Milestones v2.0.2](https://github.com/open-mpi/ompi-release/milestones/v2.0.2)
-* 
+* Will need another RC to fix issue 2679 (master) not merged yet.
+
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
 *
