@@ -14,6 +14,7 @@
 * Ralph
 * Ryan Grant (SNL)
 * Todd Kordenbrock
+* Nathan
 
 ---
 ## Agenda
@@ -27,7 +28,8 @@
 * Want to check that 2678 doesn't impact 1.10, but think it might.
 
 ### Review [Milestones v2.0.2](https://github.com/open-mpi/ompi-release/milestones/v2.0.2)
-* Will need another RC to fix issue 2679 (master) not merged yet.
+* Will need another RC to fix issue 2678/2679 (master) not merged yet.
+   * AMD save/restore all bits of register.  Only happens with -fPIC and -O(2? or 3?)
 
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
