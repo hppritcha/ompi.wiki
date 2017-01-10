@@ -61,10 +61,10 @@
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-* Still not getting email from Amazon instance.
-* Cron email Brian every day that it ran.
-* Mail Authentication issue?
-
+* Still not getting email from AWS instance.
+   * Cron email Brian every day that it ran.
+   * Mail Authentication issue?
+   * Should have an outgoing log from AWS instance.
 
 ### MTT Dev status:
 *
