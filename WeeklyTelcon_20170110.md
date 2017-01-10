@@ -71,7 +71,13 @@
 
 ---
 ### Exceptional topics
-* Progress thread in v2.0.x - always off?  Should we remove all code that references it?  Do we need configury to enable?  something else?
+* Progress thread in v2.0.x
+   * ompi_info - always shows as off.   Dead code down in BTLs, should we remove?
+   * orte is locked to yes, ompi is locked to off.
+   * not in v2.x series.
+   * George - Right now only TCP supports an internal progress thread.
+* Still everything on track for January face to face?
+   * Yes, wiki page updated with location.
 
 
 ---
