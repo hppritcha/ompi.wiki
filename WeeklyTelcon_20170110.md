@@ -43,12 +43,28 @@
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
 *
 
+### PMIx update
+* IBM Thinking is for Open MPI v2.1, would like move to PMIx 2.0
+   * IBM is doing work for PMIx 2.0 component for OMPI v2.1.
+      * IBM can support via external component
+   * What does Open MPI want to do?
+   * Need PMIx 2.0 to release before OMPI v2.1 if we choose to adapt.
+   * Been running PMIx 2.0 on OMPI master for a while now.
+* Two steakholders for OMPI v2.1: IBM, Mellanox
+   * IBM can use external component (working on doing that work now)
+   * Mellanox prefers the PMIx v1.2.
+   * 
+* PMIx v1.2.1 update - problem, we were overwriting 
+
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 *
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-*
+* Still not getting email from Amazon instance.
+* Cron email Brian every day that it ran.
+* Mail Authentication issue?
+
 
 ### MTT Dev status:
 *
