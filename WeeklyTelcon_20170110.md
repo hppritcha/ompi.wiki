@@ -26,6 +26,8 @@
 * Still 7 PRs that need review.
 * No schedule yet.
 * Want to check that 2678 doesn't impact 1.10, but think it might.
+* 1.10.6 has an issue with patcher, but thoughts are not to drive a 1.10.6.
+* 
 
 ### Review [Milestones v2.0.2](https://github.com/open-mpi/ompi-release/milestones/v2.0.2)
 * Will need another RC to fix issue 2678/2679 (master) not merged yet.
