@@ -72,3 +72,14 @@ Please both register (link to register: TBD) and add your name to the wiki list 
 * Do we still care about 32 bit on x86 platforms?
   * I.e., should we disable it in configure?
   * Only asking just to trim cases that we don't care about -- there's no specific technical reason to kill / keep 32 bit on x86.
+* Per https://www.mail-archive.com/devel@lists.open-mpi.org/msg19874.html:
+  * Are the defaults hostile to running by default on RoCE?
+  * Is the btl openib code bit-rotted / defunct?  Should we amend the docs and disable/remove the code?
+* Continuation of `-prot` forward-adaptation proposal from IBM (which got morphed into `-net` discussions in February and August 2016 meetings)
+  * Previous meeting notes indicate that the schitzo framework could be useful here
+    * Initial proposal: see point 20 in https://github.com/open-mpi/ompi/wiki/Meeting-2016-02
+    * Discussion: search for `-net` in the Feb meeting minutes: https://github.com/open-mpi/ompi/wiki/Meeting-2016-02-Minutes
+    * Further discussion: search for `-net` in the Aug meeting minutes: https://github.com/open-mpi/ompi/wiki/Meeting-Minutes-2016-08
+* Update: IBM features coming upstream
+  * Hook framework (e.g., for implementing licensing)
+
