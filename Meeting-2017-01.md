@@ -81,6 +81,8 @@ Please both register (link to register: TBD) and add your name to the wiki list 
     * Initial proposal: see point 20 in https://github.com/open-mpi/ompi/wiki/Meeting-2016-02
     * Discussion: search for `-net` in the Feb meeting minutes: https://github.com/open-mpi/ompi/wiki/Meeting-2016-02-Minutes
     * Further discussion: search for `-net` in the Aug meeting minutes: https://github.com/open-mpi/ompi/wiki/Meeting-Minutes-2016-08
+* Discuss work remaining to do for [Issue #2151](https://github.com/open-mpi/ompi/issues/2151)
+  * Discussion started at SC'16, but no progress since then.
 * Update: IBM features coming upstream
   * Hook framework (e.g., for implementing licensing)
 
