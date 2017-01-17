@@ -98,10 +98,22 @@
 ---
 ### Exceptional topics
 * Face 2 Face - did not expect 15 people, so conf loom, so location will probably change.  Jeff will send out a note.
+* Anything with SPI? 
+   * http://www.spi-inc.org/projects/open-mpi/
+   * All good to go.  We're official now.  Jeff and Ralph just needs to close the loop on this.
+   * Lobbying Github to change us to a non-profit - going back and forth.
+   * Ralph and Jeff need to finish on-boarding with SPI.
 
 ---
 ### Status Updates:
-*
+* Mellanox - doing a lot with UCX - Deploying to customer sites.
+   * had some performance analysis - dashboard monitoring proposal for face2face.
+   * Something on the dev-list in last 48 hours.  KNEM + Yalla on 2.0.1
+      * Ideas: Mellanox HPCX Open MPI - is compiled with KNEM, but KNEM not activated on cluster.
+   * Shouldn't vader just run-without it if not there?
+      * MXM also barking because it can't find KNEM.
+      * Set BLT vader copy mechanicms to CMA or NONe if kernel 2.x
+      * KNEM might be a little faster than CMA.
 
 ### Status Update Rotation
 1. Cisco, ORNL, UTK, NVIDIA
