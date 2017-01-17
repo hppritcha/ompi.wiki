@@ -43,7 +43,13 @@
    * Don't like the idea of changing behavior in minor update.
    * We went with user having to specify in non-managed cases.
       * Master does not do this today.
-   * 
+   * All in notes from last face 2 face.
+   * hash this out at face2face next week.
+* 2724 - porting for additional signals
+   * minor change in behavior - it's be surprising if anyone is relying on us NOT forwarding a signlal.
+   * in 1.10 the child processes were in same process group as orted.  So people were relying on hitting an orted with a signal, all children getting it.  But now we need to trap and forward.
+   * There are signals that people have come to rely on.  Probably want.
+   * agreed to merge in.
 
 ### PMIx update
 * 
