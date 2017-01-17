@@ -90,11 +90,14 @@
 
 
 ### MTT Dev status:
-*
+* Python stuff - Ralph sees a bunch of mtt failures he needs to look at.
+   * Should re-start a telcom on this... haven't since December.
+   * Will get MTT telcom going again.
+* Got MTT emails restored.
 
 ---
 ### Exceptional topics
-*
+* Face 2 Face - did not expect 15 people, so conf loom, so location will probably change.  Jeff will send out a note.
 
 ---
 ### Status Updates:
