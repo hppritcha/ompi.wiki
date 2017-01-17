@@ -97,7 +97,9 @@
 
 ---
 ### Exceptional topics
-* Face 2 Face - did not expect 15 people, so conf loom, so location will probably change.  Jeff will send out a note.
+* Face 2 Face
+   * did not expect 15 people, so location will probably change.  Jeff will send out a note.
+   * Please add agenda items to face2face.  Those are not in order, so just add to bottom.
 * Anything with SPI? 
    * http://www.spi-inc.org/projects/open-mpi/
    * All good to go.  We're official now.  Jeff and Ralph just needs to close the loop on this.
@@ -114,6 +116,13 @@
       * MXM also barking because it can't find KNEM.
       * Set BLT vader copy mechanicms to CMA or NONe if kernel 2.x
       * KNEM might be a little faster than CMA.
+* Sandia
+   * Before holiday, implemented some non-contig atomic
+   * MTT broke - hope to fix this weekend.
+   * Intel fixed some bugs recently (DBM mostly)
+      * most of time on PMIx.
+   
+
 
 ### Status Update Rotation
 1. Cisco, ORNL, UTK, NVIDIA
