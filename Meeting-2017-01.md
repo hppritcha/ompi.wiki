@@ -8,13 +8,22 @@
 
 # Location:
 
-* Cisco Building 2, 3800 Zanker Road, San Jose, California 95134
-  * Tuesday: Tihany conference room
-  * Wednesday: Szeged conference room
-  * Thursday: Esztergom conference room
+* Tuesday
+  * Cisco Building 6, 375 E Tasman Dr, Milpitas, CA 95035
+  * https://goo.gl/maps/WEnxXAatcRA2
+  * Pissarro conference room, 4th floor
+* Wednesday
+  * Cisco Building I (capitol letter I), 285 W Tasman Dr, San Jose, CA 95134
+  * https://goo.gl/maps/yp53M5nKBsQ2
+  * Kodiak conference room, 2nd floor
+* Thursday
+  * Cisco Building 2, 3800 Zanker Road, San Jose, California 95134
+  * https://goo.gl/maps/z3NBLPVFRWr
+  * Eger conference room, 3rd floor
 
 # Attendees
-Please both register (link to register: TBD) and add your name to the wiki list below if you are coming to the meeting:
+
+Please add your name to the wiki list below if you are coming to the meeting:
 
 1. Ralph Castain (Intel)
 1. George Bosilca (UTK)
