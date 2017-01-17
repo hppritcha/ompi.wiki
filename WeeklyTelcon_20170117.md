@@ -62,9 +62,17 @@
       * PMIx folks in favor of earlier testing of PMIx 1.2.0, and then pickup PMIx 1.2.1 for code-correctness.
    * Some reports of folks having issues on Titan.  Does that come into play here?
       * No, it's a known issue.  But don't think we should react to this yet, since their use-case is very different from Open MPI.
+   * someone file a bug (blocker) to pickup PMIx 1.2.1 (josh)
+   * How should we test to stress?
+      * just launching in general for now.
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
-* 
+* PMIx is biggest thing.
+* Ralph has a fix that we need before 2.1, otherwise we'll have problems like Trinity.
+* mpirun is running on login node (different than compute node).
+   * PMIx sees this (different than mpirun node), and so ranks send their topology nodes back to mpirun.  This consumes a lot of time!
+   * new mca parameter to request no-one but first rank to send topology strings.
+   * It won't solve eventual trinity problem (compute nodes of different types).
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 *
@@ -72,7 +80,10 @@
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * Mellanox cluster is dying somehow.  Will look into.
-
+* MTT an Open Shmem - 
+   * Giles said you're just running all OSHMEM tests, and expecting them all to pass.
+   * Jeff looked at latest 
+   * Jeff sent them a patch, to help us run OSHMEM tests.  This should 
 ### MTT Dev status:
 *
 
