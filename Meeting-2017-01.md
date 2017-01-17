@@ -84,4 +84,5 @@ Please both register (link to register: TBD) and add your name to the wiki list 
   * Discussion started at SC'16, but no progress since then.
 * Update: IBM features coming upstream
   * Hook framework (e.g., for implementing licensing)
+* Revisit ```--host``` and ```--hostfile``` behavior.  See [PR #1353](https://github.com/open-mpi/ompi/issues/1353)
 
