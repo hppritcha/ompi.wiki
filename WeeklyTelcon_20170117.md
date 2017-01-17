@@ -4,7 +4,15 @@
 
 ## Attendees
 * Geoff Paulsen
-
+* Ralph
+* Howard
+* Josh Hursey
+* Josh Ladd
+* Nathan Hjelm
+* Sylvain Jeaugey
+* Todd Kordenbrock
+* David Bernholdt
+* Geoffroy Vallee
 
 ---
 ## Agenda
@@ -12,12 +20,32 @@
 *
 
 ### Review [Milestones v1.10.6](https://github.com/open-mpi/ompi-release/milestones/v1.10.6)
-* Ralph put in the approved stuff this morning.
-* Still 7 PRs that need review.
-* No schedule yet.
-* Want to check that 2678 doesn't impact 1.10, but think it might.
+* 1.10.6 will be needed.
+* Still 5 PRs that need review (Jeff and Giles)
+* Estimated schedule: RC this week, check the issues, want by end of the month.  
+* From last week: Want to check that 2678 doesn't impact 1.10, but think it might.  -O3 optimization.
+   * Ralph already merged in.
 
 ### Review [Milestones v2.0.2](https://github.com/open-mpi/ompi-release/milestones/v2.0.2)
+* want to verify that 1654 was fixed by Nathan's Pull Request.
+   * Nathan - we were freeing deleted VMAs in memory path.  Nathan put them on a list, and clean it up from next instant, which will never be called from a memory hook.
+* Closing 2666 - Paul Hargrove found issues with his install (OSX), when he fixed, it went away.
+* Jeff needs to review 2728 - 
+* Pull 2730 and related on 2.x
+* Curious about -hostfile change.  Is this a change in our behavior?
+   * Yes, if you saw -host on 2.0 today, and no -n it will launch only 1 process.
+   * With the change, it will auto-detect how many slots for that host.
+   * We decided last face to face not to make changes like this in a minor change.
+      * the problem that surfaces, then there is a fundamental difference between -host foo, and put foo in hostfile.
+   * Decision make host and hostfile behave the same.
+   * Make the user specify if you're in a non-resource managed environment.
+   * if you saw foo in a hostfile, we auto-detect slots
+   * Don't like the idea of changing behavior in minor update.
+   * We went with user having to specify in non-managed cases.
+      * Master does not do this today.
+   * 
+
+### PMIx update
 * 
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
