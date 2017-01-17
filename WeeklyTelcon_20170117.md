@@ -50,19 +50,28 @@
    * in 1.10 the child processes were in same process group as orted.  So people were relying on hitting an orted with a signal, all children getting it.  But now we need to trap and forward.
    * There are signals that people have come to rely on.  Probably want.
    * agreed to merge in.
+* Put in Memheap refactoring.
+* Otherwise, 2.0.2 will probably do one more RC (before -hostfile / -host).  Howard 
 
 ### PMIx update
-* 
+* Artem will start on it in next few hours or so.
+* If we bring PR in, we can begin PMIx testing with 1.2.0, and then ship with 1.2.1.  Alternatively we can do it in one giant PR.
+   * Does the community want it in 1 PR or 2?
+      * Depends on extra amount of work.
+      * The fix we're waiting on is a code-path Open MPI should never go down... An MPI application might go down that road, but Open MPI shouldn't hit it.
+      * PMIx folks in favor of earlier testing of PMIx 1.2.0, and then pickup PMIx 1.2.1 for code-correctness.
+   * Some reports of folks having issues on Titan.  Does that come into play here?
+      * No, it's a known issue.  But don't think we should react to this yet, since their use-case is very different from Open MPI.
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
-*
+* 
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 *
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-*
+* Mellanox cluster is dying somehow.  Will look into.
 
 ### MTT Dev status:
 *
