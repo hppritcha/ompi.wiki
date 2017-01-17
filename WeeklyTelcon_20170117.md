@@ -75,7 +75,7 @@
    * It won't solve eventual trinity problem (compute nodes of different types).
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
-*
+* 
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
@@ -83,7 +83,9 @@
 * MTT an Open Shmem - 
    * Giles said you're just running all OSHMEM tests, and expecting them all to pass.
    * Jeff looked at latest 
-   * Jeff sent them a patch, to help us run OSHMEM tests.  This should 
+   * Jeff sent them a patch, to help us run OSHMEM tests.  This should help us run OSHMEM, and if others could turn this on after we get this back that would help.
+
+
 ### MTT Dev status:
 *
 
