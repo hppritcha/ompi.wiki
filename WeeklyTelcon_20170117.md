@@ -73,6 +73,9 @@
    * PMIx sees this (different than mpirun node), and so ranks send their topology nodes back to mpirun.  This consumes a lot of time!
    * new mca parameter to request no-one but first rank to send topology strings.
    * It won't solve eventual trinity problem (compute nodes of different types).
+* What is the OMPI v2.1 schedule?
+   * Lets talk about this next week.  Depends on how PMIx works 
+
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * 
