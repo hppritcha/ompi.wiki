@@ -72,7 +72,7 @@ crontab -e
      -> Define "Admin list" (add at least your bot account)
      -> "Advanced"
         -> Trigger phrase (replace 'ibm' with your org): .*bot:(ibm:)?retest.*
-        -> Skip build phrase: .*\[skip\W+ci\].*
+        -> Skip build phrase: .*((\[skip\W+ci\])|(\[ci\W+skip\])|(bot:notest)).*
         -> Crontab line (poll every 5 min): H/5 * * * *
         -> White list: open-mpi (your bot name)
         -> List of organizations. Their members will be whitelisted.: open-mpi
