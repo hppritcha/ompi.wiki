@@ -96,3 +96,4 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * Hook framework (e.g., for implementing licensing)
 * Revisit ```--host``` and ```--hostfile``` behavior.  See [PR #1353](https://github.com/open-mpi/ompi/issues/1353)
 * Jeff/Ralph: finish SPI onboarding
+* Fujitsu Status Update
