@@ -40,6 +40,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 1. Geoffroy Vallee (ORNL)
 1. David Bernholdt (ORNL)
 1. Brian Barrett (AWS)
+1. Sylvain Jeaugey (NVIDIA)
 1. ***** Jeff has registered up to this point.  If additional people sign up, please let Jeff Squyres know so that he can get you a Cisco badge and signed up on the guest wifi.  Thanks!
 
 # Topics Still To Discuss
