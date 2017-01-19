@@ -21,6 +21,10 @@
   * https://goo.gl/maps/z3NBLPVFRWr
   * Eger conference room, 3rd floor
 
+# Remote attendance
+
+Webex connectivity to the meeting rooms is possible, but the dialin information is not posted here to the public wiki page.  Please contact Jeff Squyres if you'd like to attend remotely.
+
 # Attendees
 
 Please add your name to the wiki list below if you are coming to the meeting:
