@@ -48,18 +48,21 @@ Please add your name to the wiki list below if you are coming to the meeting:
 1. Chris Chambreau (LLNL)
 1. ***** Jeff has registered up to this point.  If additional people sign up, please let Jeff Squyres know so that he can get you a Cisco badge and signed up on the guest wifi.  Thanks!
 
+Attending Remotely:
+ 1. Josh Hursey - IBM (Added a :phone: icon next to the items I'd like to call in for, if possible)
+
 # Topics Still To Discuss
 
-* Overview of new DOE Exascale (ECP) project focusing on Open MPI
+* :phone: Overview of new DOE Exascale (ECP) project focusing on Open MPI
 * Should we allow variadiac macros?  They're part of C99.
   * E.g., OBJ_NEW to allow constructors with arguments.
-* `btl`s are opened even if `pml` and `osc` components will not use them.
+* :phone: `btl`s are opened even if `pml` and `osc` components will not use them.
   * Can we devise a way to avoid loading the `btl`s if they are not going to be used in a run?
   * This is a bit of a chicken-and-egg problem due to component selection...
 * BTL replacement with UCX and libfabric?
-* Exposing PMIx functionality
+* :phone: Exposing PMIx functionality
   * Martin Schulz proposes MPI_T wrapper - do we want to pursue it?
-* v3.x planning
+* :phone: v3.x planning
   * Select release managers
   * When do we branch?
   * Default settings for v3.x
@@ -68,11 +71,11 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * What if any upgrade path for existing applications?  Recompile / relink applications?  Command line differences?
     * If no need to rev major version, should we?
   * Binary / API backwards compatibility testing?  per commit?
-* Performance improvements from master over v2.x?  Where do we need to work?
-* Performance Regression Monitoring options (e.g. a dashboard?)
+* :phone: Performance improvements from master over v2.x?  Where do we need to work?
+* :phone: Performance Regression Monitoring options (e.g. a dashboard?)
 * OMPIO improvements - MPI persistent request extensions to allow picking up newer ROMIO (IBM?)
 * Moving verbosity, enable, priority, (and other?) parameters into the MCA super class to be shared across all MCA components?
-* Memory footprint reduction
+* :phone: Memory footprint reduction
   * Critical on large-scale, complex architectures
   * HWLOC topology tree is a driver - can we devise strategies for not holding this object in memory for the entire execution?
   * See [this PR](https://github.com/open-mpi/ompi/pull/2629) for details and possible solutions
@@ -80,10 +83,10 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * Let's review all old issues and PRs.
   * For those that are still relevant, let's assign milestones.
   * And let's close those that are no longer relevant.
-* OMPI v2.1 planning
+* :phone: OMPI v2.1 planning
   * PMIx v1.2.1 or v2.0? [telecon: v1.2.1]
     * Auto-set RTE barriers off when async modex?
-* OpenMP + OMPI
+* :phone: OpenMP + OMPI
   * Can we use PMIx to coordinate binding between the layers and the RM?
 * Do we still care about 32 bit on x86 platforms?
   * I.e., should we disable it in configure?
@@ -91,15 +94,15 @@ Please add your name to the wiki list below if you are coming to the meeting:
 * Per https://www.mail-archive.com/devel@lists.open-mpi.org/msg19874.html:
   * Are the defaults hostile to running by default on RoCE?
   * Is the btl openib code bit-rotted / defunct?  Should we amend the docs and disable/remove the code?
-* Continuation of `-prot` forward-adaptation proposal from IBM (which got morphed into `-net` discussions in February and August 2016 meetings)
+* :phone: Continuation of `-prot` forward-adaptation proposal from IBM (which got morphed into `-net` discussions in February and August 2016 meetings)
   * Previous meeting notes indicate that the schitzo framework could be useful here
     * Initial proposal: see point 20 in https://github.com/open-mpi/ompi/wiki/Meeting-2016-02
     * Discussion: search for `-net` in the Feb meeting minutes: https://github.com/open-mpi/ompi/wiki/Meeting-2016-02-Minutes
     * Further discussion: search for `-net` in the Aug meeting minutes: https://github.com/open-mpi/ompi/wiki/Meeting-Minutes-2016-08
-* Discuss work remaining to do for [Issue #2151](https://github.com/open-mpi/ompi/issues/2151) ("'nonblocking3' BVT test fails")
+* :phone: Discuss work remaining to do for [Issue #2151](https://github.com/open-mpi/ompi/issues/2151) ("'nonblocking3' BVT test fails")
   * Discussion started at SC'16, but no progress since then.
-* Update: IBM features coming upstream
+* :phone: Update: IBM features coming upstream
   * Hook framework (e.g., for implementing licensing)
-* Revisit ```--host``` and ```--hostfile``` behavior.  See [PR #1353](https://github.com/open-mpi/ompi/issues/1353)
+* :phone: Revisit ```--host``` and ```--hostfile``` behavior.  See [PR #1353](https://github.com/open-mpi/ompi/issues/1353)
 * Jeff/Ralph: finish SPI onboarding
-* Fujitsu Status Update
+* :phone: Fujitsu Status Update
