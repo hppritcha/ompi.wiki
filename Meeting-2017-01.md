@@ -106,3 +106,5 @@ Attending Remotely:
 * :phone: Revisit ```--host``` and ```--hostfile``` behavior.  See [PR #1353](https://github.com/open-mpi/ompi/issues/1353)
 * Jeff/Ralph: finish SPI onboarding
 * :phone: Fujitsu Status Update
+* Check hetero-node detection
+* Check nightly tarball generation logic
