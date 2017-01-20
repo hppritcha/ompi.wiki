@@ -104,7 +104,7 @@ Attending Remotely:
 * :phone: Update: IBM features coming upstream
   * Hook framework (e.g., for implementing licensing)
 * :phone: Revisit ```--host``` and ```--hostfile``` behavior.  See [PR #1353](https://github.com/open-mpi/ompi/issues/1353)
-* Jeff/Ralph: finish SPI onboarding
+* Jeff/Ralph: finish SPI onboarding, SPI logo on web site?
 * :phone: Fujitsu Status Update
 * Check hetero-node detection
 * Check nightly tarball generation logic
