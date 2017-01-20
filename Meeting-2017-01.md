@@ -108,3 +108,4 @@ Attending Remotely:
 * :phone: Fujitsu Status Update
 * Check hetero-node detection
 * Check nightly tarball generation logic
+* Ralph/Nathan: debug static ports
