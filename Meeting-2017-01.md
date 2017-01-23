@@ -103,7 +103,7 @@ Attending Remotely:
 * :phone: Discuss work remaining to do for [Issue #2151](https://github.com/open-mpi/ompi/issues/2151) ("'nonblocking3' BVT test fails")
   * Discussion started at SC'16, but no progress since then.
 * :phone: Update: IBM features coming upstream
-  * [PR #2773](https://github.com/open-mpi/ompi/pull/2773) Hook framework (e.g., for implementing licensing)
+  * [PR #2773](https://github.com/open-mpi/ompi/pull/2773) Hook framework (e.g., for implementing licensing, -prot)
   * [PR #2272](https://github.com/open-mpi/ompi/pull/2772) stacktrace improvements
 * :phone: Revisit ```--host``` and ```--hostfile``` behavior.  See [PR #1353](https://github.com/open-mpi/ompi/issues/1353)
 * Jeff/Ralph: finish SPI onboarding, SPI logo on web site?
