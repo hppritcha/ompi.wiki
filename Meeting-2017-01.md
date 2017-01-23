@@ -79,6 +79,7 @@ Attending Remotely:
   * Critical on large-scale, complex architectures
   * HWLOC topology tree is a driver - can we devise strategies for not holding this object in memory for the entire execution?
   * See [this PR](https://github.com/open-mpi/ompi/pull/2629) for details and possible solutions
+  * Can we do this for v2.x?
 * Jeff/Howard: issue / PR cleanup
   * Let's review all old issues and PRs.
   * For those that are still relevant, let's assign milestones.
