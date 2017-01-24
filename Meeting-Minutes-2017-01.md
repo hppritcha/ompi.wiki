@@ -54,6 +54,7 @@ Cisco aps
       * Originally October, then January.
       * Mellanox wants this for PMIx and for OSHMEM updates.
       * Nathan saw some ODS loop possible race condition in orted.
+   * Change v2.x default so that if async modex is off, then set default RTE barrier to init to off (since we don't need it).
 
 
 Topics Still To Discuss
