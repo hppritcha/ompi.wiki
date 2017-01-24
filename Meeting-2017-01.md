@@ -49,7 +49,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 1. ***** Jeff has registered up to this point.  If additional people sign up, please let Jeff Squyres know so that he can get you a Cisco badge and signed up on the guest wifi.  Thanks!
 
 Attending Remotely:
- 1. Josh Hursey - IBM (Added a :phone: icon next to the items I'd like to call in for, if possible)
+ 1. Josh Hursey - IBM (_Available from 6:30am-3pm Pacific_) (Added a :phone: icon next to the items I'd like to call in for, if possible)
 
 # Topics Still To Discuss
 
@@ -108,7 +108,7 @@ Attending Remotely:
 * :phone: Revisit ```--host``` and ```--hostfile``` behavior.  See [PR #1353](https://github.com/open-mpi/ompi/issues/1353)
 * Jeff/Ralph: finish SPI onboarding, SPI logo on web site?
 * :phone: Fujitsu Status Update
-* Check hetero-node detection
+* :phone: Check hetero-node detection
 * Check nightly tarball generation logic
 * Ralph/Nathan: debug static ports
-* Performance regression in MTLs. See [Issue #2644](https://github.com/open-mpi/ompi/issues/2644)
+* :phone: Performance regression in MTLs. See [Issue #2644](https://github.com/open-mpi/ompi/issues/2644)
