@@ -55,7 +55,10 @@ Cisco aps
       * Mellanox wants this for PMIx and for OSHMEM updates.
       * Nathan saw some ODS loop possible race condition in orted.
    * Change v2.x default so that if async modex is off, then set default RTE barrier to init to off (since we don't need it).
-
+   * [[Big Endian / Little Endian support|https://github.com/open-mpi/ompi/issues/2802]]
+      * v2.0.3, v2.1, master - error configure if someone enables --enable-heterogeneous configurey.
+         * mpirun confidently talks to other Endians in orteds.
+         * at runtime check if architecture is hetro, and error out if it is.
 
 Topics Still To Discuss
 
