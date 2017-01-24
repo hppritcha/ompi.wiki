@@ -98,8 +98,6 @@ Attending Remotely:
     * Initial proposal: see point 20 in https://github.com/open-mpi/ompi/wiki/Meeting-2016-02
     * Discussion: search for `-net` in the Feb meeting minutes: https://github.com/open-mpi/ompi/wiki/Meeting-2016-02-Minutes
     * Further discussion: search for `-net` in the Aug meeting minutes: https://github.com/open-mpi/ompi/wiki/Meeting-Minutes-2016-08
-* :phone: Discuss work remaining to do for [Issue #2151](https://github.com/open-mpi/ompi/issues/2151) ("'nonblocking3' BVT test fails")
-  * Discussion started at SC'16, but no progress since then.
 * :phone: Update: IBM features coming upstream
   * [PR #2773](https://github.com/open-mpi/ompi/pull/2773) Hook framework (e.g., for implementing licensing, -prot)
   * [PR #2272](https://github.com/open-mpi/ompi/pull/2772) stacktrace improvements
@@ -123,3 +121,5 @@ Attending Remotely:
   * And let's close those that are no longer relevant.
 * :phone: Revisit ```--host``` and ```--hostfile``` behavior.  See [PR #1353](https://github.com/open-mpi/ompi/issues/1353)
 * :phone: Performance regression in MTLs. See [Issue #2644](https://github.com/open-mpi/ompi/issues/2644)
+* :phone: Discuss work remaining to do for [Issue #2151](https://github.com/open-mpi/ompi/issues/2151) ("'nonblocking3' BVT test fails")
+  * Discussion started at SC'16, but no progress since then.
