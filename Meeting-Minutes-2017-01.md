@@ -26,7 +26,8 @@ Cisco aps
 * Discuss the Difference between --host and --hostfile
    * Will close PR, and make master behave like 2.0.x
    * Add a --host <foo>:auto to request autoselection of number of slots, otherwise just default to 1.
-* Roll a v2.0.2 RC this week.
+
+# v2.0.x - Roll a v2.0.2 RC this week.
    * Reviewed blockers on v2.0.x
    * Discussed HFI backgrace in PSM/PSM2 backtrace infinite loop in 1.10.x
       * It's in 1.10.x AND 2.0.x.
@@ -42,7 +43,8 @@ Cisco aps
       * IBM will look at fixing this for v2.1 and v2.0.3.
       * More general case - as we have more components that can create their own types, we need a more generic way to allow those components to cleanup in progress correctly.
 
-   
+# v2.1.x
+
    
 
 
