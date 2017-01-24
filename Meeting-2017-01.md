@@ -66,8 +66,6 @@ Attending Remotely:
   * Can we devise a way to avoid loading the `btl`s if they are not going to be used in a run?
   * This is a bit of a chicken-and-egg problem due to component selection...
 * BTL replacement with UCX and libfabric?
-* Should we allow variadiac macros?  They're part of C99.
-  * E.g., OBJ_NEW to allow constructors with arguments.
 * :phone: v3.x planning
   * Select release managers
   * When do we branch?
@@ -134,4 +132,6 @@ Attending Remotely:
   * HWLOC topology tree is a driver - can we devise strategies for not holding this object in memory for the entire execution?
   * See [this PR](https://github.com/open-mpi/ompi/pull/2629) for details and possible solutions
   * Can we do this for v2.x?
+* Should we allow variadiac macros?  They're part of C99.
+  * E.g., OBJ_NEW to allow constructors with arguments.
 
