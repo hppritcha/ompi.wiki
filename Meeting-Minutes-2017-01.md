@@ -29,14 +29,18 @@ Cisco aps
 * Roll a v2.0.2 RC this week.
    * Reviewed blockers on v2.0.x
    * Discussed HFI backgrace in PSM/PSM2 backtrace infinite loop in 1.10.x
-      * Don't know if it's 1.10.x AND 2.0.x.  Nathan will check.
+      * It's in 1.10.x AND 2.0.x.
    * Not handling MPI_IN_PLACE on one algorithm in basic correctly.  Will have more details tomorrow.
       * IBM will have PR tomorrow.
    * [[Issue 2644 - Performance comparison between v1.10 and v2.0.x|https://github.com/open-mpi/ompi/issues/2644]]
       * What to look at next?   Remember some change in PMLs from 1.10 -> 2.0
       * Diff the CM subdirectory between 1.10 and v2.0.x?  Very different.
-   * 
-
+   * [[Issue 2151 - Nonblocking Collective Datatype cleanup|https://github.com/open-mpi/ompi/issues/2151]]
+      * George - the correct answer would be to refcount all of the MPI API objects.
+      * Need to refcount Ops and Datatypes
+      * For v2.0.2 we can document (Howard).
+      * IBM will look at fixing this for v2.1 and v2.0.3.
+      * More general case - as we have more components that can create their own types, we need a more generic way to allow those components to cleanup in progress correctly.
    
    
 
