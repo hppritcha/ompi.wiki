@@ -52,9 +52,10 @@ Attending Remotely:
 1. Josh Hursey - IBM (_Available from 6:30am-3pm Pacific_) (Added a :phone: icon next to the items I'd like to call in for, if possible)
 1. Murali Emani - Livermore
 
-# Cisco video rooms
+# Cisco aps
 
-Attendees: [download the Cisco Proximity app](https://proximity.cisco.com/)
+* Local attendees: [download the Cisco Proximity app](https://proximity.cisco.com/)
+* Cisco webex plugin for Chrome: [update now!](https://chrome.google.com/webstore/detail/cisco-webex-extension/jlhmfgmfgeifomenelglieieghnjghma)
 
 # Topics Still To Discuss
 
