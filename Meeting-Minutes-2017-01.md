@@ -23,9 +23,10 @@ Attending Remotely: 1. Josh Hursey - IBM (Available from 6:30am-3pm Pacific) (Ad
 Cisco aps
 
 # Jan 24
-   * Discuss the Difference between --host and --hostfile
-      * Will close PR, and make master behave like 2.0.x
+* Discuss the Difference between --host and --hostfile
+   * Will close PR, and make master behave like 2.0.x
    * Add a --host <foo>:auto to request autoselection of number of slots, otherwise just default to 1.
+* Reviewed blockers on v2.0.x
 
    
 
