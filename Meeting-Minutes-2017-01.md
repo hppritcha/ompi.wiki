@@ -1,6 +1,6 @@
 Open MPI Face to Face - Cisco, San Jose - Jan 24-26, 2017
 
-
+# Attendees
     Ralph Castain (Intel)
     George Bosilca (UTK)
     Shinji Sumimoto (Fujitsu)
@@ -18,7 +18,6 @@ Open MPI Face to Face - Cisco, San Jose - Jan 24-26, 2017
     Brian Barrett (AWS)
     Sylvain Jeaugey (NVIDIA)
     Chris Chambreau (LLNL)
-    ***** Jeff has registered up to this point. If additional people sign up, please let Jeff Squyres know so that he can get you a Cisco badge and signed up on the guest wifi. Thanks!
 
 Attending Remotely: 1. Josh Hursey - IBM (Available from 6:30am-3pm Pacific) (Added a :phone: icon next to the items I'd like to call in for, if possible) 1. Murali Emani - Livermore
 Cisco aps
