@@ -29,6 +29,9 @@ Cisco aps
 * Roll a v2.0.2 RC this week.
    * Reviewed blockers on v2.0.x
    * Discussed HFI backgrace in PSM/PSM2 backtrace infinite loop in 1.10.x
+      * Don't know if it's 1.10.x AND 2.0.x.  Nathan will check.
+   * Not handling MPI_IN_PLACE on one algorithm in basic correctly.  Will have more details tomorrow.
+
 
    
    
