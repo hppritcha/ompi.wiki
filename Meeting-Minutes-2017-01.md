@@ -59,7 +59,14 @@ Cisco aps
       * v2.0.3, v2.1, master - error configure if someone enables --enable-heterogeneous configurey.
          * mpirun confidently talks to other Endians in orteds.
          * at runtime check if architecture is hetro, and error out if it is.
-* Went through all [[v2.1 Milestones|https://github.com/open-mpi/ompi/milestone/15]]
+* Went through some of [[v2.1 Milestones|https://github.com/open-mpi/ompi/milestone/15]]
+
+# Jan 24 afternoon
+* David Bernholdt presented Open MPI for Exascale project at ORNL
+   * Slides?
+
+
+-----------
 
 Topics Still To Discuss
 
