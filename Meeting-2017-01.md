@@ -41,7 +41,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 1. Joshua Ladd  (Mellanox)
 1. Nathan Hjelmn (LANL)
 1. Matias Cabral (Intel)
-1. Geoffroy Vallee (ORNL)
+1. ~~Geoffroy Vallee (ORNL)~~
 1. David Bernholdt (ORNL)
 1. Brian Barrett (AWS)
 1. Sylvain Jeaugey (NVIDIA)
