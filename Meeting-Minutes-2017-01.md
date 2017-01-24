@@ -70,6 +70,14 @@ Cisco aps
    * See [PR 2629](https://github.com/open-mpi/ompi/pull/2629) for details and possible solutions
    * Can we do this for v2.x?
    * Each rank instantiates the tree from the orted / resource manager daemon.
+   * Mostly a PPN scale issue, but somewhat also Node scale issue.
+   * How complete is this PR?  Closed into Master.  Not a major change.
+* Thinking about Difference between scaling on Master versus v2.x
+   * v2.x is close.  Need fix don't send signature back.
+   * If v2.x has to go to today's enterprise scale machines.
+      * Memory consumption an issue for certain class of nodes.
+      * Launch speed.
+
 
 -----------
 
