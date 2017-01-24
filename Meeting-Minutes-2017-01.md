@@ -62,8 +62,7 @@ Cisco aps
 
 # Jan 24 afternoon
 * David Bernholdt presented OMPI-x: Open MPI for Exascale project at ORNL
-   * Slides?
-   * Global Arrays
+   * Slides will be made available.
    * exaMPI - for MPicH side of things.
 
 
