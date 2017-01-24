@@ -83,7 +83,28 @@ Cisco aps
    * Release mechanisms:
       * Put launch speed pieces in v2.1.0 (mid-Feb)
       * Put memory scale piece into a v2.1.1 (late March).
-* 
+* Exposing PMIx functionality
+   * Martin Schulz proposes MPI_T wrapper - Similar 
+   * MPI_T - Some parameters must be scoped local (process), (global)
+      * If you want to change something globally, need to do a 
+   * Discussed, going to have some OMPI inbox, and continue discussing, and get back.
+   * No portability in MPI_T.  Will get compile/link time portability.
+   * We only install pmix.h if users request install devel headers.
+   * PMIx talks to resource manager.
+* Should OMPI consider installing pmix.h and expose libpmix symbols.
+   * There is a libpmix.so (doesn't work for --disable_shared).
+      * globally visibile inside the library, but not exported outside of opal.
+      * prefix -> lib -> libmpi, libopen-rte, libpmix
+      * prefix -> include -> pmix -> pmix.h
+   * Then users could mpicc .... -lpmix.
+   * with external headers, --expose-devel-headers, doesn't put libpmix.so out there, and users would use the external one.
+   * Advantage to installing the one that's in Open MPI, is that if you're running against slurm pluggin.  
+      * The one that the internal one is versioned correctly with the internal orted.
+      * Applications are actually calling PMIx.
+   * Always have to coirdinate with distro guys (build externally anyway.
+   * Don't think it's neccissary to guarantee pmix.h backward compatibility.
+
+
 -----------
 
 Topics Still To Discuss
