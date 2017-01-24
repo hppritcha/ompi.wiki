@@ -90,10 +90,6 @@ Attending Remotely:
   * Let's review all old issues and PRs.
   * For those that are still relevant, let's assign milestones.
   * And let's close those that are no longer relevant.
-* :phone: OMPI v2.1 planning
-  * PMIx v1.2.1 or v2.0? [telecon: v1.2.1]
-    * Auto-set RTE barriers off when async modex?
-    * ORTE-related scaling updates
 * :phone: OpenMP + OMPI
   * Can we use PMIx to coordinate binding between the layers and the RM?
 * Do we still care about 32 bit on x86 platforms?
@@ -112,12 +108,18 @@ Attending Remotely:
 * :phone: Update: IBM features coming upstream
   * [PR #2773](https://github.com/open-mpi/ompi/pull/2773) Hook framework (e.g., for implementing licensing, -prot)
   * [PR #2272](https://github.com/open-mpi/ompi/pull/2772) stacktrace improvements
-* :phone: Revisit ```--host``` and ```--hostfile``` behavior.  See [PR #1353](https://github.com/open-mpi/ompi/issues/1353)
 * Jeff/Ralph: finish SPI onboarding, SPI logo on web site?
 * :phone: Fujitsu Status Update
 * :phone: Check hetero-node detection
 * Check nightly tarball generation logic
-* Ralph/Nathan: debug static ports
-* :phone: Performance regression in MTLs. See [Issue #2644](https://github.com/open-mpi/ompi/issues/2644)
+* Ralph/Nathan: debug static ports, DVM at scale, remaining race conditions in OOB
 * MTL thread support
   * info requested on OMPI threading model
+
+# Topics Covered (see notes for discussion/resolution)
+* :phone: OMPI v2.1 planning
+  * PMIx v1.2.1 or v2.0? [telecon: v1.2.1]
+    * Auto-set RTE barriers off when async modex?
+    * ORTE-related scaling updates
+* :phone: Revisit ```--host``` and ```--hostfile``` behavior.  See [PR #1353](https://github.com/open-mpi/ompi/issues/1353)
+* :phone: Performance regression in MTLs. See [Issue #2644](https://github.com/open-mpi/ompi/issues/2644)
