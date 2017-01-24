@@ -78,8 +78,12 @@ Cisco aps
       * Memory consumption an issue for certain class of nodes v2.1.1?
          * Took ralph a fair amount of time to do.
       * Launch speed v2.1.0? - easy Needs PMIx 1.2.1
-   * Just a backporting issue what / when.
+   * Just a backporting issue what / when.  Concerned that it's not well tested and may cause slippage.
    * Radix is building an entire tree at mpirun time, taking some time. (Nathan).  Maybe need to bump Brusian priority back up.
+   * Release mechanisms:
+      * Put launch speed pieces in v2.1.0 (mid-Feb)
+      * Put memory scale piece into a v2.1.1 (late March).
+
 -----------
 
 Topics Still To Discuss
