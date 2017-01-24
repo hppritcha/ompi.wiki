@@ -91,6 +91,7 @@ Attendees: [download the Cisco Proximity app](https://proximity.cisco.com/)
 * :phone: OMPI v2.1 planning
   * PMIx v1.2.1 or v2.0? [telecon: v1.2.1]
     * Auto-set RTE barriers off when async modex?
+    * ORTE-related scaling updates
 * :phone: OpenMP + OMPI
   * Can we use PMIx to coordinate binding between the layers and the RM?
 * Do we still care about 32 bit on x86 platforms?
@@ -116,3 +117,5 @@ Attendees: [download the Cisco Proximity app](https://proximity.cisco.com/)
 * Check nightly tarball generation logic
 * Ralph/Nathan: debug static ports
 * :phone: Performance regression in MTLs. See [Issue #2644](https://github.com/open-mpi/ompi/issues/2644)
+* MTL thread support
+  * info requested on OMPI threading model
