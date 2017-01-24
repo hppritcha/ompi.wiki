@@ -75,10 +75,11 @@ Cisco aps
 * Thinking about Difference between scaling on Master versus v2.x
    * v2.x is close.  Need fix don't send signature back.
    * If v2.x has to go to today's enterprise scale machines.
-      * Memory consumption an issue for certain class of nodes.
-      * Launch speed.
-
-
+      * Memory consumption an issue for certain class of nodes v2.1.1?
+         * Took ralph a fair amount of time to do.
+      * Launch speed v2.1.0? - easy Needs PMIx 1.2.1
+   * Just a backporting issue what / when.
+   * Radix is building an entire tree at mpirun time, taking some time. (Nathan).  Maybe need to bump Brusian priority back up.
 -----------
 
 Topics Still To Discuss
