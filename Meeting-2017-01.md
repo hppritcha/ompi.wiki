@@ -51,6 +51,10 @@ Please add your name to the wiki list below if you are coming to the meeting:
 Attending Remotely:
  1. Josh Hursey - IBM (_Available from 6:30am-3pm Pacific_) (Added a :phone: icon next to the items I'd like to call in for, if possible)
 
+# Cisco video rooms
+
+Attendees: [download the Cisco Proximity app](https://proximity.cisco.com/)
+
 # Topics Still To Discuss
 
 * :phone: Overview of new DOE Exascale (ECP) project focusing on Open MPI
