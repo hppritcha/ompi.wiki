@@ -64,7 +64,8 @@ Cisco aps
 * David Bernholdt presented OMPI-x: Open MPI for Exascale project at ORNL
    * Slides will be made available.
    * exaMPI - for MPicH side of things.
-
+* Memory footprint reduction
+   * Problem: when you get complex chips with many many PPN.  The hwloc topology tree, goes into the MB.
 
 -----------
 
