@@ -48,9 +48,18 @@ Cisco aps
       * [[thread locking issue / fix|https://github.com/pmix/master/pull/260#issuecomment-274834053]]
           * Like to put this into 1.2.1.  Still seeing a difference between x86 and powerpc.
           * One place we could think of is flock vs pthread_lock, futex.
-          * IBM still seeing bad performance. posix_thread if no contention, always done in user space.
-          * Mellanox will work on in next few hours.
-   
+          * ppc6464le still seeing bad performance compared to x86_64.
+          * Mellanox will get done next week.
+   * Safe to say OMPI v2.0.x is not scalable.
+      * Done a lot of work to get launch scaling down.
+      * Vtuned the orteds / master.
+      * Do we want to update v2.x to fix scalability?
+         * Yes -
+      * Schedule for v2.1?
+         * Originally October, then January.
+         * Mellanox wants this for PMIx and for OSHMEM updates.
+      * Nathan saw some ODS loop possible race condition in orted.
+         
 
 
 Topics Still To Discuss
