@@ -113,6 +113,12 @@ Cisco aps
    * Caution against
    * Generics will have to wait until GCC 4.9+
       * Fix type-checking for atomics to use Generics in C11, or turn off atomics for those older compilers.
+* Moving verbosity, enable, priority, (and other?) parameters into the MCA super class to be shared across all MCA components?
+   * There is a lot of history around this.
+   * There are some frameworks that don't use priority.
+   * No harm about having a priority, but don't want to force a priority based selection.
+   * Have a flags field, and one flag could say a framework doesn't care about priority.
+
 
 -----------
 
