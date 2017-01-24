@@ -44,7 +44,12 @@ Cisco aps
       * More general case - as we have more components that can create their own types, we need a more generic way to allow those components to cleanup in progress correctly.
 
 # v2.1.x
-
+   * PMIx - 1.2.1 - update from this mornings call.
+      * [[thread locking issue / fix|https://github.com/pmix/master/pull/260#issuecomment-274834053]]
+          * Like to put this into 1.2.1.  Still seeing a difference between x86 and powerpc.
+          * One place we could think of is flock vs pthread_lock, futex.
+          * IBM still seeing bad performance. posix_thread if no contention, always done in user space.
+          * Mellanox will work on in next few hours.
    
 
 
