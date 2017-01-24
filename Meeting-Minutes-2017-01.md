@@ -31,7 +31,10 @@ Cisco aps
    * Discussed HFI backgrace in PSM/PSM2 backtrace infinite loop in 1.10.x
       * Don't know if it's 1.10.x AND 2.0.x.  Nathan will check.
    * Not handling MPI_IN_PLACE on one algorithm in basic correctly.  Will have more details tomorrow.
-
+      * IBM will have PR tomorrow.
+   * [[https://github.com/open-mpi/ompi/issues/2644]] Performance comparison between v1.10 and v2.0.x
+      * 
+  
 
    
    
