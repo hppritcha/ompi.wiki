@@ -66,6 +66,9 @@ Cisco aps
    * exaMPI - for MPicH side of things.
 * Memory footprint reduction
    * Problem: when you get complex chips with many many PPN.  The hwloc topology tree, goes into the MB.
+   * HWLOC topology tree is a driver - can we devise strategies for not holding this object in memory for the entire execution?
+   * See [PR 2629](https://github.com/open-mpi/ompi/pull/2629) for details and possible solutions
+   * Can we do this for v2.x?
 
 -----------
 
