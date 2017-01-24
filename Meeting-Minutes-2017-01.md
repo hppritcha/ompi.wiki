@@ -34,8 +34,8 @@ Cisco aps
       * IBM will have PR tomorrow.
    * [[Issue 2644 - Performance comparison between v1.10 and v2.0.x|https://github.com/open-mpi/ompi/issues/2644]]
       * What to look at next?   Remember some change in PMLs from 1.10 -> 2.0
-      * Diff the CM subdirectory between 1.10 and v2.0.x
-  
+      * Diff the CM subdirectory between 1.10 and v2.0.x?  Very different.
+   * 
 
    
    
