@@ -64,7 +64,7 @@ Cisco aps
 * David Bernholdt presented OMPI-x: Open MPI for Exascale project at ORNL
    * Slides will be made available.
    * exaMPI - for MPicH side of things.
-* PMI-x hwloc Memory footprint reduction
+* hwloc Memory footprint reduction
    * Problem: when you get complex chips with many many PPN.  The hwloc topology tree, goes into the MB.
    * HWLOC topology tree is a driver - can we devise strategies for not holding this object in memory for the entire execution?
    * See [PR 2629](https://github.com/open-mpi/ompi/pull/2629) for details and possible solutions
@@ -72,7 +72,7 @@ Cisco aps
    * Each rank instantiates the tree from the orted / resource manager daemon.
    * Mostly a PPN scale issue, but somewhat also Node scale issue.
    * How complete is this PR?  Closed into Master.  Not a major change.
-* Thinking about Difference between scaling on Master versus v2.x
+   * Thinking about Difference between scaling on Master versus v2.x
    * v2.x is close.  Need fix don't send signature back.
    * If v2.x has to go to today's enterprise scale machines.
       * Memory consumption an issue for certain class of nodes v2.1.1?
@@ -83,7 +83,7 @@ Cisco aps
    * Release mechanisms:
       * Put launch speed pieces in v2.1.0 (mid-Feb)
       * Put memory scale piece into a v2.1.1 (late March).
-
+* 
 -----------
 
 Topics Still To Discuss
