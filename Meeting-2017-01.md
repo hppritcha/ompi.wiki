@@ -49,7 +49,8 @@ Please add your name to the wiki list below if you are coming to the meeting:
 1. ***** Jeff has registered up to this point.  If additional people sign up, please let Jeff Squyres know so that he can get you a Cisco badge and signed up on the guest wifi.  Thanks!
 
 Attending Remotely:
- 1. Josh Hursey - IBM (_Available from 6:30am-3pm Pacific_) (Added a :phone: icon next to the items I'd like to call in for, if possible)
+1. Josh Hursey - IBM (_Available from 6:30am-3pm Pacific_) (Added a :phone: icon next to the items I'd like to call in for, if possible)
+1. Murali Emani - Livermore
 
 # Cisco video rooms
 
