@@ -59,14 +59,23 @@ Attending Remotely:
 
 # Topics Still To Discuss
 
-* Should we allow variadiac macros?  They're part of C99.
-  * E.g., OBJ_NEW to allow constructors with arguments.
+### Tues afternoon
+* :phone: Exposing PMIx functionality
+  * Martin Schulz proposes MPI_T wrapper - do we want to pursue it?
+* :phone: Memory footprint reduction
+  * Critical on large-scale, complex architectures
+  * HWLOC topology tree is a driver - can we devise strategies for not holding this object in memory for the entire execution?
+  * See [this PR](https://github.com/open-mpi/ompi/pull/2629) for details and possible solutions
+  * Can we do this for v2.x?
+
+### Wed morning
+* :phone: Fujitsu Status Update
 * :phone: `btl`s are opened even if `pml` and `osc` components will not use them.
   * Can we devise a way to avoid loading the `btl`s if they are not going to be used in a run?
   * This is a bit of a chicken-and-egg problem due to component selection...
 * BTL replacement with UCX and libfabric?
-* :phone: Exposing PMIx functionality
-  * Martin Schulz proposes MPI_T wrapper - do we want to pursue it?
+* Should we allow variadiac macros?  They're part of C99.
+  * E.g., OBJ_NEW to allow constructors with arguments.
 * :phone: v3.x planning
   * Select release managers
   * When do we branch?
@@ -76,20 +85,19 @@ Attending Remotely:
   * What if any upgrade path for existing applications?  Recompile / relink applications?  Command line differences?
     * If no need to rev major version, should we?
   * Binary / API backwards compatibility testing?  per commit?
+* Moving verbosity, enable, priority, (and other?) parameters into the MCA super class to be shared across all MCA components?
+
+### Wed afternoon
 * :phone: Performance improvements from master over v2.x?  Where do we need to work?
 * :phone: Performance Regression Monitoring options (e.g. a dashboard?)
 * OMPIO improvements - MPI persistent request extensions to allow picking up newer ROMIO (IBM?)
-* Moving verbosity, enable, priority, (and other?) parameters into the MCA super class to be shared across all MCA components?
-* :phone: Memory footprint reduction
-  * Critical on large-scale, complex architectures
-  * HWLOC topology tree is a driver - can we devise strategies for not holding this object in memory for the entire execution?
-  * See [this PR](https://github.com/open-mpi/ompi/pull/2629) for details and possible solutions
-  * Can we do this for v2.x?
 * :phone: OpenMP + OMPI
   * Can we use PMIx to coordinate binding between the layers and the RM?
 * Do we still care about 32 bit on x86 platforms?
   * I.e., should we disable it in configure?
   * Only asking just to trim cases that we don't care about -- there's no specific technical reason to kill / keep 32 bit on x86.
+
+### Thurs morning
 * Per https://www.mail-archive.com/devel@lists.open-mpi.org/msg19874.html:
   * Are the defaults hostile to running by default on RoCE?
   * Is the btl openib code bit-rotted / defunct?  Should we amend the docs and disable/remove the code?
@@ -102,7 +110,6 @@ Attending Remotely:
   * [PR #2773](https://github.com/open-mpi/ompi/pull/2773) Hook framework (e.g., for implementing licensing, -prot)
   * [PR #2272](https://github.com/open-mpi/ompi/pull/2772) stacktrace improvements
 * Jeff/Ralph: finish SPI onboarding, SPI logo on web site?
-* :phone: Fujitsu Status Update
 * :phone: Check hetero-node detection
 * Check nightly tarball generation logic
 * Ralph/Nathan: debug static ports, DVM at scale, remaining race conditions in OOB
