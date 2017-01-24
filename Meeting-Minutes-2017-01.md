@@ -103,6 +103,9 @@ Cisco aps
       * Applications are actually calling PMIx.
    * Always have to coirdinate with distro guys (build externally anyway.
    * Don't think it's neccissary to guarantee pmix.h backward compatibility.
+* Should we allow variadiac macros? They're part of C99.
+   * E.g., OBJ_NEW to allow constructors with arguments.
+   * Issue, is contructors for super class.
 
 
 -----------
