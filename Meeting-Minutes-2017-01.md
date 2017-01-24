@@ -22,8 +22,13 @@ Open MPI Face to Face - Cisco, San Jose - Jan 24-26, 2017
 Attending Remotely: 1. Josh Hursey - IBM (Available from 6:30am-3pm Pacific) (Added a :phone: icon next to the items I'd like to call in for, if possible) 1. Murali Emani - Livermore
 Cisco aps
 
-    Local attendees: download the Cisco Proximity app
-    Cisco webex plugin for Chrome: update now!
+# Jan 24
+   * Discuss the Difference between --host and --hostfile
+      * Will close PR, and make master behave like 2.0.x
+   * Add a --host <foo>:auto to request autoselection of number of slots, otherwise just default to 1.
+
+   
+
 
 Topics Still To Discuss
 
