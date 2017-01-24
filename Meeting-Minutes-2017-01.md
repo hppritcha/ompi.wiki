@@ -108,6 +108,11 @@ Cisco aps
    * Issue, is contructors for super class.
    * Some usage already, In [[PR 2773|https://github.com/open-mpi/ompi/pull/2773]], already in ______ today.
    * Yes!  Already have documentation 
+* Some discussion about possibly requiring C11 compiler
+   * Some pushback, as older RHELs and other distros shipped with too old of compilers.
+   * Caution against
+   * Generics will have to wait until GCC 4.9+
+      * Fix type-checking for atomics to use Generics in C11, or turn off atomics for those older compilers.
 
 -----------
 
