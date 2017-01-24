@@ -59,7 +59,6 @@ Attending Remotely:
 
 # Topics Still To Discuss
 
-* :phone: Overview of new DOE Exascale (ECP) project focusing on Open MPI
 * Should we allow variadiac macros?  They're part of C99.
   * E.g., OBJ_NEW to allow constructors with arguments.
 * :phone: `btl`s are opened even if `pml` and `osc` components will not use them.
@@ -113,6 +112,7 @@ Attending Remotely:
   * info requested on OMPI threading model
 
 # Topics Covered (see notes for discussion/resolution)
+* :phone: Overview of new DOE Exascale (ECP) project focusing on Open MPI
 * :phone: OMPI v2.1 planning
   * PMIx v1.2.1 or v2.0? [telecon: v1.2.1]
     * Auto-set RTE barriers off when async modex?
