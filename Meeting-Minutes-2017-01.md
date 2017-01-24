@@ -106,7 +106,8 @@ Cisco aps
 * Should we allow variadiac macros? They're part of C99.
    * E.g., OBJ_NEW to allow constructors with arguments.
    * Issue, is contructors for super class.
-
+   * Some usage already, In [[PR 2773|https://github.com/open-mpi/ompi/pull/2773]], already in ______ today.
+   * Yes!  Already have documentation 
 
 -----------
 
