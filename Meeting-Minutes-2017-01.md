@@ -1,0 +1,92 @@
+Open MPI Face to Face - Cisco, San Jose - Jan 24-26, 2017
+
+
+    Ralph Castain (Intel)
+    George Bosilca (UTK)
+    Shinji Sumimoto (Fujitsu)
+    Howard Pritchard (LANL)
+    Geoff Paulsen (IBM)
+    Jeff Squyres (Cisco)
+    Andrew Friedley (Intel)
+    Annu Dasari (Intel)
+    Artem Polyakov (Mellanox)
+    Joshua Ladd (Mellanox)
+    Nathan Hjelmn (LANL)
+    Matias Cabral (Intel)
+    Geoffroy Vallee (ORNL)
+    David Bernholdt (ORNL)
+    Brian Barrett (AWS)
+    Sylvain Jeaugey (NVIDIA)
+    Chris Chambreau (LLNL)
+    ***** Jeff has registered up to this point. If additional people sign up, please let Jeff Squyres know so that he can get you a Cisco badge and signed up on the guest wifi. Thanks!
+
+Attending Remotely: 1. Josh Hursey - IBM (Available from 6:30am-3pm Pacific) (Added a :phone: icon next to the items I'd like to call in for, if possible) 1. Murali Emani - Livermore
+Cisco aps
+
+    Local attendees: download the Cisco Proximity app
+    Cisco webex plugin for Chrome: update now!
+
+Topics Still To Discuss
+
+    :phone: Overview of new DOE Exascale (ECP) project focusing on Open MPI
+    Should we allow variadiac macros? They're part of C99.
+        E.g., OBJ_NEW to allow constructors with arguments.
+    :phone: btls are opened even if pml and osc components will not use them.
+        Can we devise a way to avoid loading the btls if they are not going to be used in a run?
+        This is a bit of a chicken-and-egg problem due to component selection...
+    BTL replacement with UCX and libfabric?
+    :phone: Exposing PMIx functionality
+        Martin Schulz proposes MPI_T wrapper - do we want to pursue it?
+    :phone: v3.x planning
+        Select release managers
+        When do we branch?
+        Default settings for v3.x
+            async modex = ON?
+            no RTE barrier on init = ON?
+        What if any upgrade path for existing applications? Recompile / relink applications? Command line differences?
+            If no need to rev major version, should we?
+        Binary / API backwards compatibility testing? per commit?
+    :phone: Performance improvements from master over v2.x? Where do we need to work?
+    :phone: Performance Regression Monitoring options (e.g. a dashboard?)
+    OMPIO improvements - MPI persistent request extensions to allow picking up newer ROMIO (IBM?)
+    Moving verbosity, enable, priority, (and other?) parameters into the MCA super class to be shared across all MCA components?
+    :phone: Memory footprint reduction
+        Critical on large-scale, complex architectures
+        HWLOC topology tree is a driver - can we devise strategies for not holding this object in memory for the entire execution?
+        See this PR for details and possible solutions
+        Can we do this for v2.x?
+    Jeff/Howard: issue / PR cleanup
+        Let's review all old issues and PRs.
+        For those that are still relevant, let's assign milestones.
+        And let's close those that are no longer relevant.
+    :phone: OMPI v2.1 planning
+        PMIx v1.2.1 or v2.0? [telecon: v1.2.1]
+            Auto-set RTE barriers off when async modex?
+            ORTE-related scaling updates
+    :phone: OpenMP + OMPI
+        Can we use PMIx to coordinate binding between the layers and the RM?
+    Do we still care about 32 bit on x86 platforms?
+        I.e., should we disable it in configure?
+        Only asking just to trim cases that we don't care about -- there's no specific technical reason to kill / keep 32 bit on x86.
+    Per https://www.mail-archive.com/devel@lists.open-mpi.org/msg19874.html:
+        Are the defaults hostile to running by default on RoCE?
+        Is the btl openib code bit-rotted / defunct? Should we amend the docs and disable/remove the code?
+    :phone: Continuation of -prot forward-adaptation proposal from IBM (which got morphed into -net discussions in February and August 2016 meetings)
+        Previous meeting notes indicate that the schitzo framework could be useful here
+            Initial proposal: see point 20 in https://github.com/open-mpi/ompi/wiki/Meeting-2016-02
+            Discussion: search for -net in the Feb meeting minutes: https://github.com/open-mpi/ompi/wiki/Meeting-2016-02-Minutes
+            Further discussion: search for -net in the Aug meeting minutes: https://github.com/open-mpi/ompi/wiki/Meeting-Minutes-2016-08
+    :phone: Discuss work remaining to do for Issue #2151 ("'nonblocking3' BVT test fails")
+        Discussion started at SC'16, but no progress since then.
+    :phone: Update: IBM features coming upstream
+        PR #2773 Hook framework (e.g., for implementing licensing, -prot)
+        PR #2272 stacktrace improvements
+    :phone: Revisit --host and --hostfile behavior. See PR #1353
+    Jeff/Ralph: finish SPI onboarding, SPI logo on web site?
+    :phone: Fujitsu Status Update
+    :phone: Check hetero-node detection
+    Check nightly tarball generation logic
+    Ralph/Nathan: debug static ports
+    :phone: Performance regression in MTLs. See Issue #2644
+    MTL thread support
+        info requested on OMPI threading model
