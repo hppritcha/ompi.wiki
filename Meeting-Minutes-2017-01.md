@@ -50,16 +50,10 @@ Cisco aps
           * One place we could think of is flock vs pthread_lock, futex.
           * ppc6464le still seeing bad performance compared to x86_64.
           * Mellanox will get done next week.
-   * Safe to say OMPI v2.0.x is not scalable.
-      * Done a lot of work to get launch scaling down.
-      * Vtuned the orteds / master.
-      * Do we want to update v2.x to fix scalability?
-         * Yes -
-      * Schedule for v2.1?
-         * Originally October, then January.
-         * Mellanox wants this for PMIx and for OSHMEM updates.
+   * Schedule for v2.1?
+      * Originally October, then January.
+      * Mellanox wants this for PMIx and for OSHMEM updates.
       * Nathan saw some ODS loop possible race condition in orted.
-         
 
 
 Topics Still To Discuss
