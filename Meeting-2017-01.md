@@ -86,10 +86,6 @@ Attending Remotely:
   * HWLOC topology tree is a driver - can we devise strategies for not holding this object in memory for the entire execution?
   * See [this PR](https://github.com/open-mpi/ompi/pull/2629) for details and possible solutions
   * Can we do this for v2.x?
-* Jeff/Howard: issue / PR cleanup
-  * Let's review all old issues and PRs.
-  * For those that are still relevant, let's assign milestones.
-  * And let's close those that are no longer relevant.
 * :phone: OpenMP + OMPI
   * Can we use PMIx to coordinate binding between the layers and the RM?
 * Do we still care about 32 bit on x86 platforms?
@@ -121,5 +117,9 @@ Attending Remotely:
   * PMIx v1.2.1 or v2.0? [telecon: v1.2.1]
     * Auto-set RTE barriers off when async modex?
     * ORTE-related scaling updates
+* Jeff/Howard: issue / PR cleanup
+  * Let's review all old issues and PRs.
+  * For those that are still relevant, let's assign milestones.
+  * And let's close those that are no longer relevant.
 * :phone: Revisit ```--host``` and ```--hostfile``` behavior.  See [PR #1353](https://github.com/open-mpi/ompi/issues/1353)
 * :phone: Performance regression in MTLs. See [Issue #2644](https://github.com/open-mpi/ompi/issues/2644)
