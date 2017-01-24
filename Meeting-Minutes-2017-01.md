@@ -13,7 +13,6 @@ Open MPI Face to Face - Cisco, San Jose - Jan 24-26, 2017
     Joshua Ladd (Mellanox)
     Nathan Hjelmn (LANL)
     Matias Cabral (Intel)
-    Geoffroy Vallee (ORNL)
     David Bernholdt (ORNL)
     Brian Barrett (AWS)
     Sylvain Jeaugey (NVIDIA)
@@ -62,8 +61,10 @@ Cisco aps
 * Went through some of [[v2.1 Milestones|https://github.com/open-mpi/ompi/milestone/15]]
 
 # Jan 24 afternoon
-* David Bernholdt presented Open MPI for Exascale project at ORNL
+* David Bernholdt presented OMPI-x: Open MPI for Exascale project at ORNL
    * Slides?
+   * Global Arrays
+   * exaMPI - for MPicH side of things.
 
 
 -----------
