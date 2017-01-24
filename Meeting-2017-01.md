@@ -59,14 +59,6 @@ Attending Remotely:
 
 # Topics Still To Discuss
 
-### Tues afternoon
-* :phone: Exposing PMIx functionality
-  * Martin Schulz proposes MPI_T wrapper - do we want to pursue it?
-* :phone: Memory footprint reduction
-  * Critical on large-scale, complex architectures
-  * HWLOC topology tree is a driver - can we devise strategies for not holding this object in memory for the entire execution?
-  * See [this PR](https://github.com/open-mpi/ompi/pull/2629) for details and possible solutions
-  * Can we do this for v2.x?
 
 ### Wed morning
 * :phone: Fujitsu Status Update
@@ -117,7 +109,8 @@ Attending Remotely:
   * info requested on OMPI threading model
 
 # Topics Covered (see notes for discussion/resolution)
-* :phone: Overview of new DOE Exascale (ECP) project focusing on Open MPI
+
+### Tues morning
 * :phone: OMPI v2.1 planning
   * PMIx v1.2.1 or v2.0? [telecon: v1.2.1]
     * Auto-set RTE barriers off when async modex?
@@ -130,3 +123,15 @@ Attending Remotely:
 * :phone: Performance regression in MTLs. See [Issue #2644](https://github.com/open-mpi/ompi/issues/2644)
 * :phone: Discuss work remaining to do for [Issue #2151](https://github.com/open-mpi/ompi/issues/2151) ("'nonblocking3' BVT test fails")
   * Discussion started at SC'16, but no progress since then.
+
+
+### Tues afternoon
+* :phone: Overview of new DOE Exascale (ECP) project focusing on Open MPI
+* :phone: Exposing PMIx functionality
+  * Martin Schulz proposes MPI_T wrapper - do we want to pursue it?
+* :phone: Memory footprint reduction
+  * Critical on large-scale, complex architectures
+  * HWLOC topology tree is a driver - can we devise strategies for not holding this object in memory for the entire execution?
+  * See [this PR](https://github.com/open-mpi/ompi/pull/2629) for details and possible solutions
+  * Can we do this for v2.x?
+
