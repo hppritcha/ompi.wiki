@@ -118,7 +118,17 @@ Cisco aps
    * There are some frameworks that don't use priority.
    * No harm about having a priority, but don't want to force a priority based selection.
    * Have a flags field, and one flag could say a framework doesn't care about priority.
-
+   * There is a priority now.  Components either specify, or it's the order that we load them... might be better to be explicit.
+   * Need to look at discussion.
+   * Standard query function in mca base component that takes 2 params, are frameworks, where that is not adiquate, and they just extend that framework to add that additional component.  In these, just leave base as NULL because extention does what they want.
+   * Need to write a special select function.
+   * Query Interface would have to change, because that's how we get priority.
+   * It's nice to have enable mca parameters, because they can be used command line, env, conf file.
+   * --tuned is a different way to do it.
+   * Need to understand use cases a bit more.
+   * list with ^ or not ^ to enable or disable.
+   * Down in the guts of MCA base.  When they get component opened, they return an error.  Others do something at query time, to decide if they want to be selected or not.
+* For 3.0 should clean up some of the btl stuff that is hardcoded to 1.
 
 -----------
 
@@ -145,12 +155,6 @@ Topics Still To Discuss
     :phone: Performance improvements from master over v2.x? Where do we need to work?
     :phone: Performance Regression Monitoring options (e.g. a dashboard?)
     OMPIO improvements - MPI persistent request extensions to allow picking up newer ROMIO (IBM?)
-    Moving verbosity, enable, priority, (and other?) parameters into the MCA super class to be shared across all MCA components?
-    :phone: Memory footprint reduction
-        Critical on large-scale, complex architectures
-        HWLOC topology tree is a driver - can we devise strategies for not holding this object in memory for the entire execution?
-        See this PR for details and possible solutions
-        Can we do this for v2.x?
     Jeff/Howard: issue / PR cleanup
         Let's review all old issues and PRs.
         For those that are still relevant, let's assign milestones.
