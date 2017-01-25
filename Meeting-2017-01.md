@@ -75,7 +75,6 @@ Attending Remotely:
   * What if any upgrade path for existing applications?  Recompile / relink applications?  Command line differences?
     * If no need to rev major version, should we?
   * Binary / API backwards compatibility testing?  per commit?
-* Moving verbosity, enable, priority, (and other?) parameters into the MCA super class to be shared across all MCA components?
 
 ### Wed afternoon
 * :phone: Performance improvements from master over v2.x?  Where do we need to work?
@@ -134,4 +133,5 @@ Attending Remotely:
   * Can we do this for v2.x?
 * Should we allow variadiac macros?  They're part of C99.
   * E.g., OBJ_NEW to allow constructors with arguments.
+* Moving verbosity, enable, priority, (and other?) parameters into the MCA super class to be shared across all MCA components?
 
