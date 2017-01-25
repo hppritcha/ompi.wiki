@@ -133,7 +133,7 @@ Cisco aps
    * Good way to approach this is like BTLs, who will sign up to support it and test regularly.
    * IBM cares about 32bit on ppc64le, and will add regular testing for it.
    * Should we state other levels of support?  1. Works and test regularly, 2. have code, but dont test, 3. Don't have code, and are not interested.
-      * Support list in README.
+      * Support list in [[README (Issue to update)|https://github.com/open-mpi/ompi/issues/2814]]
 
 
 # For Tomorrow - Jan 25th
