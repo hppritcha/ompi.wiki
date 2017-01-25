@@ -122,6 +122,10 @@ Generic Git information:
 
 * [[Administrative rules|Admistrative-rules]]
 
+## Related projects
+
+* [[OMPI-x|RelatedProjectsOmpiX]]
+
 ## Archived wiki pages 
 
 These wiki pages are probably very out of date, but kept for posterity.
