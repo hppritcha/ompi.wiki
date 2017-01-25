@@ -95,7 +95,6 @@ Attending Remotely:
 * :phone: Update: IBM features coming upstream
   * [PR #2773](https://github.com/open-mpi/ompi/pull/2773) Hook framework (e.g., for implementing licensing, -prot)
   * [PR #2272](https://github.com/open-mpi/ompi/pull/2772) stacktrace improvements
-* Jeff/Ralph: finish SPI onboarding, SPI logo on web site?
 * :phone: Check hetero-node detection
 * Check nightly tarball generation logic
 * Ralph/Nathan: debug static ports, DVM at scale, remaining race conditions in OOB
@@ -134,3 +133,6 @@ Attending Remotely:
 * Do we still care about 32 bit on x86 platforms?
   * I.e., should we disable it in configure?
   * Only asking just to trim cases that we don't care about -- there's no specific technical reason to kill / keep 32 bit on x86.
+
+### Wed morning
+* Jeff/Ralph: finish SPI onboarding, SPI logo on web site?
