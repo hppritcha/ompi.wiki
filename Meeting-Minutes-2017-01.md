@@ -247,6 +247,8 @@ Cisco aps
    * People didn't like cutting a 2nd digit change on a branch from master... too unstable.
    * Big problem with 1.8 was that it was a couple of years from 1.6.  So it was painful from customers.
    * Regular releases is a good thing... but frequency is the trick.
+   * What's a natural place to branch for v3.0?  
+      * A change from George's group that changes the way that progress is done.
 
 -----------
 
