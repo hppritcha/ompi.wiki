@@ -153,7 +153,10 @@ Cisco aps
       * Direct launch case, usually just propagate entire environment, and subprojects would fall under that case.
 * Fujitsu presentation
    * [[Define some work they're working on in PR 2758|https://github.com/open-mpi/ompi/pull/2758]]
-
+   * Brought up some communicator size issues, and Binary backward compatibility.
+      * Would like to fix the communicator size issue once and for all, by creating a superset comm structure that would never change size, and then have a dereference to lower level piece that could change size, but would cost a dereference each time.
+      * Would need to do this if/when endpoints become standardized.
+      * 
 
 
 * UCX replace BTL.
