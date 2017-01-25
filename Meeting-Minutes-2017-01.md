@@ -269,6 +269,14 @@ Cisco aps
    * PMIx drops is somewhat special for new feature drops, due to all eggs in that basket.
    * ROMIO we grabs a specific commit, and then cherry pick a few things from MPICH. (keep a file).
       * Have done this with ROMIO, because it's a boat load of work for new ROMIO.
+   * A point in the proccess of branching for release is requiring a release of PMI-x.
+      * Basicly this is what's slipping OMPI v2.0.2
+   * Shortly (1 month tops) after prior release, we cut release branch from master for next release.
+   * After we create the branch, no new features for that release.
+   * 3.1, 3.2, 3.3 might be different branches from master.
+   * This gets into the duration of support.
+   * Is it time to consider we always do Pull Request?
+   * Some are doing dev every day on master, and it's generally better than v2.x
 
 
 
