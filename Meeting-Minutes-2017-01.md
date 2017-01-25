@@ -173,6 +173,23 @@ Cisco aps
    * HPC is becoming commoditized, and MPI usage is going up commercially, possibly down from labs.
    * Some thoughts about revisiting OSHMEM support, and perhaps decouple the interconnects that it supports from MPI's interconnects.
    * Some arguments that it's difficult to support many different BTLs.
+   * Where are vendors?  Some in PMLs, some in BTLs.
+   * What are we discussing?  Throwing out OB1 (and BTLs?)
+      * Open MPI + PMIx + UCX is very compelling.
+   * We do have a UCX PML, we should probably have a libfabric PML.
+   * When CM was wrote, it wasn't easy to write a PML.
+   * Okay to let BTLs atrophy... even if multiple paths to same hardware.
+   * Motivating discussion - Had a Requirement that high level Languages: MPI / OSHMEM must support all interconnects.
+      * Easiest way is to just say, that this isn't a requirement.
+      * If an upper layer supports the BTLs, they should support them all.
+         * TCP is weird because it doesn't support RDMA symantics.
+      * Some requirements for MPI + OSHMEM in same job (picking best features of each).
+   * Does UCX support TCP?  There is a Pull Request.
+   * We agreed to remove Yoda in v3.0
+   * Nice if get good message when no transport available.
+   * Very nice if can develop on laptop with shared memory.
+   
+
 
 
 * UCX replace BTL.
