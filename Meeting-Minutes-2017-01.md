@@ -152,7 +152,7 @@ Cisco aps
    * In orte we only pickup mca prefixed.   Need registration function to know what prefixes to forward.
       * Direct launch case, usually just propagate entire environment, and subprojects would fall under that case.
 * Fujitsu presentation
-   * 
+   * [[Define some work they're working on in PR 2758|https://github.com/open-mpi/ompi/pull/2758]]
 
 
 
