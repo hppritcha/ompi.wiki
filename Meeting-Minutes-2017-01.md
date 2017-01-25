@@ -139,11 +139,12 @@ Cisco aps
 
 # For Tomorrow - Jan 25th
 * Discussion about mca parameters include,disclude,enable,disable,developer vs user.
-   * Use case for 'include unless expressly discluded' - example 'btl/self', [[PR 2773|https://github.com/open-mpi/ompi/pull/2773]]
+   * Use case for 'manditory include' - example 'btl/self', 'coll_basic', [[PR 2773|https://github.com/open-mpi/ompi/pull/2773]]
    * Use case for 'exclude unless expressly included' - example buggy or developer-only components.
-   * Consensus that 'never include unless explicitly requested' is okay.
+   * Consensus that 'manditory disable' is okay.
    * Consern that putting a feature upstream that isn't used upstream (only 1 vendor, IBM).
       * Some thoughts that it could be useful for other components.
+   
 
 * Fujitsu
 * UCX replace BTL.
