@@ -230,9 +230,12 @@ Cisco aps
 
 * Set as a goal, for OMPI v3.0 the MTLs are fully MPI_THREAD_MULTIPLE compliant.
    * Howard wrote a performance of ugenie MTL.
-   * Problem is, each MTL will have it's own.
-
-
+   * Problem is, each MTL will have it's own threading issues.
+   * When MPI_THREAD_MULTIPLE is enabled, MTL gets everything, but all datatypes are already done already.
+   * Only difference between MTL and PML is if datatype has been done yet or not.
+   * Think OFI MTL is already thread safe.
+   * Documentation on what MTLs are doing, so we can make large general statements.
+   * If customer requests MPI_THREAD_MULTIPLE the MTL detects and disqualifies itself.
 
 
 * UCX replace BTL.
