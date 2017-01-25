@@ -245,7 +245,7 @@ Cisco aps
       * A bit of a push poll.  Because it's becoming difficult to keep backporting to v2.x from master.
    * One thing that would need a 3.0 is removal of components btl_sm, others...
    * People didn't like cutting a 2nd digit change on a branch from master... too unstable.
-
+   * Big problem with 1.8 was that it was a couple of years from 1.6.  So it was painful from customers.
 
 
 -----------
