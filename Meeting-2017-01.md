@@ -70,9 +70,6 @@ Attending Remotely:
   * What if any upgrade path for existing applications?  Recompile / relink applications?  Command line differences?
     * If no need to rev major version, should we?
   * Binary / API backwards compatibility testing?  per commit?
-  * MTL thread support
-    * info requested on OMPI threading model
-    * what level of thread support will OMPI shoot for?
 
 ### Wed afternoon
 * :phone: Performance improvements from master over v2.x?  Where do we need to work?
@@ -137,3 +134,8 @@ Attending Remotely:
 * :phone: `btl`s are opened even if `pml` and `osc` components will not use them.
   * Can we devise a way to avoid loading the `btl`s if they are not going to be used in a run?
   * This is a bit of a chicken-and-egg problem due to component selection...
+
+### Wed afternoon
+  * MTL thread support
+    * info requested on OMPI threading model
+    * what level of thread support will OMPI shoot for?
