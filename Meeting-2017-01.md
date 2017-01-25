@@ -82,9 +82,6 @@ Attending Remotely:
 * OMPIO improvements - MPI persistent request extensions to allow picking up newer ROMIO (IBM?)
 * :phone: OpenMP + OMPI
   * Can we use PMIx to coordinate binding between the layers and the RM?
-* Do we still care about 32 bit on x86 platforms?
-  * I.e., should we disable it in configure?
-  * Only asking just to trim cases that we don't care about -- there's no specific technical reason to kill / keep 32 bit on x86.
 
 ### Thurs morning
 * Per https://www.mail-archive.com/devel@lists.open-mpi.org/msg19874.html:
@@ -134,4 +131,6 @@ Attending Remotely:
 * Should we allow variadiac macros?  They're part of C99.
   * E.g., OBJ_NEW to allow constructors with arguments.
 * Moving verbosity, enable, priority, (and other?) parameters into the MCA super class to be shared across all MCA components?
-
+* Do we still care about 32 bit on x86 platforms?
+  * I.e., should we disable it in configure?
+  * Only asking just to trim cases that we don't care about -- there's no specific technical reason to kill / keep 32 bit on x86.
