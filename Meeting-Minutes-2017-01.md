@@ -156,7 +156,10 @@ Cisco aps
    * Brought up some communicator size issues, and Binary backward compatibility.
       * Would like to fix the communicator size issue once and for all, by creating a superset comm structure that would never change size, and then have a dereference to lower level piece that could change size, but would cost a dereference each time.
       * Would need to do this if/when endpoints become standardized.
-      * 
+      * for v3.0. good canidate fields are neighborhood collectives pointers.  Good time to move other items out too.
+      * Consider at that time, possible canidates for shared memory, useful for ranks in same comm across node to save size.
+   * Moving peer hostname to accessor function that would request it from PMIx.
+
 
 
 * UCX replace BTL.
