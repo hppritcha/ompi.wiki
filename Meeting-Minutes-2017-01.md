@@ -129,7 +129,7 @@ Cisco aps
    * list with ^ or not ^ to enable or disable.
    * Down in the guts of MCA base.  When they get component opened, they return an error.  Others do something at query time, to decide if they want to be selected or not.
 * For 3.0 should clean up some of the btl stuff that is hardcoded to 1.
-
+* Does anyone care about 32bit on 64bit platforms?  (x86_64, ppc64le, and arm/arm64)
 
 # For Tomorrow - Jan 25th
 * Fujitsu
