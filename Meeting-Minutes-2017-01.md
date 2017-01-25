@@ -237,9 +237,16 @@ Cisco aps
    * Documentation on what MTLs are doing, so we can make large general statements.
    * If customer requests MPI_THREAD_MULTIPLE the MTL detects and disqualifies itself.
 
+# v3.x planning.
+   * Anything driving a new release?
+   * Too big to copy/paste from master -> v2.x
+   * Performance improvements features, refactoring done in master, can't easily pull back.
+   * People at BOF - what were the promised features that were driving the poll?
+      * A bit of a push poll.  Because it's becoming difficult to keep backporting to v2.x from master.
+   * One thing that would need a 3.0 is removal of components btl_sm, others...
+   * People didn't like cutting a 2nd digit change on a branch from master... too unstable.
 
-* UCX replace BTL.
-* v3.x planning.
+
 
 -----------
 
