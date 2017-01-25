@@ -75,6 +75,9 @@ Attending Remotely:
   * What if any upgrade path for existing applications?  Recompile / relink applications?  Command line differences?
     * If no need to rev major version, should we?
   * Binary / API backwards compatibility testing?  per commit?
+  * MTL thread support
+    * info requested on OMPI threading model
+    * what level of thread support will OMPI shoot for?
 
 ### Wed afternoon
 * :phone: Performance improvements from master over v2.x?  Where do we need to work?
@@ -98,8 +101,6 @@ Attending Remotely:
 * :phone: Check hetero-node detection
 * Check nightly tarball generation logic
 * Ralph/Nathan: debug static ports, DVM at scale, remaining race conditions in OOB
-* MTL thread support
-  * info requested on OMPI threading model
 
 # Topics Covered (see notes for discussion/resolution)
 
