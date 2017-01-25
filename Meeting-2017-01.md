@@ -61,7 +61,6 @@ Attending Remotely:
 
 
 ### Wed morning
-* :phone: Fujitsu Status Update
 * :phone: `btl`s are opened even if `pml` and `osc` components will not use them.
   * Can we devise a way to avoid loading the `btl`s if they are not going to be used in a run?
   * This is a bit of a chicken-and-egg problem due to component selection...
@@ -137,3 +136,4 @@ Attending Remotely:
 
 ### Wed morning
 * Jeff/Ralph: finish SPI onboarding, SPI logo on web site?
+* :phone: Fujitsu Status Update
