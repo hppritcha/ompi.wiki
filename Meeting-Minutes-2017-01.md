@@ -130,6 +130,12 @@ Cisco aps
    * Down in the guts of MCA base.  When they get component opened, they return an error.  Others do something at query time, to decide if they want to be selected or not.
 * For 3.0 should clean up some of the btl stuff that is hardcoded to 1.
 
+
+# For Tomorrow - Jan 25th
+* Fujitsu
+* UCX replace BTL.
+* v3.x planning.
+
 -----------
 
 Topics Still To Discuss
@@ -141,8 +147,6 @@ Topics Still To Discuss
         Can we devise a way to avoid loading the btls if they are not going to be used in a run?
         This is a bit of a chicken-and-egg problem due to component selection...
     BTL replacement with UCX and libfabric?
-    :phone: Exposing PMIx functionality
-        Martin Schulz proposes MPI_T wrapper - do we want to pursue it?
     :phone: v3.x planning
         Select release managers
         When do we branch?
