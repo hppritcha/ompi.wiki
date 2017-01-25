@@ -152,6 +152,7 @@ Cisco aps
    * In orte we only pickup mca prefixed.   Need registration function to know what prefixes to forward.
       * Direct launch case, usually just propagate entire environment, and subprojects would fall under that case.
 * Fujitsu presentation
+   * Showed PMIx memory usage improvements.
    * [[Define some work they're working on in PR 2758|https://github.com/open-mpi/ompi/pull/2758]]
    * Brought up some communicator size issues, and Binary backward compatibility.
       * Would like to fix the communicator size issue once and for all, by creating a superset comm structure that would never change size, and then have a dereference to lower level piece that could change size, but would cost a dereference each time.
@@ -159,8 +160,19 @@ Cisco aps
       * for v3.0. good canidate fields are neighborhood collectives pointers.  Good time to move other items out too.
       * Consider at that time, possible canidates for shared memory, useful for ranks in same comm across node to save size.
       * If putting stuff into sharedmem, Moving peer hostname to accessor function that would request it from PMIx.
-   * 
 
+
+* BTLs vs UCX vs libfabric discussion
+   * BTLs were invented first, but now libfabric and UCX 
+   * It's been nice/easy in Open MPI to add a new device.
+   * What does STACK from MPI down look like in 2 years?
+      * Depends on capabilities of networking layer.
+      * Natural evolution of networking, networks are moving up to use PMLs now, to better take advantage of networking features.
+      * If you provide network in libfabric / UCX, then easy for other MPIs to adopt.
+   * Are we willing to bet the farm on software we don't control?
+   * HPC is becoming commoditized, and MPI usage is going up commercially, possibly down from labs.
+   * Some thoughts about revisiting OSHMEM support, and perhaps decouple the interconnects that it supports from MPI's interconnects.
+   * Some arguments that it's difficult to support many different BTLs.
 
 
 * UCX replace BTL.
