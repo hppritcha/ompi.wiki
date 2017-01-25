@@ -158,7 +158,8 @@ Cisco aps
       * Would need to do this if/when endpoints become standardized.
       * for v3.0. good canidate fields are neighborhood collectives pointers.  Good time to move other items out too.
       * Consider at that time, possible canidates for shared memory, useful for ranks in same comm across node to save size.
-   * Moving peer hostname to accessor function that would request it from PMIx.
+      * If putting stuff into sharedmem, Moving peer hostname to accessor function that would request it from PMIx.
+   * 
 
 
 
