@@ -142,9 +142,13 @@ Cisco aps
    * Use case for 'manditory include' - example 'btl/self', 'coll_basic', [[PR 2773|https://github.com/open-mpi/ompi/pull/2773]]
    * Use case for 'exclude unless expressly included' - example buggy or developer-only components.
    * Consensus that 'manditory disable' is okay.
-   * Consern that putting a feature upstream that isn't used upstream (only 1 vendor, IBM).
+   * Concern that putting a feature upstream that isn't used upstream (only 1 vendor, IBM).
       * Some thoughts that it could be useful for other components.
-   
+   * Now considering a Recommended state, that prints a component specific warning (with an env to turn off warning for specific warning).
+   * put enum in base, only inforced in hook, 
+   * 3 new flags:  Manditory, Recommended, and Disabled.
+   * define flag in base, put enforcement in hooks framework.
+* 
 
 * Fujitsu
 * UCX replace BTL.
