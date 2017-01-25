@@ -148,9 +148,14 @@ Cisco aps
    * put enum in base, only inforced in hook, 
    * 3 new flags:  Manditory, Recommended, and Disabled.
    * define flag in base, put enforcement in hooks framework.
-* 
+* We now have subprojects that have their own mca parameters that are prefixed properly, but mpirun doesn't know to forward those.
+   * In orte we only pickup mca prefixed.   Need registration function to know what prefixes to forward.
+      * Direct launch case, usually just propagate entire environment, and subprojects would fall under that case.
+* Fujitsu presentation
+   * 
 
-* Fujitsu
+
+
 * UCX replace BTL.
 * v3.x planning.
 
