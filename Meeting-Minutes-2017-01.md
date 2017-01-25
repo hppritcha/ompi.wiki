@@ -260,7 +260,17 @@ Cisco aps
    * vendors seem to have more frequent internal release frequency.
    * Are we thinking about doing a date based release?
    * Lets assume v2.0.2, and v1.10.6 is emminent.
-   * 
+   * Everyone seems to want time based releases.
+      * Would need to be part of conf call, publish schedule and individual members will backfit when a feature will be fit.
+      * Are we talking about 4 month schedules.  1 year didn't work.  Lets miss mid-Oct, Nov, Dec. Jan
+      * 3 releases per year: Feb, June , Oct
+      * v2.1 - sooner than June.  Still use old schedule.
+      * Could set some date for no more features in release.
+   * PMIx drops is somewhat special for new feature drops, due to all eggs in that basket.
+   * ROMIO we grabs a specific commit, and then cherry pick a few things from MPICH. (keep a file).
+      * Have done this with ROMIO, because it's a boat load of work for new ROMIO.
+
+
 
 -----------
 
