@@ -163,7 +163,7 @@ Cisco aps
 
 
 * BTLs vs UCX vs libfabric discussion
-   * BTLs were invented first, but now libfabric and UCX 
+   * BTLs were invented first, but now libfabric and UCX
    * It's been nice/easy in Open MPI to add a new device.
    * What does STACK from MPI down look like in 2 years?
       * Depends on capabilities of networking layer.
@@ -185,11 +185,16 @@ Cisco aps
          * TCP is weird because it doesn't support RDMA symantics.
       * Some requirements for MPI + OSHMEM in same job (picking best features of each).
    * Does UCX support TCP?  There is a Pull Request.
-   * We agreed to remove Yoda in v3.0
+   * DECISION - at top framework level (one-sided, pt2pt, collectives, files) if it supports BTLs, it must support ALL BTLs)
+      * Shared progress is important to possibly neccisary.
+   * DECISION - We agreed to remove Yoda in v3.0
    * Nice if get good message when no transport available.
    * Very nice if can develop on laptop with shared memory.
-   
 
+---- Lunch ----
+
+* Embedding
+* BTLs are currently always being open in case it's needed by an MTL later.
 
 
 * UCX replace BTL.
