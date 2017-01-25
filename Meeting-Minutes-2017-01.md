@@ -249,9 +249,14 @@ Cisco aps
    * Regular releases is a good thing... but frequency is the trick.
    * What's a natural place to branch for v3.0?  
       * A change from George's group that changes the way that progress is done.
+         * 10 lines in each BTl, not invasive.
       * Nvidia and George has an extention to MPI to support GPU buffers and end to end collectives.
+         * Somewhat localized, somewhat easy to cherry pick back to v2.x
       * Basicly taking tune, and move it into a more flexible component.
-
+   * Ralph would like v3.0 out in 2017.
+   * If stuff deploy too fast, they won't deploy.
+   * Howard's name was on QA in OMPI-x / HPC from yesterday.
+      * something happened to break --disable-dlopen.  Broken on master / v2.x.
 -----------
 
 Topics Still To Discuss
