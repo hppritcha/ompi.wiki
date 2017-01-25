@@ -139,6 +139,9 @@ Cisco aps
 
 # For Tomorrow - Jan 25th
 * Discussion about mca parameters include,disclude,enable,disable,developer vs user.
+   * Use case for 'include unless expressly discluded' - example 'btl/self', [[PR 2773|https://github.com/open-mpi/ompi/pull/2773]]
+   * Use case for 'exclude unless expressly included' - example buggy or developer-only components.
+
 
 * Fujitsu
 * UCX replace BTL.
