@@ -61,9 +61,6 @@ Attending Remotely:
 
 
 ### Wed morning
-* :phone: `btl`s are opened even if `pml` and `osc` components will not use them.
-  * Can we devise a way to avoid loading the `btl`s if they are not going to be used in a run?
-  * This is a bit of a chicken-and-egg problem due to component selection...
 * :phone: v3.x planning
   * Select release managers
   * When do we branch?
@@ -137,3 +134,6 @@ Attending Remotely:
 * Jeff/Ralph: finish SPI onboarding, SPI logo on web site?
 * :phone: Fujitsu Status Update
 * BTL replacement with UCX and libfabric?
+* :phone: `btl`s are opened even if `pml` and `osc` components will not use them.
+  * Can we devise a way to avoid loading the `btl`s if they are not going to be used in a run?
+  * This is a bit of a chicken-and-egg problem due to component selection...
