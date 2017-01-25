@@ -130,6 +130,10 @@ Cisco aps
    * Down in the guts of MCA base.  When they get component opened, they return an error.  Others do something at query time, to decide if they want to be selected or not.
 * For 3.0 should clean up some of the btl stuff that is hardcoded to 1.
 * Does anyone care about 32bit on 64bit platforms?  (x86_64, ppc64le, and arm/arm64)
+   * Good way to approach this is like BTLs, who will sign up to support it and test regularly.
+   * IBM cares about 32bit on ppc64le, and will add regular testing for it.
+   * Should we state other levels of support?  1. Works and test regularly, 2. have code, but dont test, 3. Don't have code, and are not interested.
+
 
 # For Tomorrow - Jan 25th
 * Fujitsu
