@@ -257,6 +257,11 @@ Cisco aps
    * If stuff deploy too fast, they won't deploy.
    * Howard's name was on QA in OMPI-x / HPC from yesterday.
       * something happened to break --disable-dlopen.  Broken on master / v2.x.
+   * vendors seem to have more frequent internal release frequency.
+   * Are we thinking about doing a date based release?
+   * Lets assume v2.0.2, and v1.10.6 is emminent.
+   * 
+
 -----------
 
 Topics Still To Discuss
