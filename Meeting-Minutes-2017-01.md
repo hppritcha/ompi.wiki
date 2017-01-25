@@ -193,8 +193,28 @@ Cisco aps
 
 ---- Lunch ----
 
-* Embedding
+* Embedding - libhwloc, libevent, libpmix, ...
+   * What do we mean by embedding?
+   * Is it just a library we ship, and build just as if the user built it?  Or do we have more integration like libevent?
+      * Two places we got in trouble:  When we started modifying it, and when we exposed (libevent) outside of the component.
+   * Distros only want external components.
+   * Everytime you do a new external component, super painful to write configury.
+   * Briant wouldn't build a freamework, he would make it another top level library, (like libmpi doesn't know about libopal).
+   * If you make libUCX like we did libevent, it will be super painful.  But if you just keep it at top level, it's easier, than pushing it down to a component, makes you copy the code across different components.  Needs to be at the top because both MPI and OSHMEM need it.
+   * Put it in opal common?  Will then get slurped into opal.
+   * configure time-stamps are still an issue with GIT.  So autgen needs to traverse down to component to run autogen down there.
+   * In a year, we may not want internal components.
+   * PAINFUL to have to reship OMPI, due to a bug in an embedded component.
+   * hwloc there can only be one (for m4 reasons).
+   * RALPH suggests we should strip out libevent in our distro.
+   * If we can get into Fedora Fedora and Debian.
+   * If we embed UCX, we should embed it in a way that's easy to take it out.
+   * Dont think we want the 'auto-find-it' configury.
+   * Components that use it will -l and -L it, and directly call functions in it.
+- 
 * BTLs are currently always being open in case it's needed by an MTL later.
+   * what does the MTL need to do to let the OSC know that it can handle OSC communications.
+   * General suggestion is that most MTL owners should write there own OSC component.
 
 
 * UCX replace BTL.
