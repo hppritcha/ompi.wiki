@@ -249,6 +249,8 @@ Cisco aps
    * Regular releases is a good thing... but frequency is the trick.
    * What's a natural place to branch for v3.0?  
       * A change from George's group that changes the way that progress is done.
+      * Nvidia and George has an extention to MPI to support GPU buffers and end to end collectives.
+      * Basicly taking tune, and move it into a more flexible component.
 
 -----------
 
