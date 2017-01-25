@@ -213,8 +213,26 @@ Cisco aps
    * Components that use it will -l and -L it, and directly call functions in it.
 - 
 * BTLs are currently always being open in case it's needed by an MTL later.
-   * what does the MTL need to do to let the OSC know that it can handle OSC communications.
+   * Warnings from BTL when not using BTLs.
+   * what does the MTL need to do to let the OSC know that it can handle OSC communications?
    * General suggestion is that most MTL owners should write there own OSC component.
+   * To support Yoda:
+      * in 1.10 - onlyone that opened BTLs, was BMLs, opened.
+   * Nathan can now (that we've decided to dump Yoda) move the open.
+   * osc / files are lazy open frameworks (first call).
+   * Extending the MTLs is not the right answer.
+   * Recommendation is that MTL owners also provide a osc
+   * usnic provided a dummy libverbs provider that doesn't emmit warning.
+   * Suggestion to have the PSM2 MTL force the openib off (prevent loading).
+   * Nathan suggests always running with osc_sm.
+      * MPI_Win_shared_allocate - osc_sm supports.
+   * Irony of suggesting to have PSM2 MTL force openib btl off based on decision from this morning's forcing things on/off because we know better than user) is funny.
+
+* Set as a goal, for OMPI v3.0 the MTLs are fully MPI_THREAD_MULTIPLE compliant.
+   * Howard wrote a performance of ugenie MTL.
+   * Problem is, each MTL will have it's own.
+
+
 
 
 * UCX replace BTL.
