@@ -286,6 +286,8 @@ Cisco aps
    * Realisticly 2 or most 3 in operation.  Could probably push people out of v2.0 and into v2.1
       * Moving customers from v2.1 -> 3.0 will be harder.  Customers don't like .0 releases, and from master more unstable.
       * Moving from 3.0 -> 3.1 people adopt quickly.
+   * Every 4 months, branch out of master, keep master stable!
+      * At that time decide if it's 1st digit or 2nd digit release.
    * One thing that would really help.  We have MPI tests, but only handful of runtime tests.
        * Better coverage suite of command line options / runtime flavors.
        * Ralph ran mapping ranking binding, rand a nice matrix of those, and see if there was a difference.
@@ -293,7 +295,10 @@ Cisco aps
 * v3.0
    * Will require recompile / relink - changing size of MPI_COMMs.
    * How to default  async_modex - good for sparce connectivity.
-   * 
+   * Some talk about two weeks of quiet time stablizing master before branching from master.
+      * Same as branching, and stablizing there.
+   * Need to branch for next release same day (or next day) as release to allow for 4 month date based cycle.
+   
 
 -----------
 
