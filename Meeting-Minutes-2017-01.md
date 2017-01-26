@@ -389,8 +389,16 @@ Cisco aps
       * If there is a seperate registration thing in opal, then it's a buy-in.
    * in the component structure - "i am infiniband, I am ugenie".  Nathan will see if PR still exists.
       * Because we use subobject naming everywhere, 
-   * MCA component filter - 
-   
+   * MCA component filter - PR 1974
+      * this PR would allow components who want to register who they are, to register.
+      * orte needs TCP, but want apps to be able to disable TCP.
+      * orterun has the --net parameter.
+      * Want to make sure that this PR doesn't cause any problems for other parts of the code-base.
+      * orte can seperate what the daemons see, versus what we give to 
+      * HCOLL can say I'm Infiniband, and I'm MXM.
+      * This allows everything to happen in the base, before it's loaded.
+      * Nathan can create a pointer (in C99)  &(int){1} <- this gives a pointer to a an int with a value of 1.  Unnamed on stack.
+
 
 
 
