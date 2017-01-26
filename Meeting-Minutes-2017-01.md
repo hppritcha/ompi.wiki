@@ -326,6 +326,39 @@ Cisco aps
 -----------
 # Tomorrow
 
+-----------
+# Thursday Jan 26
+
+* Selection of 3.0 resource manager.
+   * Time commitment is generally a weekly hour phone call.
+   * As it gets closer to release, a bit more work.
+   * 
+
+* What to do about our 3rd digit bugfixes?
+   * Unless REALLY needed no more than once a month.
+   * release managers decide when to release.
+
+* 1st and 2nd digit releases will be done:
+   * on the 15th of Feb, June, October.
+   * On the 15th we Branch for NEXT release (4 months later).
+   * Release manager can plan RCs leading up to the release.
+   * First will be v3.0.  Branched from master June 15th.  All features need to be in master by June 15th.
+      * Making RCs as relevant.
+      * v3.0 will then release no later than Oct 15th.
+      * If Oct 15th comes and still blocker bugs, doesn't matter, we still ship.  Document known bugs.
+
+* What are all the things we're trimming out for v3.0?
+   * MXM MTL (keeping Yalla)
+   * Supported Platforms:
+      * OSX (if it's not in jenkins) 
+      * Fujitsu test sparc
+   * Like the idea, that it's not a supported platform unless we've got a MTT 
+   * Platform 3 categories in README:
+      * test and support (need MTT and jenkins support)
+      * take patches to support (Free BSD?)
+      * Sorry we're not going to take patches on these platforms: native window support.
+   *
+
 Topics Still To Discuss
 * Selection of 3.0 resource manager.
 * Coirdinate a call of OpenMP / Open MPI call.
