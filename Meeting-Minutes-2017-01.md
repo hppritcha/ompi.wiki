@@ -334,8 +334,10 @@ Cisco aps
       * Howard - is checking.
       * IBM is checking, but probably not.
 
+* Send names to ralph about who is interested in OpenMP + Open MPI.
+
 * Still want v2.0.2 this morning.
-   * 
+   * getting last minute PRs, ready.
 
 * What to do about our 3rd digit bugfixes?
    * Unless REALLY needed no more than once a month.
@@ -360,7 +362,7 @@ Cisco aps
       * test and support (need MTT and jenkins support)
       * take patches to support (Free BSD?)
       * Sorry we're not going to take patches on these platforms: native window support.
-   *
+   * 
 
 Topics Still To Discuss
 * Selection of 3.0 resource manager.
