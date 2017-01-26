@@ -373,7 +373,24 @@ Cisco aps
    * If this is Iwarp or ROCE.  You can tell if you're ethernet or Infiniband physical.  
    * Jeff will open an Issue for v2.0.3
 
-
+* -prot concept
+   * [[PR 2825|https://github.com/open-mpi/ompi/pull/2825]]
+   * BML we are building list for each endpoint, ones it can use for rdma (BW), eager (LAT), send(BW),  slightly different.
+   * Put it in ob1, but using BML - pulling out BML send.
+      * Eager also uses exclusivity - doesn't have an impact on 
+      * Probably want the union of all of the lists (all that COULD be used).
+   * R2 cleaned it up a bit when added dynamic add_procs.
+      * Never cleanup BML data.
+      * BML can't know about PMLs today.
+   * Need to look at add_procs of everyone if you want the full map.
+   * We're interested in it understanding other PMLs, also.
+   * dlsym is pretty clumsy, and doesn't work for --disable_dlopen.
+   * registration method could be good.
+      * If there is a seperate registration thing in opal, then it's a buy-in.
+   * in the component structure - "i am infiniband, I am ugenie".  Nathan will see if PR still exists.
+      * Because we use subobject naming everywhere, 
+   * MCA component filter - 
+   
 
 
 
