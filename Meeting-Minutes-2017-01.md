@@ -402,9 +402,3 @@ Cisco aps
    * Want to use the hook framework for display, but use Nathan's ability for discovery.
 * IBM had about a dozen new PRs come upstream.
    * will push upstream more frequently.
-
-    :phone: Revisit --host and --hostfile behavior. See PR #1353
-    Jeff/Ralph: finish SPI onboarding, SPI logo on web site?
-
-    Check nightly tarball generation logic
-    Ralph/Nathan: debug static ports
