@@ -364,6 +364,15 @@ Cisco aps
       * Sorry we're not going to take patches on these platforms: native window support.
    * 
 
+* ROCE - Doesn't work directly out of the box.
+   * Need RDMACM
+   * No one is testing ROCE much.
+   * Breakout cable is a fork, plug 1 port in 100GB, and have 4 10GB into individual servers.
+      * Switch port needs to be in multi-port not single port mode.
+      * This is indicitive of switch config issue, or lower level stack.
+   * need to manually specify the private QP receive buffers.
+   * used to have a per peer receive port.  If this is Iwarp or ROCE.  You can tell if you're ethernet or Infiniband physical.  Jeff will open an Issue.
+
 Topics Still To Discuss
 * Selection of 3.0 resource manager.
 * Coirdinate a call of OpenMP / Open MPI call.
