@@ -316,6 +316,7 @@ Cisco aps
    * keep it small, at first, 2 nodes.  Run through resource manager.
    * Script that generates CSV from OSU output.
    * MondoDB - turning it into the HTML that browser is looking at.
+      * Amazon would prefer DynomoDB, or the MySQL database we already have.
    * want a seperate MTT performance database.
    * Backend support (new table, etc).  Even with Python reporter.
    * Payload that goes to daemon, needs to handle the new performance data.
