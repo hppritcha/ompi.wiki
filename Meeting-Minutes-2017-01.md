@@ -309,7 +309,7 @@ Cisco aps
          * Right now we have single point failures all over this code base.
          * This is idelistic.  We will struggle against this concept.
              * But we should stop doing the things we know don't work.
-
+      * Use the clock as the hammer.
 
 -----------
 
