@@ -58,27 +58,12 @@ Attending Remotely:
 * Cisco webex plugin for Chrome: [update now!](https://chrome.google.com/webstore/detail/cisco-webex-extension/jlhmfgmfgeifomenelglieieghnjghma)
 
 # Topics Still To Discuss
-
-
-### Wed morning
+### Thurs morning
 * :phone: v3.x planning
   * Select release managers
-  * When do we branch?
-  * Default settings for v3.x
-    * async modex = ON?
-    * no RTE barrier on init = ON?
-  * What if any upgrade path for existing applications?  Recompile / relink applications?  Command line differences?
-    * If no need to rev major version, should we?
-  * Binary / API backwards compatibility testing?  per commit?
-
-### Wed afternoon
-* :phone: Performance improvements from master over v2.x?  Where do we need to work?
-* :phone: Performance Regression Monitoring options (e.g. a dashboard?)
-* OMPIO improvements - MPI persistent request extensions to allow picking up newer ROMIO (IBM?)
 * :phone: OpenMP + OMPI
   * Can we use PMIx to coordinate binding between the layers and the RM?
-
-### Thurs morning
+  * Coordinate meeting for broader audience, point people to GoogleGroup mailing list
 * Per https://www.mail-archive.com/devel@lists.open-mpi.org/msg19874.html:
   * Are the defaults hostile to running by default on RoCE?
   * Is the btl openib code bit-rotted / defunct?  Should we amend the docs and disable/remove the code?
@@ -139,3 +124,16 @@ Attending Remotely:
   * MTL thread support
     * info requested on OMPI threading model
     * what level of thread support will OMPI shoot for?
+* :phone: v3.x planning
+  * Select release managers
+  * When do we branch?
+  * Default settings for v3.x
+    * async modex = ON?
+    * no RTE barrier on init = ON?
+  * What if any upgrade path for existing applications?  Recompile / relink applications?  Command line differences?
+    * If no need to rev major version, should we?
+  * Binary / API backwards compatibility testing?  per commit?
+* :phone: Performance improvements from master over v2.x?  Where do we need to work?
+* :phone: Performance Regression Monitoring options (e.g. a dashboard?)
+* OMPIO improvements - MPI persistent request extensions to allow picking up newer ROMIO (IBM?)
+
