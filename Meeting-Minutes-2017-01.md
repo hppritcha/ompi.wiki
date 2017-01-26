@@ -398,50 +398,13 @@ Cisco aps
       * HCOLL can say I'm Infiniband, and I'm MXM.
       * This allows everything to happen in the base, before it's loaded.
       * Nathan can create a pointer (in C99)  &(int){1} <- this gives a pointer to a an int with a value of 1.  Unnamed on stack.
+   * Like Nathan's approach.
+   * Want to use the hook framework for display, but use Nathan's ability for discovery.
+* IBM had about a dozen new PRs come upstream.
+   * will push upstream more frequently.
 
-
-
-
-Topics Still To Discuss
-* Selection of 3.0 resource manager.
-* Coirdinate a call of OpenMP / Open MPI call.
-
-~~~~~~~~~
-
-    :phone: Performance improvements from master over v2.x? Where do we need to work?
-    OMPIO improvements - MPI persistent request extensions to allow picking up newer ROMIO (IBM?)
-    Jeff/Howard: issue / PR cleanup
-        Let's review all old issues and PRs.
-        For those that are still relevant, let's assign milestones.
-        And let's close those that are no longer relevant.
-    :phone: OMPI v2.1 planning
-        PMIx v1.2.1 or v2.0? [telecon: v1.2.1]
-            Auto-set RTE barriers off when async modex?
-            ORTE-related scaling updates
-    :phone: OpenMP + OMPI
-        Can we use PMIx to coordinate binding between the layers and the RM?
-    Do we still care about 32 bit on x86 platforms?
-        I.e., should we disable it in configure?
-        Only asking just to trim cases that we don't care about -- there's no specific technical reason to kill / keep 32 bit on x86.
-    Per https://www.mail-archive.com/devel@lists.open-mpi.org/msg19874.html:
-        Are the defaults hostile to running by default on RoCE?
-        Is the btl openib code bit-rotted / defunct? Should we amend the docs and disable/remove the code?
-    :phone: Continuation of -prot forward-adaptation proposal from IBM (which got morphed into -net discussions in February and August 2016 meetings)
-        Previous meeting notes indicate that the schitzo framework could be useful here
-            Initial proposal: see point 20 in https://github.com/open-mpi/ompi/wiki/Meeting-2016-02
-            Discussion: search for -net in the Feb meeting minutes: https://github.com/open-mpi/ompi/wiki/Meeting-2016-02-Minutes
-            Further discussion: search for -net in the Aug meeting minutes: https://github.com/open-mpi/ompi/wiki/Meeting-Minutes-2016-08
-    :phone: Discuss work remaining to do for Issue #2151 ("'nonblocking3' BVT test fails")
-        Discussion started at SC'16, but no progress since then.
-    :phone: Update: IBM features coming upstream
-        PR #2773 Hook framework (e.g., for implementing licensing, -prot)
-        PR #2272 stacktrace improvements
     :phone: Revisit --host and --hostfile behavior. See PR #1353
     Jeff/Ralph: finish SPI onboarding, SPI logo on web site?
-    :phone: Fujitsu Status Update
-    :phone: Check hetero-node detection
+
     Check nightly tarball generation logic
     Ralph/Nathan: debug static ports
-    :phone: Performance regression in MTLs. See Issue #2644
-    MTL thread support
-        info requested on OMPI threading model
