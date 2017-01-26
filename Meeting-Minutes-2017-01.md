@@ -280,18 +280,19 @@ Cisco aps
 * All of our CI, is single node.
    * Get some configure builds, and replicate
    * Get some parallel multi-node testing in CI (on PR).
-* Test harness aren't very reliable, and are slow (fast on weekends).
-   * sometimes the github API breaks, etc...
 * Duration of support?  How many streams will we simultaneously support.
    * Depends on what customers needs.
    * Some thought that if some vendors latched onto certain versions and kept stablizing would provide value.
    * Realisticly 2 or most 3 in operation.  Could probably push people out of v2.0 and into v2.1
-      * Moving customers from v2.1 -> 3.0.
+      * Moving customers from v2.1 -> 3.0 will be harder.  Customers don't like .0 releases, and from master more unstable.
       * Moving from 3.0 -> 3.1 people adopt quickly.
    * One thing that would really help.  We have MPI tests, but only handful of runtime tests.
        * Better coverage suite of command line options / runtime flavors.
        * Ralph ran mapping ranking binding, rand a nice matrix of those, and see if there was a difference.
        * Need topology inputs, just need topology strings from lstopo.
+* v3.0
+   * Will require recompile / relink - changing size of MPI_COMMs.
+   * How to default  async_modex - good for sparce connectivity.
    * 
 
 -----------
