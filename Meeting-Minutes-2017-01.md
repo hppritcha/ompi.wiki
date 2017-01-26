@@ -324,14 +324,17 @@ Cisco aps
    * Josh Hursey can help with backend piece.
 
 -----------
-# Tomorrow
-
------------
 # Thursday Jan 26
 
 * Selection of 3.0 resource manager.
    * Time commitment is generally a weekly hour phone call.
    * As it gets closer to release, a bit more work.
+   * 2 canidates investigating:
+      * Amazon - Brian is checking.
+      * Howard - is checking.
+      * IBM is checking, but probably not.
+
+* Still want v2.0.2 this morning.
    * 
 
 * What to do about our 3rd digit bugfixes?
