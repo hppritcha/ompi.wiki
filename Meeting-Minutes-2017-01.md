@@ -151,7 +151,7 @@ Cisco aps
 * We now have subprojects that have their own mca parameters that are prefixed properly, but mpirun doesn't know to forward those.
    * In orte we only pickup mca prefixed.   Need registration function to know what prefixes to forward.
       * Direct launch case, usually just propagate entire environment, and subprojects would fall under that case.
-* Fujitsu presentation
+* [Fujitsu presentation](https://github.com/open-mpi/ompi/wiki/Meeting-2017-01-attachments/Fujitsu-OMPI-Dev-Meeting-2017-Jan.pdf)
    * Showed PMIx memory usage improvements.
    * [[Define some work they're working on in PR 2758|https://github.com/open-mpi/ompi/pull/2758]]
    * Brought up some communicator size issues, and Binary backward compatibility.
