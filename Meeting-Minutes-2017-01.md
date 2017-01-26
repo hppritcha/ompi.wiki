@@ -362,7 +362,7 @@ Cisco aps
       * test and support (need MTT and jenkins support)
       * take patches to support (Free BSD?)
       * Sorry we're not going to take patches on these platforms: native window support.
-   * 
+   * Jeff files some issues for removing components: 2849, 2850, 2851
 
 * ROCE - Doesn't work directly out of the box.
    * Need RDMACM
