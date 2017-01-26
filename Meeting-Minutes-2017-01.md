@@ -292,7 +292,7 @@ Cisco aps
        * Better coverage suite of command line options / runtime flavors.
        * Ralph ran mapping ranking binding, rand a nice matrix of those, and see if there was a difference.
        * Need topology inputs, just need topology strings from lstopo.
-
+   * 
 
 -----------
 
