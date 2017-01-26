@@ -310,29 +310,25 @@ Cisco aps
          * This is idelistic.  We will struggle against this concept.
              * But we should stop doing the things we know don't work.
       * Use the clock as the hammer.
+* Performance Regression Monitoring options (e.g. a dashboard?)
+   * Mellanox presented what they do.
+   * Run baseline and target branch, with some community agreed parameters.
+   * keep it small, at first, 2 nodes.  Run through resource manager.
+   * Script that generates CSV from OSU output.
+   * MondoDB - turning it into the HTML that browser is looking at.
+   * want a seperate MTT performance database.
+   * Backend support (new table, etc).  Even with Python reporter.
+   * Payload that goes to daemon, needs to handle the new performance data.
+   * Josh Ladd can help with browser rendering side.
+   * Josh Hursey can help with backend piece.
 
 -----------
+# Tomorrow
 
 Topics Still To Discuss
 
-    :phone: Overview of new DOE Exascale (ECP) project focusing on Open MPI
-    Should we allow variadiac macros? They're part of C99.
-        E.g., OBJ_NEW to allow constructors with arguments.
-    :phone: btls are opened even if pml and osc components will not use them.
-        Can we devise a way to avoid loading the btls if they are not going to be used in a run?
-        This is a bit of a chicken-and-egg problem due to component selection...
-    BTL replacement with UCX and libfabric?
-    :phone: v3.x planning
-        Select release managers
-        When do we branch?
-        Default settings for v3.x
-            async modex = ON?
-            no RTE barrier on init = ON?
-        What if any upgrade path for existing applications? Recompile / relink applications? Command line differences?
-            If no need to rev major version, should we?
-        Binary / API backwards compatibility testing? per commit?
     :phone: Performance improvements from master over v2.x? Where do we need to work?
-    :phone: Performance Regression Monitoring options (e.g. a dashboard?)
+
     OMPIO improvements - MPI persistent request extensions to allow picking up newer ROMIO (IBM?)
     Jeff/Howard: issue / PR cleanup
         Let's review all old issues and PRs.
