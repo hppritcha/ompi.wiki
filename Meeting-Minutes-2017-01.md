@@ -327,9 +327,12 @@ Cisco aps
 # Tomorrow
 
 Topics Still To Discuss
+* Selection of 3.0 resource manager.
+* Coirdinate a call of OpenMP / Open MPI call.
+
+~~~~~~~~~
 
     :phone: Performance improvements from master over v2.x? Where do we need to work?
-
     OMPIO improvements - MPI persistent request extensions to allow picking up newer ROMIO (IBM?)
     Jeff/Howard: issue / PR cleanup
         Let's review all old issues and PRs.
