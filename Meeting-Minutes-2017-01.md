@@ -370,8 +370,12 @@ Cisco aps
    * Breakout cable is a fork, plug 1 port in 100GB, and have 4 10GB into individual servers.
       * Switch port needs to be in multi-port not single port mode.
       * This is indicitive of switch config issue, or lower level stack.
-   * need to manually specify the private QP receive buffers.
-   * used to have a per peer receive port.  If this is Iwarp or ROCE.  You can tell if you're ethernet or Infiniband physical.  Jeff will open an Issue.
+   * If this is Iwarp or ROCE.  You can tell if you're ethernet or Infiniband physical.  
+   * Jeff will open an Issue for v2.0.3
+
+
+
+
 
 Topics Still To Discuss
 * Selection of 3.0 resource manager.
