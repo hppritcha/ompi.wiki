@@ -300,7 +300,16 @@ Cisco aps
    * Need to branch for next release same day (or next day) as release to allow for 4 month date based cycle.
 * v2.1
    * All outstanding PRs against v2.1 including and older than 2729, please rebase.
-   * 
+   * Feb, June, Oct rotation is good for schedule reasons.
+   * Are there blocker bugs in the new world order?
+      * No, we can always just write it up as a KNOWN error for that specific situations.
+      * What if there is a known bug that we ALL care about?
+         * No blockers, still ship it!
+         * If it's critical for you, you need to help fix it.
+         * Right now we have single point failures all over this code base.
+         * This is idelistic.  We will struggle against this concept.
+             * But we should stop doing the things we know don't work.
+
 
 -----------
 
