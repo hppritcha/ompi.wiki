@@ -298,7 +298,9 @@ Cisco aps
    * Some talk about two weeks of quiet time stablizing master before branching from master.
       * Same as branching, and stablizing there.
    * Need to branch for next release same day (or next day) as release to allow for 4 month date based cycle.
-   
+* v2.1
+   * All outstanding PRs against v2.1 including and older than 2729, please rebase.
+   * 
 
 -----------
 
