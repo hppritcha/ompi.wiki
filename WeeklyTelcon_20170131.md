@@ -53,7 +53,7 @@
    * Custom one for v2.x branch - Ralph signed off on both.
 * Support Datatypes - most for master look like they've gone through CI.  Waiting for someone to click merge.
 * Nathan's thread perf fix was cleared.
-* PR2838 - removal of -heterogeneous configure option.
+* [[PR2838|https://github.com/open-mpi/ompi/pull/2838]], - removal of -heterogeneous configure option.
    * If someone can fix it, we should keep it... depend on how risky the fix is.
    * Is it being tested?  @ggouaillardet is testing nightly, just not uploading data to MTT.
    * If @ggouaillardet agress to fix it, and upload tests to MTT nightly on hetrogeneous cluster, then no reason to remove the support for us.
@@ -61,7 +61,12 @@
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-*
+* Got some fixes committed upstream to OSHMEM
+   * some new tests are supposed to HANG / Timeout.
+   * Jeff submitted request to them to help MTT hook into this new test use-case.
+* MPI_ONE_SIDED + MPI_THREAD_MULTIPLE
+   * Abort rather than wrong answer when component doesn't want to run due to lack of component.
+   * osc_pt2pt - Nathan has fix wants IBM to test.
 
 ### MTT Dev status:
 *
