@@ -58,7 +58,6 @@
    * Is it being tested?  @ggouaillardet is testing nightly, just not uploading data to MTT.
    * If @ggouaillardet agress to fix it, and upload tests to MTT nightly on hetrogeneous cluster, then no reason to remove the support for us.
 
-
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * Got some fixes committed upstream to OSHMEM
@@ -80,6 +79,7 @@
 ### Exceptional topics
 * SPI - got a reply on how to initiate, Cisco has the ball.
    * Added SPI to website.
+* Github transitioned us to a free account.
 
 ---
 ### Status Updates:
