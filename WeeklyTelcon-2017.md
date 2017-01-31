@@ -9,7 +9,7 @@ Weekly Telcon Upcoming Agenda
 Weekly Telcon Meeting Minutes (2017)
 ====================================
 * [[WeeklyTelcon_20170131]]
-
+* Face to Face - [[Week of Jan 23, 2017, San Jose, CA|Meeting-2017-01]] [[Meeting-Minutes-2017-01|Minutes]]
 * [[WeeklyTelcon_20170117]]
 * [[WeeklyTelcon_20170110]]
 * [[WeeklyTelcon_20170103]]
