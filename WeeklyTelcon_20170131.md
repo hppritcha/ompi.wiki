@@ -69,11 +69,17 @@
    * osc_pt2pt - Nathan has fix wants IBM to test.
 
 ### MTT Dev status:
-*
+* Been going kinda slow lately.  Intel committed some code to be able to report to the database.
+* Ralph is going to switch to Python client to post to MTT database.
+* Ralph's been asked to provide 3 other components:
+   * Watchdog timer to Kill off hung jobs.
+   * A harass launch other side procs to do nasty thing
+   * Nightly regression on the DBM - starts DBM, and launch tests against DBM.  Will run MTT in half the time.
 
 ---
 ### Exceptional topics
-*
+* SPI - got a reply on how to initiate, Cisco has the ball.
+   * Added SPI to website.
 
 ---
 ### Status Updates:
