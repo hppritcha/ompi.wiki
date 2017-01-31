@@ -5,15 +5,12 @@
 ## Attendees
 * Geoff Paulsen
 * Jeff Squyres
-* Artem Polyakov
 * Brian Barrett
-* George
 * Howard
 * josh Hursey
 * Josh Ladd
 * Ralph
-* Ryan Grant (SNL)
-* Todd Kordenbrock
+* Sorry - I may have missed a few this week.
 
 ---
 ## Agenda
