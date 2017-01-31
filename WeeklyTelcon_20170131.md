@@ -44,9 +44,20 @@
    * want to resolve issues with CI before we Pull more PRs.
 * Estimated Schedule: Middle of March.
 
+### v3.0 over the horizon.
+* Amazon has approval to do Release Engineering.
+* IBM is still asking approval. 
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
-*
+* PR2861 - Stack traces - ready to go.  Josh Hursey
+   * Custom one for v2.x branch - Ralph signed off on both.
+* Support Datatypes - most for master look like they've gone through CI.  Waiting for someone to click merge.
+* Nathan's thread perf fix was cleared.
+* PR2838 - removal of -heterogeneous configure option.
+   * If someone can fix it, we should keep it... depend on how risky the fix is.
+   * Is it being tested?  @ggouaillardet is testing nightly, just not uploading data to MTT.
+   * If @ggouaillardet agress to fix it, and upload tests to MTT nightly on hetrogeneous cluster, then no reason to remove the support for us.
+
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
