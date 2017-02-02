@@ -1,0 +1,64 @@
+# Open MPI Weekly Telcon
+---
+* Dialup Info: (Do not post to public mailing list or public wiki)
+
+## Attendees
+* Geoff Paulsen
+* Jeff Squyres
+* Artem Polyakov
+* Brian Barrett
+* George
+* Howard
+* josh Hursey
+* Josh Ladd
+* Ralph
+* Ryan Grant (SNL)
+* Todd Kordenbrock
+
+---
+## Agenda
+### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
+*
+
+### Review [Milestones v1.10.6](https://github.com/open-mpi/ompi-release/milestones/v1.10.6)
+* Ralph put in the approved stuff this morning.
+* Still 7 PRs that need review.
+* No schedule yet.
+* Want to check that 2678 doesn't impact 1.10, but think it might.
+
+### Review [Milestones v2.0.2](https://github.com/open-mpi/ompi-release/milestones/v2.0.2)
+* 
+
+### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
+*
+
+### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
+*
+
+---
+### Review [Master MTT testing](https://mtt.open-mpi.org/)
+*
+
+### MTT Dev status:
+*
+
+---
+### Exceptional topics
+* Time to ditch Jenkins? -Howard
+   * Is it time to ditch travis?  Since Nathan Hjelm has given us ssbotanybay (Mac) for jenkins, I don’t think we need to use travis anymore.  I’d want to discuss what should be including in the CI test for OS-X to make sure botany bay provides same or better coverage than what we currently get from travis.
+   * Jeff's recommendation:
+      1. Let's wait for the additional AWS testing to come online.
+      1. Let's see how robust the new OS X testing service is.
+
+
+---
+### Status Updates:
+*
+
+### Status Update Rotation
+1. Cisco, ORNL, UTK, NVIDIA
+1. Mellanox, Sandia, Intel
+1. LANL, Houston, IBM, Fujitsu
+
+---
+### Back to 2017 [[WeeklyTelcon-2017]]
