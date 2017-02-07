@@ -44,7 +44,7 @@
       * 1ppn launch is pretty good, but 64ppn will crash or do bad things because of dstore overwrite.
 * Everything else is about bugging folks for reviews.
 * Yesterday we started looking at them.  Some need rebasing, and many need reviews.
-
+* Schedule - the gating feature is PMIx. and dstore is also a blocker.
 
 ### PMIx - v1.2.1
 * held up because of this dstore / shared memory ppn scaling issue.
