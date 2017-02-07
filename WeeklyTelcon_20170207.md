@@ -44,7 +44,7 @@
 
 ---
 ### Exceptional topics
-* Time to ditch Jenkins? -Howard
+* Time to ditch Travis? -Howard
    * Is it time to ditch travis?  Since Nathan Hjelm has given us ssbotanybay (Mac) for jenkins, I don’t think we need to use travis anymore.  I’d want to discuss what should be including in the CI test for OS-X to make sure botany bay provides same or better coverage than what we currently get from travis.
    * Jeff's recommendation:
       1. Let's wait for the additional AWS testing to come online.
