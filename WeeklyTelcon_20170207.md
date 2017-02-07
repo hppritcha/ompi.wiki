@@ -20,13 +20,13 @@
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 *
 
-### Review [Milestones v1.10.6](https://github.com/open-mpi/ompi-release/milestones/v1.10.6)
+### Review [Milestones v1.10.6](https://github.com/open-mpi/ompi/milestones/v1.10.6)
 * Ralph put in the approved stuff this morning.
 * Still 7 PRs that need review.
 * No schedule yet.
 * Want to check that 2678 doesn't impact 1.10, but think it might.
 
-### Review [Milestones v2.0.2](https://github.com/open-mpi/ompi-release/milestones/v2.0.2)
+### Review [Milestones v2.0.2](https://github.com/open-mpi/ompi/milestones/v2.0.2)
 * 
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
