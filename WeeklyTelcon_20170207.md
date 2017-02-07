@@ -44,12 +44,14 @@
 
 ---
 ### Exceptional topics
-* Time to ditch Travis? -Howard
+*  Howard - Time to ditch Travis?
    * Is it time to ditch travis?  Since Nathan Hjelm has given us ssbotanybay (Mac) for jenkins, I don’t think we need to use travis anymore.  I’d want to discuss what should be including in the CI test for OS-X to make sure botany bay provides same or better coverage than what we currently get from travis.
    * Jeff's recommendation:
       1. Let's wait for the additional AWS testing to come online.
       1. Let's see how robust the new OS X testing service is.
+* Josh - https://github.com/open-mpi/ompi/pull/2932
 
+I thought that we already decided to enable dstore by default starting in v2.1. I want to confirm that with the community before we merge this PR. Otherwise it is ready to go.
 
 ---
 ### Status Updates:
