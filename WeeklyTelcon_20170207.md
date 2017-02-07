@@ -42,6 +42,17 @@
    * We all agreed we WANT dstore in OMPI v2.1, but don't want to merge this PR until we have dstore fixed.
       * Artem is actively working it.
       * 1ppn launch is pretty good, but 64ppn will crash or do bad things because of dstore overwrite.
+* Everything else is about bugging folks for reviews.
+* Yesterday we started looking at them.  Some need rebasing, and many need reviews.
+
+
+### PMIx - v1.2.1
+* held up because of this dstore / shared memory ppn scaling issue.
+* Is the dstore similar enough between PMIx - v1.1.2 and v1.2.1?
+   * pretty close, but cherry-picks are not clean.
+* related to the problem we are solving.
+* Hopeful to have a PMIx v1.2.1 RC rolled this week, and PR this into Open MPI v2.1 late this week, or next week.
+
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 *
