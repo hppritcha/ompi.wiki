@@ -55,7 +55,14 @@
 
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
-*
+* Artem opened a PR to resolve the dstore problem.  Would like to know what happens next with it.
+   * MPI_Spawn problem
+   * Slyvain was seeing MTT failures with very similar error.
+   * Jeff opened an [[PR 2925|https://github.com/open-mpi/ompi/pull/2925]], do we need to wait until Ralph to review?
+      * Josh Hursey will review.
+* Jeff could narrow this down, because he wasn't seeing it last week.
+   * Don't know if this affects Open MPI v2.1.x
+
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
