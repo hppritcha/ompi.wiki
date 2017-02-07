@@ -6,14 +6,14 @@
 * Geoff Paulsen
 * Jeff Squyres
 * Artem Polyakov
-* Brian Barrett
-* George
+* Edgar Gabriel
 * Howard
 * josh Hursey
-* Josh Ladd
-* Ralph
-* Ryan Grant (SNL)
+* Joshua Ladd
 * Todd Kordenbrock
+* Thomas Naughton
+* Nathan Hjelm
+* Ryan Grant
 
 ---
 ## Agenda
@@ -27,7 +27,11 @@
 * Want to check that 2678 doesn't impact 1.10, but think it might.
 
 ### Review [Milestones v2.0.3](https://github.com/open-mpi/ompi/milestones/v2.0.3)
-* 
+* [PR 2593|https://github.com/open-mpi/ompi/pull/2593] - osc_pt2pt previous locks must complete in order, not sure what's correct in standard.
+   * Nathan - code in question does something, and does a deadlock.  Gist of test code.
+   * Nathan - low on priority list.  osc_rdma succeeds (uses atomics instead of osc_pt2pt locks).
+   * Nathan - not opposed to the patch, but wants to understand.
+
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
 *
