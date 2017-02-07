@@ -32,16 +32,18 @@
    * Nathan - low on priority list.  osc_rdma succeeds (uses atomics instead of osc_pt2pt locks).
    * Nathan - not opposed to the patch, but wants to understand.
 
-
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
-*
+* Nathan trying to get OMPI 2.1 to launch at scale this week.
+   
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 *
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-*
+* Jeff's MTT tonight is running slower than it usually does.  So far doing all master things.
+   * Don't know if something went in in past day or 3, that would cause a noticible slowdown over 10,000 tests.
+
 
 ### MTT Dev status:
 *
