@@ -26,7 +26,7 @@
 * No schedule yet.
 * Want to check that 2678 doesn't impact 1.10, but think it might.
 
-### Review [Milestones v2.0.2](https://github.com/open-mpi/ompi/milestones/v2.0.3)
+### Review [Milestones v2.0.3](https://github.com/open-mpi/ompi/milestones/v2.0.3)
 * 
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
