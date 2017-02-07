@@ -80,7 +80,6 @@
       * Ask friends to see if any open source projects / SPI is using Travis enterprise.
 
 
-I thought that we already decided to enable dstore by default starting in v2.1. I want to confirm that with the community before we merge this PR. Otherwise it is ready to go.
 
 ---
 ### Status Updates:
