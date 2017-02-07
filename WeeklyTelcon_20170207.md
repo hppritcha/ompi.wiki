@@ -34,7 +34,14 @@
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
 * Nathan trying to get OMPI 2.1 to launch at scale this week.
-   
+* [[PR2932|https://github.com/open-mpi/ompi/pull/2932]] - would cause PMIx to use dstore by default in v2.1 to match master.
+   * Nathan knows there is a bug in dstore.  It stomps memory.  v2.0.x launches okay at scale, but master does not.  Possibly related to this.
+   * It's just add_procs - only happens in 5%-10% of ranks.  offset was 0, data segment was 0.
+   * Artem: Lets use Artem's patch to keep those ranks running so we can attach and see.
+   * Nathan ran STAT, and showed where it was.
+   * We all agreed we WANT dstore in OMPI v2.1, but don't want to merge this PR until we have dstore fixed.
+      * Artem is actively working it.
+      * 1ppn launch is pretty good, but 64ppn will crash or do bad things because of dstore overwrite.
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 *
@@ -55,7 +62,7 @@
    * Jeff's recommendation:
       1. Let's wait for the additional AWS testing to come online.
       1. Let's see how robust the new OS X testing service is.
-* Josh - https://github.com/open-mpi/ompi/pull/2932
+
 
 I thought that we already decided to enable dstore by default starting in v2.1. I want to confirm that with the community before we merge this PR. Otherwise it is ready to go.
 
