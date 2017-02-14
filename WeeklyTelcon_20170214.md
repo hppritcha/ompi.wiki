@@ -49,9 +49,10 @@
    * Mac issue alone is probably not enough justification to backport PMIx 2.0 to OMPI 2.x, but IBM wants to do this for 2.x stream.
       * Could improve MAC error message, so easier to google, and find fix.
       * Orted doesn't know what the error was, but could put a show_help in PMIx code before it returns the error.
-      * Ralph will backport the opal_show_help message to PMIx 1.2.1.
+      * Ralph will backport the opal_show_help message to PMIx 1.2.1 today.
 * Should OMPI enable dstore before or after PMIx 1.2.1 update?
    * After. dstore before PMIx 1.2.1 is bad.
+
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
 *
