@@ -59,13 +59,24 @@
 * hwloc performs horribly on KNL.  Can we do something to tell if we're bound without loading hwloc?
    * MPICH is seeing this too, but fixed it internally on CH4.
    * hwloc 2.0 doesn't exist yet, it's just their master.
+   * If we could get a solution for this, it'd be nice in 2.1 or 2.2
+* reviewed a few open issues with v2.x milestone.
+   * Comm_Info - a few code changes needed, and a new proposal to talk about at MPI_Forum in 3 weeks.
+      * The pushback from MPI_Forum has always been should discover this through MPI_T.  (no fortran interface)
+* IBM proposed ditching the idea of a v2.2, and instead starting our date based release (Feb, June, Oct) one cycle earlier for a v3.0
+   * This would mean we'd have to branch a v3.0 soon (this month), and stop accepting new features into v3.0.  This would then put the new v3.0 release in October.  This would also mean NOT needing to back port many of the master items to a v2.x branch.
+   * The reaction was generally favorable, though we need time to think about it and discuss it some more next week.
+   * We'll discuss again next week if we want to go the v2.2 route or if we want to go v3.0 route.
+
+
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 *
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-*
+* Last snapshot tarball build was done on the 11th.
+   * Jeff thought he fixed this over the weekend.
 
 ### MTT Dev status:
 *
