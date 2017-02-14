@@ -55,6 +55,7 @@
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
 * PMIx 1.2.1 is the blocker, so if anyone else wants their content in, get them done.
+* Ralph killed a bunch of his 2.x PRs, because couldn't remember details, especially around scaling.
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 *
