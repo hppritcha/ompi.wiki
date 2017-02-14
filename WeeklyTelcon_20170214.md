@@ -3,17 +3,18 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* NEED TO UPDATE.
 * Geoff Paulsen
 * Jeff Squyres
 * Artem Polyakov
 * Brian Barrett
-* George
+* David Bernholdt
+* Geoffroy Vallee
 * Howard
 * josh Hursey
-* Josh Ladd
+* Nathan Hjelm
 * Ralph
 * Ryan Grant (SNL)
+* Sylvain Jeaugey
 * Todd Kordenbrock
 
 ---
