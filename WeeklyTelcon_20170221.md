@@ -49,6 +49,22 @@
    * Do we have a code-complete date?  No new features when PMIx, but bug fixes until we release?
       * We all want to get this out soon.
 * Proposal to accelerate Discuss Skipping v2.2, and moving toward v3.0 as soon as v2.1.0 is out (soon!)
+   * Proposal was to branch v3.0 "soon", and then release on June 15th.
+   * The four month release cycle (off of master) may not be feasible until we have better CI.
+      * CI only provides faster turnaround and prevents really bad code going into master.
+   * Want to release what we test, but there are many features that we can't test.
+      * value in guidelines, but dangerous to set this as a hard rule, because we don't want to kill things that people out there depend on us for.
+      * can request community to test Release Candidates.
+   * Cutting a release branch, enables vendors to begin their back-end testing.  With the four month cycle, that's
+   * We know there are things in Master we need, but probably don't want to back-port to v2.x
+      * So probably want to branch v3.0 pretty soon.
+      * MTT master doesn't look too bad, but some issues.
+   * New proposal doesn't leave much time for new features wanted for v3.0:
+   * New features needed for v3.0 on call?
+      * hooks framework, ugenie btl
+      * put something out on devel.
+   * 
+
 
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
