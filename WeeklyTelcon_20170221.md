@@ -6,13 +6,14 @@
 * Geoff Paulsen
 * Jeff Squyres
 * Artem Polyakov
-* Brian Barrett
-* George
+* Edgar Gabriel
+* Geoffroy Vallee
 * Howard
 * josh Hursey
 * Josh Ladd
+* Nathan Hjelm
 * Ralph
-* Ryan Grant (SNL)
+* Thomas Naughton
 * Todd Kordenbrock
 
 ---
