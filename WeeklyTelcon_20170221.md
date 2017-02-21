@@ -45,7 +45,9 @@
    * [Missing a few F08 symbols in C mpi.h](https://github.com/open-mpi/ompi/issues/1475).
       * MPI says all constants are supposed to appear in all headers, regardless of language.
       * Not technically MPI 3.0 compliant without this.  Removed blocker for v2.1.
-
+   * So now, only two blockers are PMIx, and [release checklist](https://github.com/open-mpi/ompi/issues/2989).
+   * Do we have a code-complete date?  No new features when PMIx, but bug fixes until we release?
+      * We all want to get this out soon.
 * Proposal to accelerate Discuss Skipping v2.2, and moving toward v3.0 as soon as v2.1.0 is out (soon!)
 
 
