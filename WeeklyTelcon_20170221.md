@@ -28,8 +28,14 @@
 * No plans for a v2.0.3
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
-* Discuss Schedule of v2.1.0
-* 
+* PMIx 1.2.1 will release today.
+   * Nathan thinks he can test Open MPI master with both PMIx 1.2.1 and PMIx master.
+   * Nathan is still concerned, still sees lots of scaling issues.
+   * Josh: Release today. PR to Open MPI tomorrow, and have a few days for Nathan to test PMIx 1.2.1 and Master.
+   * Ralph: We know Open MPI v2.1 won't scale that well, the memory scaling will better, but scaling won't be as good as Open MPI v2.0.
+      * Don't know how much better it will be with Direct Launch (still have memory scaling issue - doesn't use dstore, unless SLURM plugin uses it).
+   * 
+*
 * Discuss Skipping v2.2, and moving toward v3.0 as soon as v2.1.0 is out (soon!)
 
 
