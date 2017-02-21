@@ -80,7 +80,15 @@
 
 ---
 ### Exceptional topics
-*
+* External Component renaming of external component symbols.
+   * When we first embedding things, they weren't available in distros (at least the levels we are requiring).
+   * PMIx - Not in RHEL5 or RHEL6, May be in early adopter phase were we have to carry it with us.
+   * libevent - Could use alternative libev, but would HAVE to have downstream fork.
+   * hwloc - configure test (do you have hwloc 1.8 or newer), due to a function introduced in 1.8, but looks like we don't actually use it, then most distros would already have hwloc, and it wouldn't be an issue.
+   * Would be nice to strip them out, and have the glue to make them work.
+   * What would this look like?
+      * If we get rid of internal component, we'd still have 1 or more external components to link against various external component libraries.
+   * Can we really go back to an hwloc 1.7?    
 
 ---
 ### Status Updates:
