@@ -42,7 +42,10 @@
    * [Bcast Corruption in libnbc](https://github.com/open-mpi/ompi/issues/1763).
       * Hard to fix, without packing.  The problem is that it's picking two different algorithms on each side.
       * We have the work around in, so Not a blocker for v2.1.   Removed blocker and moved to v3.0
-   * 
+   * [Missing a few F08 symbols in C mpi.h](https://github.com/open-mpi/ompi/issues/1475).
+      * MPI says all constants are supposed to appear in all headers, regardless of language.
+      * Not technically MPI 3.0 compliant without this.  Removed blocker for v2.1.
+
 * Proposal to accelerate Discuss Skipping v2.2, and moving toward v3.0 as soon as v2.1.0 is out (soon!)
 
 
