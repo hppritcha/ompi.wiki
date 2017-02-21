@@ -34,9 +34,10 @@
    * Josh: Release today. PR to Open MPI tomorrow, and have a few days for Nathan to test PMIx 1.2.1 and Master.
    * Ralph: We know Open MPI v2.1 won't scale that well, the memory scaling will better, but scaling won't be as good as Open MPI v2.0.
       * Don't know how much better it will be with Direct Launch (still have memory scaling issue - doesn't use dstore, unless SLURM plugin uses it).
-   * 
-*
-* Discuss Skipping v2.2, and moving toward v3.0 as soon as v2.1.0 is out (soon!)
+   * How do we message PMIx 1.2.1 rev in Open MPI v2.1 release?  - Reduced memory footprint, haven't fixed launch time problem.
+* A bunch of PRs on 2.1.0 - Howard will merge in when he gets a chance.
+
+* Proposal to accelerate Discuss Skipping v2.2, and moving toward v3.0 as soon as v2.1.0 is out (soon!)
 
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
