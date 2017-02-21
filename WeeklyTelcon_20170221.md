@@ -36,7 +36,13 @@
       * Don't know how much better it will be with Direct Launch (still have memory scaling issue - doesn't use dstore, unless SLURM plugin uses it).
    * How do we message PMIx 1.2.1 rev in Open MPI v2.1 release?  - Reduced memory footprint, haven't fixed launch time problem.
 * A bunch of PRs on 2.1.0 - Howard will merge in when he gets a chance.
-
+* Went through blocker list on v2.1.0
+   * Nathan will try to get [Issue 2106](https://github.com/open-mpi/ompi/issues/2106) in today - fail eligantly.
+      * Probably not BSD specific, could show up, so adding graceful fail.  Removed blocker.
+   * [Bcast Corruption in libnbc](https://github.com/open-mpi/ompi/issues/1763).
+      * Hard to fix, without packing.  The problem is that it's picking two different algorithms on each side.
+      * We have the work around in, so Not a blocker for v2.1.   Removed blocker and moved to v3.0
+   * 
 * Proposal to accelerate Discuss Skipping v2.2, and moving toward v3.0 as soon as v2.1.0 is out (soon!)
 
 
