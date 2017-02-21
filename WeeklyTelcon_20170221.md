@@ -63,7 +63,7 @@
    * New features needed for v3.0 on call?
       * hooks framework, ugenie btl
       * put something out on devel.
-   * 
+   * New date-based approach allows us to ship v2.1 and push some non-regression type bugs back to the next release.
 
 
 
