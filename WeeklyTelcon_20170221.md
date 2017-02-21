@@ -64,6 +64,7 @@
       * hooks framework, ugenie btl
       * put something out on devel.
    * New date-based approach allows us to ship v2.1 and push some non-regression type bugs back to the next release.
+   * Write up an email for devel email list that we branch off of master for v3.0 Feb 28th [Action IBM]
 
 
 
