@@ -37,15 +37,20 @@
    * Nathan is still concerned, still sees lots of scaling issues.
    * Not going to hold up v2.1.0 for BSD fix.
 * PMIx verbage for Open MPI v2.1.0:  For jobs launched with PMIx: Reduced memory footprint, haven't fixed launch time problem.
-   * Alps and older versions of SLURM (not using PMIx).
+   * No mem improvements on Alps and older versions of SLURM (not using PMIx).
 * At least one [PR3012](https://github.com/open-mpi/ompi/pull/3012)
    * Bug to scale at O(Nodes) rather than O(procs).
    * This is a specific fix, but it's not complete in that there are similar loops in other places of the code.
    * This, fix did not go into master.
    * This is the most obvious place for this O(procs) loop, but there are others.
    * Need to commit 3011, run overnight, then we can do 3012.
+   * Ralph - Additional work to find all the places where we loop over all procs to JUST find local procs.  Would be better to come up with another way to iterate to find all local procs, rather than O(all procs). 
    * OSHMEM has a work-in-progress OSHMEM allocator.  Not super critical, but just awaiting review [PR2717](https://github.com/open-mpi/ompi/pull/2717).
       * Can Mellanox have until end of week to get a review?
+      * Jeff and Howard will discuss.
+   * Pushed configure issue to v2.1.1.
+
+
 * Went through blocker list on v2.1.0.
    * Nathan will try to get [Issue 2106](https://github.com/open-mpi/ompi/issues/2106) in today - fail eligantly.
       * Probably not BSD specific, could show up, so adding graceful fail.  Removed blocker.
