@@ -51,6 +51,9 @@
 * Pushed [configure issue](https://github.com/open-mpi/ompi/pull/3039) to v2.1.1.
 * What about issue of significant performance degradation on v2.x?
    * Seems fine.
+* Jeff reved the shared libraries versions by 10.  See commit log on VERSION.
+
+
 
    * We know there are things in Master we need, but probably don't want to back-port to v2.x
       * So probably want to branch v3.0 pretty soon.
