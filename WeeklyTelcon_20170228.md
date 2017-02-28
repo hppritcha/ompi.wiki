@@ -21,14 +21,26 @@
 * No plans for a v1.10.7.
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
-* PMIx 1.2.1 will release today.
-   * Nathan thinks he can test Open MPI master with both PMIx 1.2.1 and PMIx master.
+* PMIx 1.2.1.
+   * PMIx 1.2.1 is in!!!
+* A commit was missed, and PMIx can fix in PMIx tree.
+* Open MPI don't want to wait on a PMIx rev.
+* [Issue 3048](https://github.com/open-mpi/ompi/issues/3048)Josh can create a patch for this one fix for Open MPI v2.1 to ship with.
+   * Make a README down in component so it's PMIx 1.2.1 + commit.
+   * Issue 
+* v2.1 RC1 went out last Sunday.  Will do RC2 later today.
+   * Some News updates.  Developers, please go read News.
+   * Please go read README.
+* Confusion about [README Backwards Compatibility](https://github.com/open-mpi/ompi/pull/3055)
+   * Static linking, and with containers, want developer's input on this.
+* Nathan thinks he can test Open MPI master with both PMIx 1.2.1 and PMIx master.
    * Nathan is still concerned, still sees lots of scaling issues.
-   * Josh: Release today. PR to Open MPI tomorrow, and have a few days for Nathan to test PMIx 1.2.1 and Master.
-   * Ralph: We know Open MPI v2.1 won't scale that well, the memory scaling will better, but scaling won't be as good as Open MPI v2.0.
-      * Don't know how much better it will be with Direct Launch (still have memory scaling issue - doesn't use dstore, unless SLURM plugin uses it).
-   * How do we message PMIx 1.2.1 rev in Open MPI v2.1 release?  - Reduced memory footprint, haven't fixed launch time problem.
-* A bunch of PRs on 2.1.0 - Howard will merge in when he gets a chance.
+   * Not going to hold up v2.1.0 for BSD fix.
+* PMIx verbage for Open MPI v2.1.0:  For jobs launched with PMIx: Reduced memory footprint, haven't fixed launch time problem.
+   * Alps and older versions of SLURM (not using PMIx).
+* At least one [PR3012](https://github.com/open-mpi/ompi/pull/3012)
+   * Bug to scale at O(Nodes) rather than O(procs).
+   * No problem with this specific fix, but it's not complete in that there are similar loops in other places of the code.
 * Went through blocker list on v2.1.0
    * Nathan will try to get [Issue 2106](https://github.com/open-mpi/ompi/issues/2106) in today - fail eligantly.
       * Probably not BSD specific, could show up, so adding graceful fail.  Removed blocker.
