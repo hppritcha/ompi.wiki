@@ -9,8 +9,8 @@ Weekly Telcon Upcoming Agenda
 Weekly Telcon Meeting Minutes (2017)
 ====================================
 
-* [[WeeklyTelcon_20170221]]
 * [[WeeklyTelcon_20170228]]
+* [[WeeklyTelcon_20170221]]
 * [[WeeklyTelcon_20170214]]
 * [[WeeklyTelcon_20170207]]
 * [[WeeklyTelcon_20170131]]
