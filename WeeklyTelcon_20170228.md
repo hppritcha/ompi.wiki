@@ -5,11 +5,18 @@
 ## Attendees
 * Geoff Paulsen
 * Jeff Squyres
+* Josh Hursey
+* Ralph
+* Joshua Ladd
+* Nathan Hjelm
+* Thomas Naughton
+* Todd Kordenbrock
+
 * Artem Polyakov
 * Edgar Gabriel
 * Geoffroy Vallee
 * Howard
-* josh Hursey
+
 * Josh Ladd
 * Nathan Hjelm
 * Ralph
