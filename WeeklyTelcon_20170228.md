@@ -74,7 +74,7 @@
    * What's on Master now, plus white features.
 * Testing focus on v2.1 now, and then transition to testing v3.0.0
 * Supporting what we test, however we're not still ripping out support for things we're not testing, just clearly delineate levels of testing / support.
-
+* Nathan's been working on a customized libev, but still seeing some threading issues.  It needs some time to develop.  Out for v3.0, but potential for future.
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 *
@@ -88,15 +88,7 @@
 
 ---
 ### Exceptional topics
-* External Component renaming of external component symbols.
-   * When we first embedding things, they weren't available in distros (at least the levels we are requiring).
-   * PMIx - Not in RHEL5 or RHEL6, May be in early adopter phase were we have to carry it with us.
-   * libevent - Could use alternative libev, but would HAVE to have downstream fork.
-   * hwloc - configure test (do you have hwloc 1.8 or newer), due to a function introduced in 1.8, but looks like we don't actually use it, then most distros would already have hwloc, and it wouldn't be an issue.
-   * Would be nice to strip them out, and have the glue to make them work.
-   * What would this look like?
-      * If we get rid of internal component, we'd still have 1 or more external components to link against various external component libraries.
-   * Can we really go back to an hwloc 1.7?    
+* We should begin thinking about scheduling our next face to face.
 
 ---
 ### Status Updates:
