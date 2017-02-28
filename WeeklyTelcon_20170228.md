@@ -45,32 +45,13 @@
    * This is the most obvious place for this O(procs) loop, but there are others.
    * Need to commit 3011, run overnight, then we can do 3012.
    * Ralph - Additional work to find all the places where we loop over all procs to JUST find local procs.  Would be better to come up with another way to iterate to find all local procs, rather than O(all procs). 
-   * OSHMEM has a work-in-progress OSHMEM allocator.  Not super critical, but just awaiting review [PR2717](https://github.com/open-mpi/ompi/pull/2717).
+* OSHMEM has a work-in-progress OSHMEM allocator.  Not super critical, but just awaiting review [PR2717](https://github.com/open-mpi/ompi/pull/2717).
       * Can Mellanox have until end of week to get a review?
       * Jeff and Howard will discuss.
-   * Pushed configure issue to v2.1.1.
+* Pushed [configure issue](https://github.com/open-mpi/ompi/pull/3039) to v2.1.1.
+* What about issue of significant performance degradation on v2.x?
+   * Seems fine.
 
-
-* Went through blocker list on v2.1.0.
-   * Nathan will try to get [Issue 2106](https://github.com/open-mpi/ompi/issues/2106) in today - fail eligantly.
-      * Probably not BSD specific, could show up, so adding graceful fail.  Removed blocker.
-   * [Bcast Corruption in libnbc](https://github.com/open-mpi/ompi/issues/1763).
-      * Hard to fix, without packing.  The problem is that it's picking two different algorithms on each side.
-      * We have the work around in, so Not a blocker for v2.1.   Removed blocker and moved to v3.0
-   * [Missing a few F08 symbols in C mpi.h](https://github.com/open-mpi/ompi/issues/1475).
-      * MPI says all constants are supposed to appear in all headers, regardless of language.
-      * Not technically MPI 3.0 compliant without this.  Removed blocker for v2.1.
-   * So now, only two blockers are PMIx, and [release checklist](https://github.com/open-mpi/ompi/issues/2989).
-   * Do we have a code-complete date?  No new features when PMIx, but bug fixes until we release?
-      * We all want to get this out soon.
-* Proposal to accelerate Discuss Skipping v2.2, and moving toward v3.0 as soon as v2.1.0 is out (soon!)
-   * Proposal was to branch v3.0 "soon", and then release on June 15th.
-   * The four month release cycle (off of master) may not be feasible until we have better CI.
-      * CI only provides faster turnaround and prevents really bad code going into master.
-   * Want to release what we test, but there are many features that we can't test.
-      * value in guidelines, but dangerous to set this as a hard rule, because we don't want to kill things that people out there depend on us for.
-      * can request community to test Release Candidates.
-   * Cutting a release branch, enables vendors to begin their back-end testing.  With the four month cycle, that's
    * We know there are things in Master we need, but probably don't want to back-port to v2.x
       * So probably want to branch v3.0 pretty soon.
       * MTT master doesn't look too bad, but some issues.
