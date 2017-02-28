@@ -53,18 +53,27 @@
    * Seems fine.
 * Jeff reved the shared libraries versions by 10.  See commit log on VERSION.
 
-
-
-   * We know there are things in Master we need, but probably don't want to back-port to v2.x
-      * So probably want to branch v3.0 pretty soon.
-      * MTT master doesn't look too bad, but some issues.
-   * New proposal doesn't leave much time for new features wanted for v3.0:
-   * New features needed for v3.0 on call?
-      * hooks framework, ugenie btl
-      * put something out on devel.
-   * New date-based approach allows us to ship v2.1 and push some non-regression type bugs back to the next release.
-   * Write up an email for devel email list that we branch off of master for v3.0 Feb 28th [Action IBM]
-
+### Review [Milestones v3.0.0](https://github.com/open-mpi/ompi-release/milestones/v3.0.0)
+* Does it make sense to shoot for a June 15th v3.0 rather than a v2.2?
+   * Yes, this still makes sense.
+* Can we branch v3.x soon?
+   * Still have a few White Listed features:
+      * Hook Framework - can go in before branch.
+      * Removing Internal hwloc component - 
+      * PMIx 2.0.0 - April is more realistic.
+   * After that, just bugfixes only.
+* What about back-end mappers?  RR2 mapper Nathan was going to test.  
+   * Couple hundred nodes helps tell if this significantly reduces launch time.
+   * Takes a 40MB message, down to 15MB and then compresses this to ~600 bytes.  Pushes mapping to backend, so mpirun just sends RegEx.
+* Howard wanted to ask about DVM, is this supported in v3.0?
+   * Yes, well tested and stable in master.
+* v3.0.0 Schedule
+   * Aim for branching next Tuesday after meeting.
+   * If Howard and Brian has a philosophy, get together and present to community.
+* List of committed features for v3.0?
+   * What's on Master now, plus white features.
+* Testing focus on v2.1 now, and then transition to testing v3.0.0
+* Supporting what we test, however we're not still ripping out support for things we're not testing, just clearly delineate levels of testing / support.
 
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
