@@ -12,24 +12,13 @@
 * Thomas Naughton
 * Todd Kordenbrock
 
-* Artem Polyakov
-* Edgar Gabriel
-* Geoffroy Vallee
-* Howard
-
-* Josh Ladd
-* Nathan Hjelm
-* Ralph
-* Thomas Naughton
-* Todd Kordenbrock
-
 ---
 ## Agenda
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 *
 
 ### Review [Milestones v1.10.6](https://github.com/open-mpi/ompi-release/milestones/v1.10.6)
-* No plans for a v1.10.7
+* No plans for a v1.10.7.
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
 * PMIx 1.2.1 will release today.
