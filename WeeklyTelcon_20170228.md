@@ -40,8 +40,13 @@
    * Alps and older versions of SLURM (not using PMIx).
 * At least one [PR3012](https://github.com/open-mpi/ompi/pull/3012)
    * Bug to scale at O(Nodes) rather than O(procs).
-   * No problem with this specific fix, but it's not complete in that there are similar loops in other places of the code.
-* Went through blocker list on v2.1.0
+   * This is a specific fix, but it's not complete in that there are similar loops in other places of the code.
+   * This, fix did not go into master.
+   * This is the most obvious place for this O(procs) loop, but there are others.
+   * Need to commit 3011, run overnight, then we can do 3012.
+   * OSHMEM has a work-in-progress OSHMEM allocator.  Not super critical, but just awaiting review [PR2717](https://github.com/open-mpi/ompi/pull/2717).
+      * Can Mellanox have until end of week to get a review?
+* Went through blocker list on v2.1.0.
    * Nathan will try to get [Issue 2106](https://github.com/open-mpi/ompi/issues/2106) in today - fail eligantly.
       * Probably not BSD specific, could show up, so adding graceful fail.  Removed blocker.
    * [Bcast Corruption in libnbc](https://github.com/open-mpi/ompi/issues/1763).
