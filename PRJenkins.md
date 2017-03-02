@@ -106,6 +106,8 @@ To request that a PR **not** be CI tested add **both** of the following to the P
  * `[skip ci]`
  * `bot:notest`
 
+Travis will also honor the `[skip ci]` or `[ci skip]` if added to the final commit in a PR.
+
 ## TODO
 
 * Run valgrind with OMPI and track failures
