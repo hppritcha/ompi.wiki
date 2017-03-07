@@ -62,33 +62,17 @@
 * Updated internal hwloc DELAYED to v3.1.  Still support latest hwloc via external.
 * Big Elephant in room is PMIx v2.0, it's not released yet, but it's being Whitelitsted, but we need to branch v3.0 soon to make June 15 release.
 * 43 Issues against v3.0 out there.  Feature / Enhancements based ones just be punted to v3.1.
-* 
+* Schedule for branching v3.0 after next week's meeting.
 
+# PMIx status
+* Planning on doing a v2.1.2 release in next week or so.
+   * Don't want to hold up v2.1, would go into v2.1.1
+* PMIx v2.0 - looking good for early april release
 
-* v2.1 RC1 went out last Sunday.  Will do RC2 later today.
-   * Some News updates.  Developers, please go read News.
-   * Please go read README.
-* Confusion about [README Backwards Compatibility](https://github.com/open-mpi/ompi/pull/3055)
-   * Static linking, and with containers, want developer's input on this.
-* Nathan thinks he can test Open MPI master with both PMIx 1.2.1 and PMIx master.
-   * Nathan is still concerned, still sees lots of scaling issues.
-   * Not going to hold up v2.1.0 for BSD fix.
-* PMIx verbage for Open MPI v2.1.0:  For jobs launched with PMIx: Reduced memory footprint, haven't fixed launch time problem.
-   * No mem improvements on Alps and older versions of SLURM (not using PMIx).
-* At least one [PR3012](https://github.com/open-mpi/ompi/pull/3012)
-   * Bug to scale at O(Nodes) rather than O(procs).
-   * This is a specific fix, but it's not complete in that there are similar loops in other places of the code.
-   * This, fix did not go into master.
-   * This is the most obvious place for this O(procs) loop, but there are others.
-   * Need to commit 3011, run overnight, then we can do 3012.
-   * Ralph - Additional work to find all the places where we loop over all procs to JUST find local procs.  Would be better to come up with another way to iterate to find all local procs, rather than O(all procs). 
-* OSHMEM has a work-in-progress OSHMEM allocator.  Not super critical, but just awaiting review [PR2717](https://github.com/open-mpi/ompi/pull/2717).
-      * Can Mellanox have until end of week to get a review?
-      * Jeff and Howard will discuss.
-* Pushed [configure issue](https://github.com/open-mpi/ompi/pull/3039) to v2.1.1.
-* What about issue of significant performance degradation on v2.x?
-   * Seems fine.
-* Jeff reved the shared libraries versions by 10.  See commit log on VERSION.
+# Testing resources coming on line
+* OSHMEM testing in MTT via CISCO is greatly improved.  (Lookat what CISCO did if you're interested in OSHMEM)
+    * Gone from many thousands of false failures to a few hundred.
+
 
 ### Review [Milestones v3.0.0](https://github.com/open-mpi/ompi-release/milestones/v3.0.0)
 * Does it make sense to shoot for a June 15th v3.0 rather than a v2.2?
