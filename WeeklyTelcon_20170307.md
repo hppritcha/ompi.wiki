@@ -50,7 +50,7 @@
 # v3.0
 * PMIx - reason we're doing an accelerated v3.0
 * Discussion why we're doing 
-* Whitelist Issue 3107
+* Whitelist [Issue 3107](https://github.com/open-mpi/ompi/issues/3107)
 * UCX has it's own Multithreading API that needs to be enabled.  UCX is thread safe.  Inside UCX PML
    * allocator will be inside of OSHMEM.
 
