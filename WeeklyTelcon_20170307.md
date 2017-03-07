@@ -42,10 +42,17 @@
    * 3 are PMIx related.  Include file missing, Josh already put up PR for.
    * oob 3115 dlopen failing to find files, but happening 20%.  Open BSD on i386.  getcwd() is missing.
    * NetBSD on AMD64 - not sure how common this is.
+   * Artem and Paul are looking into [Issue 3117](https://github.com/open-mpi/ompi/issues/3117) - Waiting to hear if it's easy to fix. 
 * Taking one from Edgar: https://github.com/open-mpi/ompi/pull/3105 since we're doing another RC (for rcache fix).
+* Only Blockers for v2.1: Issue 3117, and unhooking madvise.
 
 
 # v3.0
+* PMIx - reason we're doing an accelerated v3.0
+* Discussion why we're doing 
+* Whitelist Issue 3107
+* UCX has it's own Multithreading API that needs to be enabled.  UCX is thread safe.  Inside UCX PML
+   * allocator will be inside of OSHMEM.
 
 
 * v2.1 RC1 went out last Sunday.  Will do RC2 later today.
