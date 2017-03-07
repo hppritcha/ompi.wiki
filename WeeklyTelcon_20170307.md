@@ -5,12 +5,19 @@
 ## Attendees
 * Geoff Paulsen
 * Jeff Squyres
+* Artem Polyakov
+* Brian Barrett
+* David Bernholdt
+* Edgar Gabriel
+* Geoffroy Vallee
+* Howard
 * Josh Hursey
 * Ralph
 * Joshua Ladd
 * Nathan Hjelm
 * Thomas Naughton
 * Todd Kordenbrock
+* Ryan Grant
 
 ---
 ## Agenda
