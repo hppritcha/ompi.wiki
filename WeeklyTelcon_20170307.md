@@ -36,13 +36,6 @@
 
 
 
-* PMIx 1.2.1.
-   * PMIx 1.2.1 is in!!!
-* A commit was missed, and PMIx can fix in PMIx tree.
-* Open MPI don't want to wait on a PMIx rev.
-* [Issue 3048](https://github.com/open-mpi/ompi/issues/3048)Josh can create a patch for this one fix for Open MPI v2.1 to ship with.
-   * Make a README down in component so it's PMIx 1.2.1 + commit.
-   * Issue 
 * v2.1 RC1 went out last Sunday.  Will do RC2 later today.
    * Some News updates.  Developers, please go read News.
    * Please go read README.
