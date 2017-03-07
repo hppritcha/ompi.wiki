@@ -33,7 +33,8 @@
       * Failure-mode threads deadlock, not silent memory corruption.  Does not affect 1.10 (using pmalloc hooks).
 * 3 issues on BSD and various flavors.
    * 3 are PMIx related.  1, Josh put up PR for.
-   * oob 3115 dlopen failing to find files, but happening 20%.
+   * oob 3115 dlopen failing to find files, but happening 20%.  Open BSD on i386.  getcwd() is missing.
+
 
 # v3.0
 
