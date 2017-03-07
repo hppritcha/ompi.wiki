@@ -21,6 +21,19 @@
 * No plans for a v1.10.7.
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
+* [rcache 3013](https://github.com/open-mpi/ompi/pull/3013) - rcache broken in all verison.
+   * big-hammer workaround for v2.0 and v2.1 Don't hook madvise.
+   * For 3.0 need to 
+   * Registration cache is a bottleneck, and will always hit issues like this if we hook madvise.
+   * PR 3013 - might not be necessary if create new PR that does NOT hook madvise (remove a function pointer).
+      * PR 3013 is an optimization, not bad, but really need to remove madvise.  Nathan will Merge PR3013 now.
+   * Ask Nathan to create v2.x, and v2.0.x and master PRs that remove hook of madvise.
+   * Does this necessitate a v2.0.x release?  Have to be doing malloc and free in threads.
+      * Failure-mode threads deadlock, not silent memory corruption.
+
+
+
+
 * PMIx 1.2.1.
    * PMIx 1.2.1 is in!!!
 * A commit was missed, and PMIx can fix in PMIx tree.
