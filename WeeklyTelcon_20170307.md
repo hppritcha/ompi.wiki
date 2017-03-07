@@ -52,6 +52,7 @@
 * Whitelist [Issue 3107](https://github.com/open-mpi/ompi/issues/3107)
 * UCX has it's own Multithreading API that needs to be enabled.  UCX is thread safe.  Inside UCX PML
    * allocator will be inside of OSHMEM.
+   * Sounds reasonable (component level stuff).
 * DELAYED TO v3.1 - Info Keys - IBM Do an Audit with what was posted last week from MPI Forum and rebase.
    * [PR 2941](https://github.com/open-mpi/ompi/pull/2941).
    * Open-MPI currently doesn't implement.
@@ -59,7 +60,9 @@
    * Nathan would like to have it into v3.0, but not necessary.
    * Sounds like everyone is okay with delaying this to v3.1, but want to get it into Master soon.
 * Updated internal hwloc DELAYED to v3.1.  Still support latest hwloc via external.
-
+* Big Elephant in room is PMIx v2.0, it's not released yet, but it's being Whitelitsted, but we need to branch v3.0 soon to make June 15 release.
+* 43 Issues against v3.0 out there.  Feature / Enhancements based ones just be punted to v3.1.
+* 
 
 
 * v2.1 RC1 went out last Sunday.  Will do RC2 later today.
