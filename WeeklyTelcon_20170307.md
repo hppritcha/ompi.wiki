@@ -47,7 +47,7 @@
 * Only Blockers for v2.1: Issue 3117, and unhooking madvise.
 
 
-# v3.0
+### [Milestones v3.0.0](https://github.com/open-mpi/ompi-release/milestones/v3.0.0)
 * PMIx - reason we're doing an accelerated v3.0
 * Whitelist [Issue 3107](https://github.com/open-mpi/ompi/issues/3107)
 * UCX has it's own Multithreading API that needs to be enabled.  UCX is thread safe.  Inside UCX PML
@@ -69,40 +69,14 @@
    * Don't want to hold up v2.1, would go into v2.1.1
 * PMIx v2.0 - looking good for early april release
 
-# Testing resources coming on line
-* OSHMEM testing in MTT via CISCO is greatly improved.  (Lookat what CISCO did if you're interested in OSHMEM)
-    * Gone from many thousands of false failures to a few hundred.
-
-
-### Review [Milestones v3.0.0](https://github.com/open-mpi/ompi-release/milestones/v3.0.0)
-* Does it make sense to shoot for a June 15th v3.0 rather than a v2.2?
-   * Yes, this still makes sense.
-* Can we branch v3.x soon?
-   * Still have a few White Listed features:
-      * Hook Framework - can go in before branch.
-      * Removing Internal hwloc component - 
-      * PMIx 2.0.0 - April is more realistic.
-   * After that, just bugfixes only.
-* What about back-end mappers?  RR2 mapper Nathan was going to test.  
-   * Couple hundred nodes helps tell if this significantly reduces launch time.
-   * Takes a 40MB message, down to 15MB and then compresses this to ~600 bytes.  Pushes mapping to backend, so mpirun just sends RegEx.
-* Howard wanted to ask about DVM, is this supported in v3.0?
-   * Yes, well tested and stable in master.
-* v3.0.0 Schedule
-   * Aim for branching next Tuesday after meeting.
-   * If Howard and Brian has a philosophy, get together and present to community.
-* List of committed features for v3.0?
-   * What's on Master now, plus white features.
-* Testing focus on v2.1 now, and then transition to testing v3.0.0
-* Supporting what we test, however we're not still ripping out support for things we're not testing, just clearly delineate levels of testing / support.
-* Nathan's been working on a customized libev, but still seeing some threading issues.  It needs some time to develop.  Out for v3.0, but potential for future.
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
-*
+* Don't break the build!!!
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-*
+* OSHMEM testing in MTT via CISCO is greatly improved.  (Lookat what CISCO did if you're interested in OSHMEM)
+   * Gone from many thousands of false failures to a few hundred.
 
 ### MTT Dev status:
 *
