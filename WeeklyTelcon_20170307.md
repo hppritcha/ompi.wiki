@@ -27,6 +27,7 @@
    * Registration cache is a bottleneck, and will always hit issues like this if we hook madvise.
    * PR 3013 - might not be necessary if create new PR that does NOT hook madvise (remove a function pointer).
       * PR 3013 is an optimization, not bad, but really need to remove madvise.  Nathan will Merge PR3013 now.
+      * PR 3013 is not NEEDED for v2.1, so just going into master / v3.0.
    * Ask Nathan to create v2.x, and v2.0.x and master PRs that remove hook of madvise.
    * Does this necessitate a v2.0.x release?  Have to be doing malloc and free in threads.
       * Failure-mode threads deadlock, not silent memory corruption.
