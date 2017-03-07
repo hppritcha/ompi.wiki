@@ -32,8 +32,10 @@
    * Does this necessitate a v2.0.3 release?  Have to be doing malloc and free in threads.
       * Failure-mode threads deadlock, not silent memory corruption.  Does not affect 1.10 (using pmalloc hooks).
 * 3 issues on BSD and various flavors.
+   * 3 are PMIx related.  1, Josh put up PR for.
+   * oob 3115 dlopen failing to find files, but happening 20%.
 
-
+# v3.0
 
 
 * v2.1 RC1 went out last Sunday.  Will do RC2 later today.
