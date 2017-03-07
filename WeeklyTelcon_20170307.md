@@ -42,6 +42,7 @@
    * 3 are PMIx related.  Include file missing, Josh already put up PR for.
    * oob 3115 dlopen failing to find files, but happening 20%.  Open BSD on i386.  getcwd() is missing.
    * NetBSD on AMD64 - not sure how common this is.
+* Taking one from Edgar: https://github.com/open-mpi/ompi/pull/3105 since we're doing another RC (for rcache fix).
 
 
 # v3.0
