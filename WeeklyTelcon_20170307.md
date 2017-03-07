@@ -29,8 +29,9 @@
       * PR 3013 is an optimization, not bad, but really need to remove madvise.  Nathan will Merge PR3013 now.
       * PR 3013 is not NEEDED for v2.1, so just going into master / v3.0.
    * Ask Nathan to create v2.x, and v2.0.x and master PRs that remove hook of madvise.
-   * Does this necessitate a v2.0.x release?  Have to be doing malloc and free in threads.
-      * Failure-mode threads deadlock, not silent memory corruption.
+   * Does this necessitate a v2.0.3 release?  Have to be doing malloc and free in threads.
+      * Failure-mode threads deadlock, not silent memory corruption.  Does not affect 1.10 (using pmalloc hooks).
+* 3 issues on BSD and various flavors.
 
 
 
