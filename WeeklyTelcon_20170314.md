@@ -58,9 +58,9 @@
    * Should remove ARM? Solaris? - Howard and Brian will reach out. 
    * Compilers is a mix.
    * which nVidia GPUs?
-   * BrIf it's not in Master right now, and not a bug 
-* Should we remove SM/BTLs?
-
+   * Should we remove SM/BTLs?
+* Brian it's not in Master right now, and not a bug affecting customers, we should not do a bunch of code work to remove stuff for v3.0 due to aggressive schedule.
+   * Others liked this concept.
 
 # PMIx v2.0 status
 * Almost feature complete.
@@ -79,8 +79,6 @@
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-* OSHMEM testing in MTT via CISCO is greatly improved.  (Lookat what CISCO did if you're interested in OSHMEM)
-   * Gone from many thousands of false failures to a few hundred.
 
 ### MTT Dev status:
 *
