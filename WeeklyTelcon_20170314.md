@@ -51,7 +51,10 @@
 * Still think we should branch TODAY to get it over with.
 * People can add it to their MTT tests.
 * What else is on Chopping block for v3.0.0?
-   * Remove Yoda.
+   * Remove Yoda.  
+   * MxM MTL can go, but Yalla must stay.
+* For OSes, we'll say whatever one is running on Nathan's little MTT box.
+* 32bit Linux is a challenge.
 * 43 Issues against v3.0 out there.  Feature / Enhancements based ones just be punted to v3.1.
 * Schedule for branching v3.0 after next week's meeting.
 
