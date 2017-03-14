@@ -26,7 +26,11 @@
    * KNEM uses registration, so it would be affected.
    * Master and v2.1
    * Why is MTT not seeing this?  Because we don't test performance.
-
+* At a minimum another MTT run, and another RC.
+   * Earliest could release is next Tuesday.
+* Do we really need another RC?
+   * Concerned about issues creeping into other components.
+   * It would affect "out of the box" experience.
 
 ### [Milestones v3.0.0](https://github.com/open-mpi/ompi-release/milestones/v3.0.0)
 FROM LAST WEEK:
