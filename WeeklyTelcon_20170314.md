@@ -51,13 +51,15 @@
 * Still think we should branch TODAY to get it over with.
 * People can add it to their MTT tests.
 * What else is on Chopping block for v3.0.0?
-   * Remove Yoda.  
+   * Remove Yoda.
    * MxM MTL can go, but Yalla must stay.
-* For OSes, we'll say whatever one is running on Nathan's little MTT box.
-* 32bit Linux is a challenge.
-* Should remove ARM? Solaris? - Howard and Brian will reach out. 
-* Compilers is a mix.
-* which nVidia GPUs?
+   * For OSes, we'll say whatever one is running on Nathan's little MTT box.
+   * 32bit Linux is a challenge.
+   * Should remove ARM? Solaris? - Howard and Brian will reach out. 
+   * Compilers is a mix.
+   * which nVidia GPUs?
+   * BrIf it's not in Master right now, and not a bug 
+* Should we remove SM/BTLs?
 
 
 # PMIx v2.0 status
@@ -86,6 +88,7 @@
 ---
 ### Exceptional topics
 * We should begin thinking about scheduling our next face to face.
+   * Geoff will put out doodle for June and July and begin to nail down a schedule.
 
 ---
 ### Status Updates:
