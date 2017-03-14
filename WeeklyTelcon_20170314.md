@@ -50,14 +50,22 @@
    * Multithreading is going through Mellanox internal review.  So maybe end of this week.
 * Still think we should branch TODAY to get it over with.
 * People can add it to their MTT tests.
+* What else is on Chopping block for v3.0.0?
+   * Remove Yoda.
 * 43 Issues against v3.0 out there.  Feature / Enhancements based ones just be punted to v3.1.
 * Schedule for branching v3.0 after next week's meeting.
 
-# PMIx status
-* Planning on doing a v2.1.2 release in next week or so.
-   * Don't want to hold up v2.1, would go into v2.1.1
-* PMIx v2.0 - looking good for early april release
+# PMIx v2.0 status
+* Almost feature complete.
+* Ralph is doing wiring in Orte at the moment.
 
+# AWS Testing
+* Should be able to Torque, SLURM, SGE.
+* IBM committed to testing Platform LSF.
+* IBM will check if they care about load-leveler.  Think it's just a legacy product.
+   * If IBM doesn't care, Recommend removing this one because it's clunky interface.
+* Eventually it'd be nicer to have CI for these things, but for v3.0.0, Either CI or MTT might be enough.
+   * Testing matrix of schedulers is more nightly MTT.
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * Don't break the build!!!
