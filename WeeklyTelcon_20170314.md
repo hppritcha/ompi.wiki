@@ -3,8 +3,6 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-
--- need to update at meeting.
 * Geoff Paulsen
 * Howard
 * Nathan Hjelm
