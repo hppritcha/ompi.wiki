@@ -26,7 +26,12 @@
 *
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
-FROM LAST WEEK:
+* We're ready today.  
+* Nathan found a blocker bug last night: [PR3164](https://github.com/open-mpi/ompi/pull/3164)
+   * OB1 caches leave-pinned, which affects add/procs (somehow).
+   * Master and v2.1
+   * Why is MTT not seeing this?  Because we don't test performance.
+
 * [rcache 3013](https://github.com/open-mpi/ompi/pull/3013) - rcache broken in all verison.
    * big-hammer workaround for v2.0 and v2.1 Don't hook madvise.
    * For 3.0 need to 
