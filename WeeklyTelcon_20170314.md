@@ -37,11 +37,10 @@
 * A couple of PRs waiting.  We probably want to do a v2.0.x release, because it has the madvise bug (serious)
 * Enough of a tipping point to begin a v2.0.3.
 * Some PRs waiting for review.
-* 
+* If SGE fix gets into v2.0.3 that'd be great.  Not going to push for it on v2.1.0
 
 
 ### [Milestones v3.0.0](https://github.com/open-mpi/ompi-release/milestones/v3.0.0)
-FROM LAST WEEK:
 * PMIx - reason we're doing an accelerated v3.0
 * Whitelist [Issue 3107](https://github.com/open-mpi/ompi/issues/3107)
 * UCX has it's own Multithreading API that needs to be enabled.  UCX is thread safe.  Inside UCX PML
@@ -77,7 +76,6 @@ FROM LAST WEEK:
 
 ---
 ### Exceptional topics
-* https://github.com/open-mpi/ompi/pull/3013
 * We should begin thinking about scheduling our next face to face.
 
 ---
