@@ -55,8 +55,10 @@
    * MxM MTL can go, but Yalla must stay.
 * For OSes, we'll say whatever one is running on Nathan's little MTT box.
 * 32bit Linux is a challenge.
-* 43 Issues against v3.0 out there.  Feature / Enhancements based ones just be punted to v3.1.
-* Schedule for branching v3.0 after next week's meeting.
+* Should remove ARM? Solaris? - Howard and Brian will reach out. 
+* Compilers is a mix.
+* which nVidia GPUs?
+
 
 # PMIx v2.0 status
 * Almost feature complete.
