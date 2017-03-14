@@ -24,12 +24,6 @@
    * OB1 caches leave-pinned, which affects add/procs (somehow).
    * Master and v2.1
    * Why is MTT not seeing this?  Because we don't test performance.
-
-* 3 issues on BSD and various flavors.
-   * 3 are PMIx related.  Include file missing, Josh already put up PR for.
-   * oob 3115 dlopen failing to find files, but happening 20%.  Open BSD on i386.  getcwd() is missing.
-   * NetBSD on AMD64 - not sure how common this is.
-   * Artem and Paul are looking into [Issue 3117](https://github.com/open-mpi/ompi/issues/3117) - Waiting to hear if it's easy to fix. 
 * Taking one from Edgar: https://github.com/open-mpi/ompi/pull/3105 since we're doing another RC (for rcache fix).
 * Only Blockers for v2.1: Issue 3117, and unhooking madvise.
 
