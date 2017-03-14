@@ -4,7 +4,7 @@
 
 ## Attendees
 
--- need to record.
+-- need to update at meeting.
 * Geoff Paulsen
 * Jeff Squyres
 * Artem Polyakov
@@ -27,6 +27,7 @@
 *
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
+FROM LAST WEEK:
 * [rcache 3013](https://github.com/open-mpi/ompi/pull/3013) - rcache broken in all verison.
    * big-hammer workaround for v2.0 and v2.1 Don't hook madvise.
    * For 3.0 need to 
@@ -47,6 +48,7 @@
 
 
 ### [Milestones v3.0.0](https://github.com/open-mpi/ompi-release/milestones/v3.0.0)
+FROM LAST WEEK:
 * PMIx - reason we're doing an accelerated v3.0
 * Whitelist [Issue 3107](https://github.com/open-mpi/ompi/issues/3107)
 * UCX has it's own Multithreading API that needs to be enabled.  UCX is thread safe.  Inside UCX PML
@@ -82,6 +84,7 @@
 
 ---
 ### Exceptional topics
+* https://github.com/open-mpi/ompi/pull/3013
 * We should begin thinking about scheduling our next face to face.
 
 ---
