@@ -11,14 +11,7 @@
 * Artem Polyakov
 * Brian Barrett
 * Ralph
----
-* David Bernholdt
-* Edgar Gabriel
-* Geoffroy Vallee
-* Josh Hursey
 * Joshua Ladd
-* Todd Kordenbrock
-* Ryan Grant
 
 ---
 ## Agenda
