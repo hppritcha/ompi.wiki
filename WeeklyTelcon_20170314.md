@@ -6,18 +6,19 @@
 
 -- need to update at meeting.
 * Geoff Paulsen
+* Howard
+* Nathan Hjelm
+* Thomas Naughton
 * Jeff Squyres
 * Artem Polyakov
 * Brian Barrett
+* Ralph
+
 * David Bernholdt
 * Edgar Gabriel
 * Geoffroy Vallee
-* Howard
 * Josh Hursey
-* Ralph
 * Joshua Ladd
-* Nathan Hjelm
-* Thomas Naughton
 * Todd Kordenbrock
 * Ryan Grant
 
