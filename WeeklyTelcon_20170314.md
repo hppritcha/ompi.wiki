@@ -18,7 +18,7 @@
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 *
 
-### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
+### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
 * We're ready today.
 * Nathan found a **blocker** Bandwidth regression for the OB1 RDMA (openib) and ugenie BTLs:
    * [PR3164](https://github.com/open-mpi/ompi/pull/3164)
@@ -40,7 +40,7 @@
 * If SGE fix gets into v2.0.3 that'd be great.  Not going to push for it on v2.1.0
 
 
-### [Milestones v3.0.0](https://github.com/open-mpi/ompi-release/milestones/v3.0.0)
+### [Milestones v3.0.0](https://github.com/open-mpi/ompi/milestones/v3.0.0)
 * PMIx - reason we're doing an accelerated v3.0
 * Whitelist [Issue 3107](https://github.com/open-mpi/ompi/issues/3107)
 * UCX has it's own Multithreading API that needs to be enabled.  UCX is thread safe.  Inside UCX PML
