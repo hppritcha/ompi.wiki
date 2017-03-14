@@ -25,16 +25,6 @@
    * Master and v2.1
    * Why is MTT not seeing this?  Because we don't test performance.
 
-* [rcache 3013](https://github.com/open-mpi/ompi/pull/3013) - rcache broken in all verison.
-   * big-hammer workaround for v2.0 and v2.1 Don't hook madvise.
-   * For 3.0 need to 
-   * Registration cache is a bottleneck, and will always hit issues like this if we hook madvise.
-   * PR 3013 - might not be necessary if create new PR that does NOT hook madvise (remove a function pointer).
-      * PR 3013 is an optimization, not bad, but really need to remove madvise.  Nathan will Merge PR3013 now.
-      * PR 3013 is not NEEDED for v2.1, so just going into master / v3.0.
-   * Ask Nathan to create v2.x, and v2.0.x and master PRs that remove hook of madvise.
-   * Does this necessitate a v2.0.3 release?  Have to be doing malloc and free in threads.
-      * Failure-mode threads deadlock, not silent memory corruption.  Does not affect 1.10 (using pmalloc hooks).
 * 3 issues on BSD and various flavors.
    * 3 are PMIx related.  Include file missing, Josh already put up PR for.
    * oob 3115 dlopen failing to find files, but happening 20%.  Open BSD on i386.  getcwd() is missing.
