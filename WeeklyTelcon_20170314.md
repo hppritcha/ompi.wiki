@@ -19,7 +19,7 @@
 *
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
-* We're ready today.
+* Thought we are ready today, **BUT** ...
 * Nathan found a **blocker** Bandwidth regression for the OB1 RDMA (openib) and ugenie BTLs:
    * [PR3164](https://github.com/open-mpi/ompi/pull/3164)
    * OB1 and Ugenie caches leave-pinned, which affects add/procs (somehow).
