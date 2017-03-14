@@ -19,12 +19,11 @@
 *
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
-* We're ready today.  
+* We're ready today.
 * Nathan found a **blocker** bug last night: [PR3164](https://github.com/open-mpi/ompi/pull/3164)
    * OB1 caches leave-pinned, which affects add/procs (somehow).
    * Master and v2.1
    * Why is MTT not seeing this?  Because we don't test performance.
-
 
 
 ### [Milestones v3.0.0](https://github.com/open-mpi/ompi-release/milestones/v3.0.0)
