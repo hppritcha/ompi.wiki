@@ -32,6 +32,14 @@
    * Concerned about issues creeping into other components.
    * It would affect "out of the box" experience.
 
+
+### v2.0.x
+* A couple of PRs waiting.  We probably want to do a v2.0.x release, because it has the madvise bug (serious)
+* Enough of a tipping point to begin a v2.0.3.
+* Some PRs waiting for review.
+* 
+
+
 ### [Milestones v3.0.0](https://github.com/open-mpi/ompi-release/milestones/v3.0.0)
 FROM LAST WEEK:
 * PMIx - reason we're doing an accelerated v3.0
