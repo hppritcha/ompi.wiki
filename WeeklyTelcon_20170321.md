@@ -55,6 +55,7 @@
 * Thoughts about removing Travis?
    * Can turn off MAC parts of Travis, but nervous to turn off other Travis until after AWS is online.
    * Should do a comparison of coverage of Travis and what others are testing.
+   * Howard will remove Mac OS testing from Travis... we'll keep the rest in Travis for now.
 
 ---
 ### Exceptional topics
