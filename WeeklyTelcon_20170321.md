@@ -25,7 +25,7 @@
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
 * Lets release 2.1.0 today.  It shall be done.
 * PMIx will also release 1.2.2 today
-
+* We'll wait a week or so before we apply 2.1.1 fixes to that branch.
 
 
 
