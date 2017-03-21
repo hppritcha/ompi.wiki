@@ -63,6 +63,9 @@
 ### Exceptional topics
 * We should begin thinking about scheduling our next face to face.
    * Geoff will put out doodle for June and July and begin to nail down a schedule.
+   * Cisco has a site in Chicago.
+   * Prefer not-last week of July.
+   * Dallas, San Jose, Seattle
 
 ---
 ### Status Updates:
