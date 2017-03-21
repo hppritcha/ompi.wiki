@@ -81,7 +81,7 @@
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 
 ### MTT Dev status:
-*
+* NEW: Thoughts about removing Jenkins?
 
 ---
 ### Exceptional topics
