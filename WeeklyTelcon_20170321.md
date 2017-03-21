@@ -20,19 +20,8 @@
 *
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
-* Thought we are ready today, **BUT** ...
-* Nathan found a **blocker** Bandwidth regression for the OB1 RDMA (openib) and ugenie BTLs:
-   * [PR3164](https://github.com/open-mpi/ompi/pull/3164)
-   * OB1 and Ugenie caches leave-pinned, which affects add/procs (somehow).
-   * KNEM uses registration, so it would be affected.
-   * Master and v2.1
-   * Why is MTT not seeing this?  Because we don't test performance.
-* At a minimum another MTT run, and another RC.
-   * Earliest could release is next Tuesday.
-* Do we really need another RC?
-   * Concerned about issues creeping into other components.
-   * It would affect "out of the box" experience.
-
+* Lets release 2.1.0 today.  It shall be done.
+* PMIx 1.2.2 today
 
 ### v2.0.x
 * A couple of PRs waiting.  We probably want to do a v2.0.x release, because it has the madvise bug (serious)
