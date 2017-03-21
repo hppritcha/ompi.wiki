@@ -7,7 +7,8 @@
 * Jeff Squyres
 * Artem Polyakov
 * Brian Barrett
-* Geoffroy Vallee
+* Geoffroy Vallee (ORNL)
+* David Bernholdt (ORNL)
 * Howard
 * Josh Hursey
 * Joshua Ladd
@@ -72,8 +73,15 @@
 *
 
 ### Status Update Rotation
-1. Cisco, ORNL, UTK, NVIDIA
-1. Mellanox, Sandia, Intel
+1. Cisco, IBM, ORNL, UTK, NVIDIA, Amazon
+   * IBM - working Spectrum MPI based on v2.0.2 in field, working well.
+   * ORNL setup mtt to do some testing
+   * Amazon - build scripts for PMIx / hwloc  - Some news about scripts not cleaning up correctly after themselves.
+      * Want to start using s3 instead of gatorhost for storing nightly tarballs.
+          * Also, eventually all tarballs will move out of ompi repo, so our main repo will be small again.
+      * Release work - takes time.
+      * Trying to hire staff.
+1. Mellanox, Sandia, Intelm
 1. LANL, Houston, IBM, Fujitsu
 
 ---
