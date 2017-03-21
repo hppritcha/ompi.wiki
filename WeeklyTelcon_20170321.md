@@ -52,13 +52,14 @@
 # PMIx v2.0 status
 * Ralph working on job control monitoring RFC.
 * Just finishing integration of this.
-* And 
+* And Only other major piece is the messaging compatibility piece.
+* Still on track.
 
 ### AWS Testing
 * No status this week.
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
-* Don't break the build!!!
+
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
@@ -67,7 +68,6 @@
 * Thoughts about removing Travis?
    * Can turn off MAC parts of Travis, but nervous to turn off other Travis until after AWS is online.
    * Should do a comparison of coverage of Travis and what others are testing.
-
 
 ---
 ### Exceptional topics
