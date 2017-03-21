@@ -50,7 +50,8 @@
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-
+* Looking pretty good.
+* Nvidia cluster seems to have something wrong, most unusual errors.
 
 ### MTT Dev status:
 * Thoughts about removing Travis?
