@@ -19,15 +19,14 @@
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 *
 
+### v2.0.x
+* No news is good news.
+
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
 * Lets release 2.1.0 today.  It shall be done.
-* PMIx 1.2.2 today
+* PMIx will also release 1.2.2 today
 
-### v2.0.x
-* A couple of PRs waiting.  We probably want to do a v2.0.x release, because it has the madvise bug (serious)
-* Enough of a tipping point to begin a v2.0.3.
-* Some PRs waiting for review.
-* If SGE fix gets into v2.0.3 that'd be great.  Not going to push for it on v2.1.0
+
 
 
 ### [Milestones v3.0.0](https://github.com/open-mpi/ompi/milestones/v3.0.0)
