@@ -30,15 +30,13 @@
 
 
 ### [Milestones v3.0.0](https://github.com/open-mpi/ompi/milestones/v3.0.0)
+* We branched for v3.x - So don't forget to PR over to v3.x when PRing over to v2.x
+* Everything is off the whitelist, except PMIx.
 * PMIx - reason we're doing an accelerated v3.0
+* Discussed PMIx PR 3194 - got pushed to v3.1
 * Whitelist [Issue 3107](https://github.com/open-mpi/ompi/issues/3107)
-* UCX has it's own Multithreading API that needs to be enabled.  UCX is thread safe.  Inside UCX PML
-   * allocator will be inside of OSHMEM.
-   * Sounds reasonable (component level stuff).
-   * Allocator is Merged into Master.
-   * Multithreading is going through Mellanox internal review.  So maybe end of this week.
-* Still think we should branch TODAY to get it over with.
-* People can add it to their MTT tests.
+* UCX got in.
+* 
 * What else is on Chopping block for v3.0.0?
    * Remove Yoda.
    * MxM MTL can go, but Yalla must stay.
@@ -52,16 +50,12 @@
    * Others liked this concept.
 
 # PMIx v2.0 status
-* Almost feature complete.
-* Ralph is doing wiring in Orte at the moment.
+* Ralph working on job control monitoring RFC.
+* Just finishing integration of this.
+* And 
 
-# AWS Testing
-* Should be able to Torque, SLURM, SGE.
-* IBM committed to testing Platform LSF.
-* IBM will check if they care about load-leveler.  Think it's just a legacy product.
-   * If IBM doesn't care, Recommend removing this one because it's clunky interface.
-* Eventually it'd be nicer to have CI for these things, but for v3.0.0, Either CI or MTT might be enough.
-   * Testing matrix of schedulers is more nightly MTT.
+### AWS Testing
+* No status this week.
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * Don't break the build!!!
@@ -70,7 +64,10 @@
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 
 ### MTT Dev status:
-* NEW: Thoughts about removing Jenkins?
+* Thoughts about removing Travis?
+   * Can turn off MAC parts of Travis, but nervous to turn off other Travis until after AWS is online.
+   * Should do a comparison of coverage of Travis and what others are testing.
+
 
 ---
 ### Exceptional topics
