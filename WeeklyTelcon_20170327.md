@@ -39,17 +39,21 @@
    * Takes a lot of testing to retest.
 * Mellanox is not interested in releasing a v2.2, but is interesting in branching v2.1 out, and then having a v2.x that they can push to.
 * Two options:
-   * Could make a branch with no goal of releasing.  Kinda weird.
+   * Could make a branch with no goal of releasing.  Somewhat unclear to customers that Open MPI wouldn't release.
    * If we make a branch for v2.2 and try to have a release, that seems like a lot of extra testing on top of our 4 month release schedule.
 * If we create the v2.2 branch, and no one else chooses to push there, how does that affect others?
 * If we have a branch in OMPI tree, what do we need?
    * If we have a release branch, we need a release manager, and CI testing, etc.
 * SO what is after 3.0?  Is it a 3.1?
    * If we want new OSHMEM changes, it needs to be new major version change.
-* What we discussed was do a release every 4 months, (either major or minor).  What determines if it's major or minor is based on back-wards compatibility.
-
-
-
+   * What we discussed was do a release every 4 months, (either major or minor).  What determines if it's major or minor is based on back-wards compatibility.
+   * If there are changes of backwards compatibility, it will be 4.0, if not, it will be 3.1.
+* Much confusion about where to target new features and bugfixes, etc.
+* A lot of discussion about stabilizing.
+* branch on a date / release by a date - needed for regularly scheduled releases.
+* If someone wants to push new minor features / bugfixes on a release branch.
+   * Should have some level of CI testing, and a release manager.
+* 
 
 
 ### [Milestones v3.0.0](https://github.com/open-mpi/ompi/milestones/v3.0.0)
