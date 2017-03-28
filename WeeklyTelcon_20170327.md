@@ -53,8 +53,19 @@
 * branch on a date / release by a date - needed for regularly scheduled releases.
 * If someone wants to push new minor features / bugfixes on a release branch.
    * Should have some level of CI testing, and a release manager.
-* 
-
+* IBM described their current process, and how painful it is to maintain.
+   * Changes downstream without getting them upstream first.
+* For Vendors if we keep the upstream simple and date-based.
+   * Time based release gives suborganizations a little freedom to help plan on.
+   * Solid timeline seems like a really good idea for roadmap planning.
+   * Bumps from transitioning to new system.
+* Cisco is 100% upstream.  Just got work from a year ago from upstream.
+   * Hasn't always been, and might not be in the future.
+* If vendor could have absolute confidence of the release time of a release.
+* We are doing two things to try to hit the v3.0 schedule:
+   * Whitelisted a few items on v3.0, and been firm on that.
+   * said no to v2.2
+* had to end the conversation early due to time.
 
 ### [Milestones v3.0.0](https://github.com/open-mpi/ompi/milestones/v3.0.0)
 * We branched for v3.x - So don't forget to PR over to v3.x when PRing over to v2.x
