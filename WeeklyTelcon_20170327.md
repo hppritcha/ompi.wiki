@@ -41,9 +41,9 @@
 * Two options:
    * Could make a branch with no goal of releasing.  Kinda weird.
    * If we make a branch for v2.2 and try to have a release, that seems like a lot of extra testing on top of our 4 month release schedule.
-* If we create the v2.2 branch, and no one else chooses to push there, 
+* If we create the v2.2 branch, and no one else chooses to push there, how does that affect others?
 * If we have a branch in OMPI tree, what do we need?
-   * If we have a release branch, we need a release manager, and a 
+   * If we have a release branch, we need a release manager, and CI testing, etc.
 * SO what is after 3.0?  Is it a 3.1?
    * If we want new OSHMEM changes, it needs to be new major version change.
 * What we discussed was do a release every 4 months, (either major or minor).  What determines if it's major or minor is based on back-wards compatibility.
