@@ -26,10 +26,30 @@
 * Don't have a time-line, but will need one.
 * April 8th sounds like a good arbitrary date.
 
-### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
-* Lets release 2.1.0 today.  It shall be done.
-* PMIx will also release 1.2.2 today
-* We'll wait a week or so before we apply 2.1.1 fixes to that branch.
+### Review [Milestones v2.1.x](https://github.com/open-mpi/ompi/milestones/v2.1.0)
+* Howard pushed some PRs into v2.x (after v2.1.0 released)
+* Did not create a v2.1.x branch  (v2.1.0 branched off of 
+* Question: Can vendors backport features to 2.x branch and maintain it as a vendor specific branch?
+   * We haven't done this in the past, but we could talk about it.
+      * Some pushback about this.
+   * Maybe the question is, should there be a v2.2 ?
+   * On v1.10 we allowed PRs against the branch, even though there was no intention to release.
+* Some not in favor of v2.2, since we now have 4 month cycle for branching.
+   * v3.0 has already diverted so much from v2.1
+   * Takes a lot of testing to retest.
+* Mellanox is not interested in releasing a v2.2, but is interesting in branching v2.1 out, and then having a v2.x that they can push to.
+* Two options:
+   * Could make a branch with no goal of releasing.  Kinda weird.
+   * If we make a branch for v2.2 and try to have a release, that seems like a lot of extra testing on top of our 4 month release schedule.
+* If we create the v2.2 branch, and no one else chooses to push there, 
+* If we have a branch in OMPI tree, what do we need?
+   * If we have a release branch, we need a release manager, and a 
+* SO what is after 3.0?  Is it a 3.1?
+   * If we want new OSHMEM changes, it needs to be new major version change.
+* What we discussed was do a release every 4 months, (either major or minor).  What determines if it's major or minor is based on back-wards compatibility.
+
+
+
 
 
 ### [Milestones v3.0.0](https://github.com/open-mpi/ompi/milestones/v3.0.0)
