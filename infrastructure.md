@@ -8,7 +8,8 @@ Hosting organizations
 Open MPI's hosting infrastructure spans three main locations:
 
 * GoDaddy
-* Indiana University ("IU")
+* HostGator
+* Amazon Web Services (AWS)
 * Github
 
 The following sections describe various pieces of infrastructure that are used by the Open MPI project.
@@ -26,9 +27,17 @@ We purchased several domain names from GoDaddy.  There might be slightly cheaper
 
 The first one (open-mpi.org) is the main domain that we use for everything.  The rest are mainly for web redirects to open-mpi.org.
 
+### HostGator
+
+www.open-mpi.org (and friends) are hosted on HostGator.  Jeff Squyres (jsquyres@cisco.com) and Ralph Castain (rhc@open-mpi.org) are the two primary points of contact in the Open MPI team for access to the HostGator account.
+
+### Amazon Web Services (AWS)
+
+AWS hosts the MTT, trac archives, Open MPI Jenkins server, nightly build server, and github hooks execution.  Brian Barrett (bbarrett@amazon.com) is the primary point of contact for account access.  There is some [[documentation available|infrastructure/AWS]].
+
 ### Indiana University
 
-DongInn Kim (sysadmin@crest.iu.edu)  is our main contact with IU.  He handles all the sysadmin kinds of things that Open MPI needs.  He is quite responsive and has been very good to the Open MPI project over the years.  Please do not abuse him!
+For much of Open MPI's history, Indiana University hosted much of our infrastructure.  Open MPI migrated away from IU in 2016, but we want to thank IU and especially DongInn Kim, who supported us for all those years!
 
 ### Github
 
@@ -46,7 +55,9 @@ The need to change DNS entries is so infrequent that it's probably not worth cha
 Web hosting
 -----
 
-The web server for all Open MPI web sites is run in a VM at IU: lion.crest.iu.edu.  You cannot ssh to this machine from outside iu.edu.
+The web server for most Open MPI web sites is run at HostGator.
+
+*The rest of the information below is likely wrong.  Bug Jeff to update!*
 
 ### Main web site
 
@@ -182,14 +193,14 @@ Note that many, many URLs of web-archived messages -- from the users/devel lists
 Official tarball generation
 -----
 
-Two types of tarballs are created on jaguar.crest.iu.edu (aka mtt.open-mpi.org):
+Two types of tarballs are created on aws.open-mpi.org (aka mtt.open-mpi.org):
 
 1. Automated nightly snapshot tarballs (via cron).
 1. Manual release tarballs.
 
-Both types of tarballs require specific tuples of the GNU Autotools (see http://www.open-mpi.org/svn/building.php for specific details).  On jaguar, there are installations for all the relevant tuple combinations.  Environment modulefiles are used to select the right tuple for a given build (e.g., "module load autotools/ompi-v1.8" will load the Right Autotools tuple to build Open MPI 1.8.x tarballs).
+Both types of tarballs require specific tuples of the GNU Autotools (see http://www.open-mpi.org/svn/building.php for specific details).  On aws, there are installations for all the relevant tuple combinations.  Environment modulefiles are used to select the right tuple for a given build (e.g., "module load autotools/ompi-v1.8" will load the Right Autotools tuple to build Open MPI 1.8.x tarballs).
 
-The "mpiteam" user on jaguar is used to make both types of tarballs.
+The "mpiteam" user on aws is used to make both types of tarballs.
 
 Note that the "make dist" process is used to make both types of tarballs, and is highly influenced by the VERSION file in the SVN branch that is being built (e.g., [source: trunk/VERSION](https://github.com/jsquyres/ompi-test/blob/master/trunk/VERSION)).  The VERSION file will affect the version number of the tarball and all the shared library version numbers.
 
@@ -200,7 +211,7 @@ Manual tarballs are created for Open MPI formal releases via the [source: trunk/
 MTT hosting
 -----
 
-The MPI Testing Tool (MTT) is comprised of 2 hosted portions, both of which are hosted by IU:
+The MPI Testing Tool (MTT) is comprised of 2 hosted portions, both of which are hosted by AWS:
 
 1. Postgres database containing all the MTT data.
 1. Web submission / reporter
