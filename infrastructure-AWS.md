@@ -36,9 +36,13 @@ In addition to the pretty graphs ([AWS Dashboard](https://us-west-2.console.aws.
 
 ### S3
 
-#### ompi-aws-production
+#### open-mpi-release
 
-This bucket needs to be renamed, containing all distribution artifacts, including nightly tarballs and failed builds.  The keyspace `*/nightly/failed-builds/` is used for tarballs of failed builds and is set to auto-delete contents older than 14 days.  This bucket is not publicly accessible; for public URLs to the contents of this bucket, use https://download.open-mpi.org/, which is the CloudFront distribution for this bucket (and is both faster for users and cheaper for us).
+This bucket contains all distribution artifacts, except for nightly tarballs.  This bucked is not directly publicly accessible; for public URLS to the contents of this bucket, use https://download.open-mpi.or/, which is the CloudFront distribution for this bucket (as well as the open-mpi-nightly bucket).  Versioning is enabled on this bucket, so a delete will not remove the actual objects, but only install a "delete marker" (so we'll continue paying for storage of the deleted objects).  So don't unnecessarily create / delete objects.
+
+#### open-mpi-nightly
+
+This bucket is for nightly build artifacts.  Unlike `open-mpi-release`, this bucket is *not* versioned, as it's pretty common to delete objects and we don't need to worry about losing them forever.  The keyspace `*/failed-builds/` is used for tarballs of failed builds and is set to auto-delete contents older than 14 days.  This bucket is not publicly accessible; for public URLs to the contents of this bucket, use https://download.open-mpi.org/nightly/, which is the CloudFront distribution for this bucket (as well as the open-mpi-release bucket).
 
 #### ompi-s3buildfiler-test
 
