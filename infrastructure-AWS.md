@@ -28,7 +28,7 @@ aws.open-mpi.org is a t2.medium with 2 20 GiB EBS data volumes (soon hopefully t
 
 #### Jenkins Build Servers
 
-Jenkins manages a fleet of t2.micro instances for build servers.  These instances are started / stopped as necessary by Jenkins.  Because EC2 bills by the instance-hour, build servers will remain up in 1 hour increments, even if there's nothing to do for the second half of the hour.
+Jenkins manages a fleet of t2.micro instances for build servers.  These instances are started / stopped as necessary by Jenkins.  Because EC2 bills by the instance-hour, build servers will remain up in 1 hour increments, even if there's nothing to do for the second half of the hour.  More information on the OMPI Jenkins configuration is available [[here|infrastructure/jenkins]]
 
 ### CloudWatch
 
