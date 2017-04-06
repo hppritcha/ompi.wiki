@@ -42,7 +42,12 @@ Current AMIs:
 
 To build a new AMI:
 * Create a t2.micro instance using the official RELEASE ami
-* run `pkg install openjdk autoconf automake libtool gcc wget curl` as root on the AMI (default user: ec2-user)
+* run `pkg install openjdk autoconf automake libtool gcc wget curl git` as root on the AMI (default user: ec2-user)
+* Now's a good time to checkout / build Open MPI, just to verify everything's there:
+  * git clone https://github.com/open-mpi/ompi.git ; cd ompi
+  * ./autogen.pl
+  * ./configure --prefix=$HOME/install -Wl,-rpath,/usr/local/lib/gcc5
+  * make distcheck
 * Follow (these instructions)[http://www.daemonology.net/freebsd-on-ec2/] to create a new ami
   * Delete the file /root/.ssh/authorized_keys or /home/ec2-user/.ssh/authorized_keys (otherwise your SSH key will be able to log in to any instances launched from this AMI, and Jenkins won't be able to).
   * Create the file /firstboot on 10.0-RELEASE or /root/firstboot on earlier releases (otherwise the AMI you create won't know to download the new SSH public key for logins).
