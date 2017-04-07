@@ -101,6 +101,7 @@ Some organizations also have a site-specific request to re-trigger just their Je
    - XL only: `bot:ibm:xl:retest`
  * LANL: `bot:lanl:retest`
  * Mellanox: `bot:mellanox:retest`
+ * OS-X only: `bot:osx:retest`
 
 To request that a PR **not** be CI tested add **both** of the following to the PR description (not a comment on the PR). This is useful when making documentation only changes (e.g., `README`)
  * `[skip ci]`
