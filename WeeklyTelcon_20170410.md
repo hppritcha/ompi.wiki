@@ -21,7 +21,7 @@
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 *
 
-### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi-release/milestones/v2.1.0)
+### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
 * https://github.com/open-mpi/ompi/issues/3267 - a v2.1.1 based blocker
    * Jeff seems to remember some persistent one sided failure.
    * Looks like issue still opened but PRs PULLed in?
@@ -31,6 +31,13 @@
 * Segfault when trying to launch under a debugger specific to v2.1.1
    * Ralph created a PR with a fix, that should go into a v2.x release.
 
+### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
+* Load Leveler support was removed, but code remains.  IBM approves.
+* v3.0 Support items:
+   * 64bit 
+   * MacOSX10.12
+   * FreeBSD
+   * Cisco MTT is going -m32 builds.
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * 
@@ -53,6 +60,14 @@
    * Can be very hard to line up PRs.
    * Good to periodically audit what we're doing, and discuss.
    * the Merge-commit is not signed off (and gets flagged a bunch in CI).
+* https://github.com/open-mpi/ompi/pull/3288 
+   * Ralph noticed that there was a bunch of OMPI_ env vars that were being propagated, but shouldn't be.
+   * ALL OMPI_* was being propagated, but we really should be propagating OMPI_MCA_*.
+      * We do set some OMPI_UNIVERSE_SIZE type env vars.
+      * Surprised.  It was forwarding env vars that it shouldn't have been.
+      * Document that users should stop doing this.
+   * We'll continue to discuss next week.
+   * There are times when you need to capture something prior to calling OPAL_Init, so influencing STDOUT.  Can't be MCA params, because that won't be open yet.
 
 
 ---
