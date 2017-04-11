@@ -68,7 +68,12 @@
    * We'll continue to discuss next week.
    * There are times when you need to capture something prior to calling OPAL_Init, so influencing STDOUT.
       * These can't be MCA params, because that won't be open yet.
-* 
+* Ralph has an issue when using -btl sm.
+   * Could put an abort when can't find an endpoint.  But this in BML R2.  Error message coming from there.
+   * Portion of code in end_procs - abort will give a stack trace, and can figure out there.
+   * this communication is removing advantage of not-doing full modex.  But then doing on-demand modex because they're trying to see who they can talk to.
+      * Shouldn't be happing, Ralph will look into R2, and try to figure out who's communicating and why.
+   * Ralph will give a presentation next time.  Looks really good, minus a Kernel issue with KNL.
 
 ---
 ### Status Updates:
