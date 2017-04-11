@@ -7,12 +7,13 @@
 * Jeff Squyres
 * Artem Polyakov
 * Brian Barrett
-* George
+* David Bernholdt
+* Geoffroy Vallee
 * Howard
 * josh Hursey
-* Josh Ladd
+* Joshua Ladd
 * Ralph
-* Ryan Grant (SNL)
+* Thomas Naughton
 * Todd Kordenbrock
 
 ---
