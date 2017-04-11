@@ -75,6 +75,8 @@
    * this communication is removing advantage of not-doing full modex.  But then doing on-demand modex because they're trying to see who they can talk to.
       * Shouldn't be happing, Ralph will look into R2, and try to figure out who's communicating and why.
    * Ralph will give a presentation next time.  Looks really good, minus a Kernel issue with KNL.
+* FYI - You will see lots of Jenkins jobs, that's Brian's adding stuff. jenkins.open-mpi.org - will see lots of builder things.  Amazon fiddling with Jenkin's settings.
+
 
 ---
 ### Status Updates:
