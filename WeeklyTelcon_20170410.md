@@ -3,7 +3,6 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* --- TBD ---
 * Geoff Paulsen
 * Jeff Squyres
 * Artem Polyakov
@@ -67,8 +66,9 @@
       * Surprised.  It was forwarding env vars that it shouldn't have been.
       * Document that users should stop doing this.
    * We'll continue to discuss next week.
-   * There are times when you need to capture something prior to calling OPAL_Init, so influencing STDOUT.  Can't be MCA params, because that won't be open yet.
-
+   * There are times when you need to capture something prior to calling OPAL_Init, so influencing STDOUT.
+      * These can't be MCA params, because that won't be open yet.
+* 
 
 ---
 ### Status Updates:
