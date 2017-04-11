@@ -33,18 +33,27 @@
 
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
-*
+* 
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-* 
+* Mellanox is now submitting testing results to community MTT database.  Thanks!
+* IBM is working on this.  When Josh tried to add, the entire internal lab networking went down.  Josh!!!
+   * Should have this working and submitting results back soon.  Still a few issues to work around.
+* Amazon is also working on this.
 
 ### MTT Dev status:
 *
 
 ---
 ### Exceptional topics
-*
+* GIT PR - Why do merge, and not rebase and merge?
+   * Shows empty (or sometimes non-empty) merge commits.
+   * Idea that we merge exactly what the CI tested.
+   * Can be very hard to line up PRs.
+   * Good to periodically audit what we're doing, and discuss.
+   * the Merge-commit is not signed off (and gets flagged a bunch in CI).
+
 
 ---
 ### Status Updates:
