@@ -13,7 +13,7 @@ There are a number of disadvantages to starting/stoping an instance (roughly equ
 | AMI          | Description        | Parent AMI   |
 |--------------|--------------------|--------------|
 | ami-17960577 | Amazon Linux 17.03 | ami-8ca83fec |
-| ami-98980bf8 | FreeBSD 11         | ami-6926f809 |
+| ami-fd9c0f9d | FreeBSD 11         | ami-6926f809 |
 | ami-0e9b086e | RHEL 7.3           | ami-6f68cf0f |
 | ami-569c0f36 | SLES 12            | ami-e4a30084 |
 | ami-68950608 | Ubuntu 16.04       | ami-a58d0dc5 |
