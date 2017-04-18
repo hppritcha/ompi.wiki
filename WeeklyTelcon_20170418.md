@@ -99,6 +99,7 @@
    * Can be very hard to line up PRs.
    * Good to periodically audit what we're doing, and discuss.
    * the Merge-commit is not signed off (and gets flagged a bunch in CI).
+   * Discuss at Face2Face.
 * https://github.com/open-mpi/ompi/pull/3288 
    * Ralph noticed that there was a bunch of OMPI_ env vars that were being propagated, but shouldn't be.
    * ALL OMPI_* was being propagated, but we really should be propagating OMPI_MCA_*.
@@ -108,14 +109,21 @@
    * We'll continue to discuss next week.
    * There are times when you need to capture something prior to calling OPAL_Init, so influencing STDOUT.
       * These can't be MCA params, because that won't be open yet.
+   * Face2Face - Some nueances
+      * We don't pickup OPAL and ORTE env vars.  Should we forward those?
 * Ralph has an issue when using -btl sm.
    * Could put an abort when can't find an endpoint.  But this in BML R2.  Error message coming from there.
    * Portion of code in end_procs - abort will give a stack trace, and can figure out there.
    * this communication is removing advantage of not-doing full modex.  But then doing on-demand modex because they're trying to see who they can talk to.
-      * Shouldn't be happing, Ralph will look into R2, and try to figure out who's communicating and why.
+      * Shouldn't be happening, Ralph will look into R2, and try to figure out who's communicating and why.
    * Ralph will give a presentation next time.  Looks really good, minus a Kernel issue with KNL.
 * FYI - You will see lots of Jenkins jobs, that's Brian's adding stuff. jenkins.open-mpi.org - will see lots of builder things.  Amazon fiddling with Jenkin's settings.
-
+* Artem sent out a question 2
+   * When you have two app contexts on a line, we map the first one, then the next one starts on the node where the last one finished.
+   * Not what was expecting.  Reason for this, was to deal with Comm Spawn, when you start up another context, did have them separated at that time, there was squawking that they needed to overlap.
+   * Without comm-spawn, what do we do about debugger daemons.
+   * rare to see multiple app-contexts.
+   * No discussion / decision.  May be one of those cases where everyone wants it their way, and can't get it right for everyone without more info.
 
 ---
 ### Status Updates:
