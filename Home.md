@@ -57,6 +57,7 @@ Generic Git information:
 * [[Weekly Telecons - 2015|WeeklyTelcon-2015]]
 
 ## Engineering / developer meetings
+* [[Mid 2017 meeting (specific dates and locations TBD)|Meeting-2017-mid]]
 * [[Week of Jan 23, 2017, San Jose, CA|Meeting-2017-01]]
    * [[Meeting Minutes - Geoff|Meeting-Minutes-2017-01]]
 * [[Aug 16-18, 2016, Dallas, TX USA|Meeting-2016-08]]
