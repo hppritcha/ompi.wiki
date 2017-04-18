@@ -4,16 +4,16 @@
 
 ## Attendees
 * Geoff Paulsen
-* Jeff Squyres
+* Jeff Squyres (late)
 * Artem Polyakov
-* Brian Barrett
 * David Bernholdt
-* Geoffroy Vallee
+* Edgar
+* George
 * Howard
-* josh Hursey
 * Joshua Ladd
+* Nathan Hjelm
 * Ralph
-* Thomas Naughton
+* Sylvain Jeaugey
 * Todd Kordenbrock
 
 ---
@@ -22,13 +22,20 @@
 *
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
+* Looking to build v2.1.1 by End of Business next Tuesday.
+* Jeff or Howard will email devel.
 * PR3334 - everythings fine with dynamic linking, but static linking and SLURM or other PMIx.
 * https://github.com/open-mpi/ompi/issues/3268
    * Artem still sees this, but hasn't seen it since Nathan's merge.
+   * Marked as blocker for v2.x.
+* Mellanox has one more bugfix in HCOLL component - in today.
 * Segfault when trying to launch under a debugger specific to v2.1.1
-   * Ralph created a PR with a fix, that should go into a v2.x release.
+   * Ralph created a PR with a fix, that should go into a v2.x release. PR3323
+   * Made this a blocker to get into v2.1.1
+* Won't do a v2.0.3 until later in May.
 
 ### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
+* PR3238 - Ralph had a fix for a month (George claimed to have something better, but it's not appearing).
 * Load Leveler support was removed, but code remains.  IBM approves.
 * v3.0 Support items:
    * 64bit 
@@ -51,7 +58,18 @@
 
 ---
 ### Exceptional topics
-* MPI_Comm_create performance issue - Issue #?
+* MPI_Comm_create performance issue - Issue #3368
+   * Investigating performance issues with Amber (dynamic application).  One of the things that is obvious is OMPI overhead for MPI_Comm_create is really high, but almost none for MPICH or Intel MPI.
+   * He's created a test case that creates a small test case (3 ranks per).  When running this reproducer, he sees 100 times slower than Intel MPI, and MPICH.   The algorithm we're using, it takes multiple steps to converge on Communicator IDs.
+   * Artem has a proposed solution to fix this.
+   * If you always derive from MPI_Comm_World (is the case in Amber), every communicator will have a unique number in Comm World, but it really just needs to be unique for processes in this communicator.
+   * The fix allows 
+   * there was a different proposal in the Issue.  George has an unpublished paper, where they carefully studied.
+   * Ralph was proposing using a centralized version of this.
+   * Concern that this might help ONE application, but don't really understand what this might do for other applications.
+      * Proposed fix - Artem doesn't see any drawbacks on this.
+      * Didn't use this optimization earlier, but it's a good optimization.
+   * We do have a Group collective for Comm_create_group that could in theory do this.
 * Face2Face -
    * As of right now Coppell only has two weeks available: June 27-29 and July 4-6
 
