@@ -47,7 +47,8 @@
       * Do you want to break them UP?  More risky and more work, but bigger commit.
 * Jeff just found some PRs that weren't PRed to v3.0.
    * He had a to-do, from Master, but not sure if it went to other branches.
-
+   * Nathan saw Jeff's PR, and pointed him at open PR (waiting on Jeff's review)
+   * Neither apply to v2.0 or v2.x
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * 
