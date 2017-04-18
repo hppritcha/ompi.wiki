@@ -22,10 +22,7 @@
 *
 
 ### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
-* https://github.com/open-mpi/ompi/issues/3267 - a v2.1.1 based blocker
-   * Jeff seems to remember some persistent one sided failure.
-   * Looks like issue still opened but PRs PULLed in?
-   * Cisco can turn on MTT for master.
+* PR3334 - everythings fine with dynamic linking, but static linking and SLURM or other PMIx.
 * https://github.com/open-mpi/ompi/issues/3268
    * Artem still sees this, but hasn't seen it since Nathan's merge.
 * Segfault when trying to launch under a debugger specific to v2.1.1
@@ -54,6 +51,10 @@
 
 ---
 ### Exceptional topics
+* MPI_Comm_create performance issue - Issue #?
+* Face2Face -
+   * As of right now Coppell only has two weeks available: June 27-29 and July 4-6
+
 * GIT PR - Why do merge, and not rebase and merge?
    * Shows empty (or sometimes non-empty) merge commits.
    * Idea that we merge exactly what the CI tested.
