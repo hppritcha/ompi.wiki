@@ -42,6 +42,12 @@
    * MacOSX10.12
    * FreeBSD
    * Cisco MTT is going -m32 builds.
+* Ralph is trying to track all of these RTE changes.  "How do we want to do this?"
+   * If we break them up, then we might run into problems that things might be problematic.
+      * Do you want to break them UP?  More risky and more work, but bigger commit.
+* Jeff just found some PRs that weren't PRed to v3.0.
+   * He had a to-do, from Master, but not sure if it went to other branches.
+
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * 
@@ -58,7 +64,7 @@
 
 ---
 ### Exceptional topics
-* MPI_Comm_create performance issue - Issue #3368
+* MPI_Comm_create performance issue - Issue #3368  (still working on PR)
    * Investigating performance issues with Amber (dynamic application).  One of the things that is obvious is OMPI overhead for MPI_Comm_create is really high, but almost none for MPICH or Intel MPI.
    * He's created a test case that creates a small test case (3 ranks per).  When running this reproducer, he sees 100 times slower than Intel MPI, and MPICH.   The algorithm we're using, it takes multiple steps to converge on Communicator IDs.
    * Artem has a proposed solution to fix this.
@@ -70,6 +76,18 @@
       * Proposed fix - Artem doesn't see any drawbacks on this.
       * Didn't use this optimization earlier, but it's a good optimization.
    * We do have a Group collective for Comm_create_group that could in theory do this.
+   * How is test coverage for Comm_create ?
+      * Not very good, but we have loop_spawn.  But it doesn't hit the corner case that we're talking about here.
+   * We had another algorithm that was very fast, that didn't require any communication, but we ran out of space.
+      * I think we're using 16bits.  Could we go to 32 bits or 64bits?  Not for all interconnects, like PSM.
+      * Had a block CID algorithm, but it required allocating certain CID.
+      * Helps for both Comm_dup and Comm_create.
+      * Comm_Group create was the problem because not everyone participates.
+   * George will look at header in OMPI, and see if we could bump it up 2 bytes.  We still have space to grow.
+   * Decision - Everyone likes this patch solution for now, and look at something more complete for longer term.
+      * We're calling this as a performance bug, and getting this into v3.0, and v2.1, and v2.0  (not for 1.x).
+      * Howard and Brian will talk next week to get Brian's opinion.
+
 * Face2Face -
    * As of right now Coppell only has two weeks available: June 27-29 and July 4-6
 
