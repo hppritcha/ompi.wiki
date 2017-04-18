@@ -91,6 +91,7 @@
 
 * Face2Face -
    * As of right now Coppell only has two weeks available: June 27-29 and July 4-6
+   * 
 
 * GIT PR - Why do merge, and not rebase and merge?
    * Shows empty (or sometimes non-empty) merge commits.
