@@ -4,7 +4,7 @@
 
 ## Attendees
 * Geoff Paulsen
-* Jeff Squyres (late)
+* Jeff Squyres
 * Artem Polyakov
 * David Bernholdt
 * Edgar
@@ -21,8 +21,10 @@
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 *
 
-### Review [Milestones v2.1.0](https://github.com/open-mpi/ompi/milestones/v2.1.0)
+### Review [Milestones v2.1.1](https://github.com/open-mpi/ompi/milestones/v2.1.1)
 * Looking to build v2.1.1 by End of Business next Tuesday.
+* Something went into v2.1.1 it's weird if it's not in v3.0
+   * 
 * Jeff or Howard will email devel.
 * PR3334 - everythings fine with dynamic linking, but static linking and SLURM or other PMIx.
 * https://github.com/open-mpi/ompi/issues/3268
@@ -35,6 +37,14 @@
 * Won't do a v2.0.3 until later in May.
 
 ### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
+* Seems like no one is doing v3.0 testing or reporting back to MTT.
+   * Only v3.0 results are being submitted by LLNL only on Cray.
+* Discussion about lack of focus on v3.0 branch.
+* What are folks impressions?
+   * IBM want's v3.0 this summer (as currently planned)
+   * Discussion that time based releases require sticking with schedule.
+   * MUST have folks start contributing MTT testing. 
+* Bad spike yesterday, new tests added, and need to wait for PRs for them to resolve.
 * PR3238 - Ralph had a fix for a month (George claimed to have something better, but it's not appearing).
 * Load Leveler support was removed, but code remains.  IBM approves.
 * v3.0 Support items:
