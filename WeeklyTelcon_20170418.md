@@ -57,12 +57,15 @@
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
+* When having discussion about a PR, please ONLY PR it to master, and only after the discussion has completed, PR that to other branches.  Multiple PRs for "the same" content confuses the discussion.
 
 ### MTT Dev status:
 *
 
 ---
 ### Exceptional topics
+* Request for folks to conclude discussion about [PR2941](https://github.com/open-mpi/ompi/pull/2941)
+   * Jeff will refresh and comment on.
 * MPI_Comm_create performance issue - Issue #3368  (still working on PR)
    * Investigating performance issues with Amber (dynamic application).  One of the things that is obvious is OMPI overhead for MPI_Comm_create is really high, but almost none for MPICH or Intel MPI.
    * He's created a test case that creates a small test case (3 ranks per).  When running this reproducer, he sees 100 times slower than Intel MPI, and MPICH.   The algorithm we're using, it takes multiple steps to converge on Communicator IDs.
