@@ -22,18 +22,7 @@
 *
 
 ### Review [Milestones v2.1.1](https://github.com/open-mpi/ompi/milestones/v2.1.1)
-* Looking to build v2.1.1 by End of Business next Tuesday.
-* Something went into v2.1.1 it's weird if it's not in v3.0
-   * 
-* Jeff or Howard will email devel.
-* PR3334 - everythings fine with dynamic linking, but static linking and SLURM or other PMIx.
-* https://github.com/open-mpi/ompi/issues/3268
-   * Artem still sees this, but hasn't seen it since Nathan's merge.
-   * Marked as blocker for v2.x.
-* Mellanox has one more bugfix in HCOLL component - in today.
-* Segfault when trying to launch under a debugger specific to v2.1.1
-   * Ralph created a PR with a fix, that should go into a v2.x release. PR3323
-   * Made this a blocker to get into v2.1.1
+* 4 PRs, Release managers will discuss and get back to core.
 * Won't do a v2.0.3 until later in May.
 
 ### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
@@ -61,16 +50,13 @@
    * He had a to-do, from Master, but not sure if it went to other branches.
    * Nathan saw Jeff's PR, and pointed him at open PR (waiting on Jeff's review)
    * Neither apply to v2.0 or v2.x
+   * Some one-sided things have happened.
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * 
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-* Mellanox is now submitting testing results to community MTT database.  Thanks!
-* IBM is working on this.  When Josh tried to add, the entire internal lab networking went down.  Josh!!!
-   * Should have this working and submitting results back soon.  Still a few issues to work around.
-* Amazon is also working on this.
 
 ### MTT Dev status:
 *
