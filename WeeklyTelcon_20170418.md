@@ -45,8 +45,10 @@
    * Discussion that time based releases require sticking with schedule.
    * MUST have folks start contributing MTT testing. 
 * Bad spike yesterday, new tests added, and need to wait for PRs for them to resolve.
-* PR3238 - Ralph had a fix for a month (George claimed to have something better, but it's not appearing).
-* Load Leveler support was removed, but code remains.  IBM approves.
+* PMIx v2.0 is off track, and may not be able to hit.
+   * Last major piece needed (and needed ASAP) is the PMIx backwards compatibility.
+* Comm create quite slow, decision was to NOT bring in v3.0.
+   * Release managers will get on phone and make a decision about this, and then roll a v2.1.1.
 * v3.0 Support items:
    * 64bit 
    * MacOSX10.12
