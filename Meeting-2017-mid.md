@@ -2,11 +2,15 @@
 
 # Logistics:
 
-[Date Doodle poll](https://beta.doodle.com/poll/6cprfywavwsh9gws)
+July 11-13, 2017
+
+[Date Doodle poll](https://beta.doodle.com/poll/6cprfywavwsh9gws) that was used to determine this date.
 
 # Location:
 
-[Location Google form/survey](https://docs.google.com/forms/d/e/1FAIpQLSdtl2xU_yPZr-ugSGylGZNx9fDZTdkXjQNgFvtNmVTU9n_-vQ/viewform)
+Will either be Dallas / IBM or Chicago / Cisco.  IBM and Cisco are checking into availability.
+
+[Location Google form/survey](https://docs.google.com/forms/d/e/1FAIpQLSdtl2xU_yPZr-ugSGylGZNx9fDZTdkXjQNgFvtNmVTU9n_-vQ/viewform) that was used to determine these locations.
 
 # Attendees
 
