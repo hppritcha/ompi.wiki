@@ -29,3 +29,5 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * Rebase and merge (i.e., much more of linear history)
   * Rebase and squash
   * ...?
+* Move the entire Open MPI web site behind a CDN?
+  * If so, we can remove the mirrors program
