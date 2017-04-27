@@ -29,5 +29,9 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * Rebase and merge (i.e., much more of linear history)
   * Rebase and squash
   * ...?
+* Revisit this old discussion: should we continue cherry-picking from master to release branches?
+  * The Git Way is usually to *merge* from master to release branches
+  * This puts more emphasis on master to be more stable.  But maybe with all of our new CI, master is more stable these days...?
+  * There are pros, cons, and differences: e.g., things wouldn't go on master unless we intend to merge them to release branches.
 * Move the entire Open MPI web site behind a CDN?
   * If so, we can remove the mirrors program
