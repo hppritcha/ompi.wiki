@@ -1,4 +1,4 @@
-# Sometime in mid-2017 Open MPI Developer's Meeting
+# July 2017 Open MPI Developer's Meeting
 
 # Logistics:
 
@@ -8,7 +8,7 @@ July 11-13, 2017
 
 # Location:
 
-Will either be Dallas / IBM or Chicago / Cisco.  IBM and Cisco are checking into availability.
+Will either be Dallas / IBM or Chicago / Cisco-or-Amazon.  IBM, Cisco, and Amazon are checking into availability.
 
 [Location Google form/survey](https://docs.google.com/forms/d/e/1FAIpQLSdtl2xU_yPZr-ugSGylGZNx9fDZTdkXjQNgFvtNmVTU9n_-vQ/viewform) that was used to determine these locations.
 
