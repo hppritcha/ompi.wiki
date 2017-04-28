@@ -10,19 +10,46 @@ There are a number of disadvantages to starting/stoping an instance (roughly equ
 
 ### Current AMIs
 
-| AMI          | Description        | Parent AMI   |
-|--------------|--------------------|--------------|
-| ami-17960577 | Amazon Linux 17.03 | ami-8ca83fec |
-| ami-fd9c0f9d | FreeBSD 11         | ami-6926f809 |
-| ami-0e9b086e | RHEL 7.3           | ami-6f68cf0f |
-| ami-569c0f36 | SLES 12            | ami-e4a30084 |
-| ami-68950608 | Ubuntu 16.04       | ami-a58d0dc5 |
+| AMI          | Description        | Parent AMI   | Default User |
+|--------------|--------------------|--------------|--------------|
+| ami-d0c75eb0 | Amazon Linux 17.03 | ami-8ca83fec | ec2-user     |
+| ami-aef960ce | FreeBSD 11         | ami-6926f809 | ec2-user     |
+| ami-0e9b086e | RHEL 7.3           | ami-6f68cf0f | ec2-user     |
+| ami-569c0f36 | SLES 12            | ami-e4a30084 | ec2-user     |
+| ami-68950608 | Ubuntu 16.04       | ami-a58d0dc5 | ubuntu       |
 
-### Linux Instances
+### Building a New AMI
 
-Follow the instructions in https://github.com/open-mpi/ompi-scripts/blob/master/jenkins/linux-customize-ami.sh to build a new Jenkins builder AMI.  Then configure Jenkins as below:
+Follow the instructions in https://github.com/open-mpi/ompi-scripts/blob/master/jenkins/customize-ami.sh to build a new Jenkins builder AMI (The script works for all the OSes listed above; some updates may be needed for new OSes / releases).  You must be using the ompi-aws-production (518752846868) account when building new AMIs.  Add the AMI id to the table above when the AMI is completed.
 
-Configuration:
+### Adding a New AMI to the Build Fleet
+
+Configure Jenkins as below.  Launch a test builder to verify that it becomes health.  The RHEL ami billing code doesn't support spot pricing, so we use a t2.medium instead of a spot m4.large for building.  The t2 can run into credit exhaustion problems, but is significantly cheaper than the m4 on-demand pricing.
+
+Configuration (all AMIs except RHEL):
+
+    Instance Type: M4Large
+    Availability Zone: us-west-2c
+    Use Spot Instances: <yes>
+    Spot Max Bid Price: <approximately 2x on-demand price>
+    Security group names: sg-f87d7a9e
+    Remote FS root: /home/<DEFAULT_USER>
+    Remote user: DEFAULT_USER
+    AMI Type: unix
+    Root command prefix: sudo
+    Remote ssh port: 22
+    Labels: <LABELS FROM customize-ami.sh>
+    Idle termination time: -5
+    User Date:
+    TBD
+    Number of Executors: 1
+    Stop/Disconnect on Idle Timeout: True
+    Subnet ID for VPC: subnet-a9e154f1
+    Instance Cap: 5
+    IAM Instance Profile: arn:aws:iam::518752846868:instance-profile/jenkins-worker
+    Associate Public IP: True
+
+Configuration (RHEL):
 
     Instance Type: T2Micro
     Availability Zone: us-west-2c
@@ -32,7 +59,7 @@ Configuration:
     AMI Type: unix
     Root command prefix: sudo
     Remote ssh port: 22
-    Labels: <LABELS FROM LINUX CUSTOMIZE AMI>
+    Labels: <LABELS FROM customize-ami.sh>
     Idle termination time: -5
     User Date:
     TBD
@@ -44,41 +71,3 @@ Configuration:
     Associate Public IP: True
 
 The `Idle termination time: -5` is not a typo.  EC2 bills in hour increments.  So if an instance gets stopped after running 30 minutes or after 59 minutes, it's the same cost.  -5 means Jenkins won't stop an instance until 5 minutes before the hour is up, maximizing instance reuse if there are multiple builds in the hour.
-
-### FreeBSD
-
-To build a new AMI:
-* Create a t2.micro instance using the official RELEASE ami
-* run `pkg install openjdk autoconf automake libtool gcc wget curl git` as root on the AMI (default user: ec2-user)
-* Now's a good time to checkout / build Open MPI, just to verify everything's there:
-  * git clone https://github.com/open-mpi/ompi.git ; cd ompi
-  * ./autogen.pl
-  * ./configure --prefix=$HOME/install -Wl,-rpath,/usr/local/lib/gcc5
-  * make distcheck
-* Follow [these instructions](http://www.daemonology.net/freebsd-on-ec2/) to create a new ami
-  * Delete the file /root/.ssh/authorized_keys or /home/ec2-user/.ssh/authorized_keys (otherwise your SSH key will be able to log in to any instances launched from this AMI, and Jenkins won't be able to).
-  * Create the file /firstboot on 10.0-RELEASE or /root/firstboot on earlier releases (otherwise the AMI you create won't know to download the new SSH public key for logins).
-  * Stop the instance (but do not terminate it).
-  * Use the ec2-create-image tool or the "Create Image" command in the EC2 Management Console to create an AMI from the instance.
-  * Terminate the instance.
-
-Configuration:
-
-    Instance Type: T2Micro
-    Availability Zone: us-west-2c
-    Security group names: sg-f87d7a9e
-    Remote FS root: /home/ec2-user
-    Remote user: ec2-user
-    AMI Type: unix
-    Root command prefix: su -m root -c
-    Remote ssh port: 22
-    Labels: ec2 freebsd freebsd_11.0
-    Idle termination time: -5
-    User Date:
-    TBD
-    Number of Executors: 1
-    Stop/Disconnect on Idle Timeout: True
-    Subnet ID for VPC: subnet-a9e154f1
-    Instance Cap: 5
-    IAM Instance Profile: arn:aws:iam::518752846868:instance-profile/jenkins-worker
-    Associate Public IP: True
