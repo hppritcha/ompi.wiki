@@ -16,7 +16,7 @@ Will either be Dallas / IBM or Chicago / Cisco-or-Amazon.  IBM, Cisco, and Amazo
 
 Please add your name to the wiki list below if you are coming to the meeting:
 
-1. ...
+1. Ralph Castain (Intel) [likely - waiting confirmation]
 
 # Topics to discuss
 
