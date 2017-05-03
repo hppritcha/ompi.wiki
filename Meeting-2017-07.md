@@ -19,6 +19,8 @@ Please add your name to the wiki list below if you are coming to the meeting:
 1. Ralph Castain (Intel) [likely - waiting confirmation]
 2. Jeff Squyres (Cisco) [likely - waiting for confirmation]
 3. Brice Goglin (Inria) [Assuming the location isn't decided too late for booking flights]
+4. Brian Barrett (AWS)
+5. Mohan Gandhi (AWS) [likely]
 
 # Topics to discuss
 
