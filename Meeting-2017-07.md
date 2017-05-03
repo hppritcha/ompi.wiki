@@ -37,3 +37,4 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * There are pros, cons, and differences: e.g., things wouldn't go on master unless we intend to merge them to release branches.
 * Move the entire Open MPI web site behind a CDN?
   * If so, we can remove the mirrors program
+* Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
