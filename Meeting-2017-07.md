@@ -21,6 +21,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 3. Brice Goglin (Inria) [Assuming the location isn't decided too late for booking flights]
 4. Brian Barrett (AWS)
 5. Mohan Gandhi (AWS) [likely]
+6. Shinji Sumimoto (Fujitsu)
 
 # Topics to discuss
 
