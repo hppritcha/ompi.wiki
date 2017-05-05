@@ -20,7 +20,7 @@ There are a number of disadvantages to starting/stoping an instance (roughly equ
 
 ### Building a New AMI
 
-Follow the instructions in https://github.com/open-mpi/ompi-scripts/blob/master/jenkins/customize-ami.sh to build a new Jenkins builder AMI (The script works for all the OSes listed above; some updates may be needed for new OSes / releases).  You must be using the ompi-aws-production (518752846868) account when building new AMIs.  Add the AMI id to the table above when the AMI is completed.
+Follow the instructions in https://github.com/open-mpi/ompi-scripts/blob/master/jenkins/customize-ami.sh to build a new Jenkins builder AMI (The script works for all the OSes listed above; some updates may be needed for new OSes / releases).  You must be using the ompi-aws-production (518752846868) account when building new AMIs; if you don't have access talk to Brian, Jeff, or Howard.  Add the AMI id to the table above when the AMI is completed.
 
 ### Adding a New AMI to the Build Fleet
 
