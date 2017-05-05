@@ -26,7 +26,7 @@ https://ompi-aws-production.signin.aws.amazon.com/console
 
 #### aws.open-mpi.org
 
-aws.open-mpi.org is a t2.medium with 2 20 GiB EBS data volumes (soon hopefully to be back to 1).  aws.open-mpi.org hosts MTT, Jenkins, Trac, the GitHub webhooks, and the nightly build scripts.  Additionally, release tarballs are currently built on aws.open-mpi.org.
+aws.open-mpi.org is a t2.medium with 2 20 GiB EBS data volumes (soon hopefully to be back to 1).  aws.open-mpi.org hosts MTT, Jenkins, Trac, the GitHub webhooks, and the nightly build scripts.  Additionally, release tarballs are currently built on aws.open-mpi.org.  aws.open-mpi.org has its own [[wiki page|infrastructure/AWS/aws.open-mpi.org]]
 
 #### Jenkins Build Servers
 
