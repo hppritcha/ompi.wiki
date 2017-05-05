@@ -66,4 +66,4 @@ CloudFront is AWS's content distribution network, with POPs around the world.  C
 
 #### download.open-mpi.org
 
-download.open-mpi.org is the CDN-fronted access to the ompi-aws-production S3 bucket.
+download.open-mpi.org is the CDN-fronted access to the open-mpi-release and open-mpi-nightly S3 buckets.  CloudFront stitches the two buckets together, with all requests to /nightly/* going to the open-mpi-nightly bucket and all other requests being served from the open-mpi-release bucket.
