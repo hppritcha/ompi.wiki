@@ -2,7 +2,7 @@
 
 Open MPI has two accounts on Amazon Web Services (AWS): ompi-aws-production and ompi-aws-testing.  The ompi-aws-production account is used for production services, including Jenkins testing.  The ompi-aws-testing account is used for more ad-hoc testing, such as scale testing done by Jeff and his student in 2016.  If you need access to the AWS services API for either account, contact Brian Barrett (bbarrett@amazon.com) or Mohan Gandhi (mohgan@amazon.com).  If you need a login to aws.open-mpi.org, contact Brian Barrett (bbarrett@amazon.com) or Jeff Squyres (jsquyres@cisco.com)
 
-AWS supports Open MPI with a limited amount number of credits every year to cover the costs of the services currently hosted in AWS.  The credits are not unlimited, so please talk to one of the Amazon contributors before scaling up any new resources.
+AWS supports Open MPI with a limited amount number of credits every year to cover the costs of the services currently hosted in AWS.  The credits are significant, but not unlimited, so please talk to one of the Amazon contributors before scaling up any new resources.
 
 ## ompi-aws-production Documentation
 
@@ -10,13 +10,15 @@ Production services (with the exception of CloudFront CDN) are entirely in the u
 
 ### Sign-on
 
-All access to the ompi-aws-production account should be authenticated through an individual IAM user (ask Brian if you need a user / forgot your password).
+All access to the ompi-aws-production account should be authenticated through an individual IAM user (ask Brian if you need a user / forgot your password).  As with all AWS accounts, you'll have two sets of credentials: a username/password for logging into the web console and an account id/secret for using in applications.  Please treat both with care!
 
 #### AWS CLI
 
-Download the CLI [here](https://aws.amazon.com/cli/).  You'll need to generate an access key for your user in the [IAM Users console](https://console.aws.amazon.com/iam/home?region=us-west-2#/users).  Don't lose your secret key, as there's no way to restore it (other than generating a new key pair).  Back on your machine, run `aws configure` to configure your account.  Note that this will store your key pair in `~/.aws/`, so please only run on machines you trust.
+Download the [AWS CLI]https://aws.amazon.com/cli/).  You'll need to generate an access key for your user in the [IAM Users console](https://console.aws.amazon.com/iam/home?region=us-west-2#/users).  Don't lose your secret key, as there's no way to restore it (other than generating a new key pair).  Back on your machine, run `aws configure` to configure your account.  Note that this will store your key pair in `~/.aws/`, so please only run on machines you trust.
 
 #### Console
+
+Because logins in all but emergency situations are with IAM users, there's an account specific login page, rather than the normal AWS front door.  After that, everything will work like any regular AWS account.
 
 https://ompi-aws-production.signin.aws.amazon.com/console
 
@@ -28,7 +30,7 @@ aws.open-mpi.org is a t2.medium with 2 20 GiB EBS data volumes (soon hopefully t
 
 #### Jenkins Build Servers
 
-Jenkins manages a fleet of t2.micro instances for build servers.  These instances are started / stopped as necessary by Jenkins.  Because EC2 bills by the instance-hour, build servers will remain up in 1 hour increments, even if there's nothing to do for the second half of the hour.  More information on the OMPI Jenkins configuration is available [[here|infrastructure/jenkins]]
+Jenkins manages a fleet of t2.micro/m4.large instances for build servers.  These instances are started / stopped as necessary by Jenkins.  Because EC2 bills by the instance-hour, build servers will remain up in 1 hour increments, even if there's nothing to do for the second half of the hour.  More information on the OMPI Jenkins configuration is available [[here|infrastructure/jenkins]]
 
 ### CloudWatch
 
@@ -38,7 +40,7 @@ In addition to the pretty graphs ([AWS Dashboard](https://us-west-2.console.aws.
 
 #### open-mpi-release
 
-This bucket contains all distribution artifacts, except for nightly tarballs.  This bucked is not directly publicly accessible; for public URLS to the contents of this bucket, use https://download.open-mpi.or/, which is the CloudFront distribution for this bucket (as well as the open-mpi-nightly bucket).  Versioning is enabled on this bucket, so a delete will not remove the actual objects, but only install a "delete marker" (so we'll continue paying for storage of the deleted objects).  So don't unnecessarily create / delete objects.
+This bucket contains all distribution artifacts, except for nightly tarballs.  This bucked is not directly publicly accessible; for public URLs to the contents of this bucket, use https://download.open-mpi.or/, which is the CloudFront distribution for this bucket (as well as the open-mpi-nightly bucket).  Versioning is enabled on this bucket, so a delete will not remove the actual objects, but only install a "delete marker" (so we'll continue paying for storage of the deleted objects).  So don't unnecessarily create / delete objects.
 
 #### open-mpi-nightly
 
