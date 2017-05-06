@@ -41,3 +41,8 @@ Please add your name to the wiki list below if you are coming to the meeting:
 * Move the entire Open MPI web site behind a CDN?
   * If so, we can remove the mirrors program
 * Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
+* How to better track PRs across multiple release branches?
+  * E.g., ensure it has already been merged to master
+  * E.g., ensure that we merge at vX only when it has been merged at all desired versions < vX
+  * One possibility: should we *always* make an issue, and put a tag on it for each version that a given PR is merged against?
+  * Can this be automated via bot somehow?
