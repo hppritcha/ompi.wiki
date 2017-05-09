@@ -22,6 +22,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 4. Brian Barrett (AWS)
 5. Mohan Gandhi (AWS) [likely]
 6. Shinji Sumimoto (Fujitsu)
+7. Takahiro Kawashima (Fujitsu)
 
 # Topics to discuss
 
