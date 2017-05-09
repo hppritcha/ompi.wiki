@@ -49,19 +49,8 @@
 * Would people be okay doing a release candidate without the PMIx regression?
    * With a restriction that launching SLURM 16.05 configured with PMIx will fail.
    * Fallback would be to configure Open MPI PMIX external to use the PMIX the SLURM was configured with.
-* v3.0 Support items:
-   * 64bit 
-   * MacOSX10.12
-   * FreeBSD
-   * Cisco MTT is going -m32 builds.
-* Ralph is trying to track all of these RTE changes.  "How do we want to do this?"
-   * If we break them up, then we might run into problems that things might be problematic.
-      * Do you want to break them UP?  More risky and more work, but bigger commit.
-* Jeff just found some PRs that weren't PRed to v3.0.
-   * He had a to-do, from Master, but not sure if it went to other branches.
-   * Nathan saw Jeff's PR, and pointed him at open PR (waiting on Jeff's review)
-   * Neither apply to v2.0 or v2.x
-   * Some one-sided things have happened.
+* Shoot to have a release canidate on the 23rd with new PMIx changes in.
+
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * 
