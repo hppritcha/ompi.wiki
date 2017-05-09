@@ -44,6 +44,9 @@
        * Absoft tests.
        * Cisco's running some new tests, with big failure rate, but it's trying to run tests that weren't built.
    * And many failures are still OSHMEM related, so only 12 tests failing in Cisco results.
+* Some confusion as far as which DAY of the month (1st, 30th)?
+   * Last Face 2 Face discussed the 15th as the release date.
+
 * v3.0 Support items:
    * 64bit 
    * MacOSX10.12
