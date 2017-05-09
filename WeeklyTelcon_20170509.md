@@ -73,16 +73,17 @@
    * When you create a PR from a fork to a repo, GitHub opens up the branch permissions for all folks with write access to the REPO.
       * Anyone can even rebase your private fork's branch.
    * GitHub assumes that projects have code-czars "maintainers" who may want to modify your private forks.
-   * When you create a PR, there is a check-box off to the side "allow maintainers to modify PR".
+   * When you create a PR, there is a check-box off to the side "allow edits by maintainers to modify PR".
       * Most users assume that this check-box only refer to PR title, and comments, not actual Content.
-
+   * As a Policy we agree that good community behavior would be to NOT do this, and only talk to the person before changing anything in their fork.
+   * Before this announcement, we thought that forks were always private... but not once you create a PR.
 * Request for folks to conclude discussion about [PR2941](https://github.com/open-mpi/ompi/pull/2941)
    * Jeff will refresh and comment on.
-
 * Face2Face - 
-   * As of right now Coppell only has two weeks available: June 27-29 and July 4-6
-   * Biggest Yeses is July 11 - 13.  Decision July 11-13
-      * Chicago is biggest winner, Cisco and IBM will discuss room reservations.
+   * Date: July 11-13
+      * Nathan can come to Chicago, but not Dallas.  IBM can send more folks to Dallas, but not Chicago.
+      * consent was for Chicago (Book to OHARE).
+   * Amazon and Cisco have space in Chicago.  
 
 ---
 ### Status Updates:
