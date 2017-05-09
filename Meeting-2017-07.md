@@ -52,4 +52,4 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * v2.0.x
   * v2.x (i.e., v2.1.x)
   * v3.0.x
-* Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x)
+* Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
