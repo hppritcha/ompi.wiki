@@ -59,9 +59,6 @@
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * When having discussion about a PR, please ONLY PR it to master, and only after the discussion has completed, PR that to other branches.  Multiple PRs for "the same" content confuses the discussion.
-* Something slipped into Master recently, and Fortran Tests are failing.
-   * PR will randomly fail as a result.
-* PR build checker does run a sanity test on 2 hosts.
 
 ### MTT Dev status:
 * Made a change to ONLY allow Open MPI community members trigger build / test of PRs to prevent possible malicious commit PRs.
@@ -84,7 +81,7 @@
       * Nathan can come to Chicago, but not Dallas.  IBM can send more folks to Dallas, but not Chicago.
       * consent was for Chicago (Book to OHARE).
    * Cisco has space in Chicago (amazon does too if that falls through).
-      * Jeff will update Meeting-2017-07.
+      * Jeff will update [[Meeting-2017-07]].
 
 ---
 ### Status Updates:
