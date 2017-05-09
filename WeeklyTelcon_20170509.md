@@ -83,11 +83,14 @@
    * Date: July 11-13
       * Nathan can come to Chicago, but not Dallas.  IBM can send more folks to Dallas, but not Chicago.
       * consent was for Chicago (Book to OHARE).
-   * Amazon and Cisco have space in Chicago.  
+   * Cisco has space in Chicago (amazon does too if that falls through).
+      * Jeff will update   
 
 ---
 ### Status Updates:
-*
+* Geoffroy Vallee - Starting to run MTT Open MPI v3.x and Master on Oakridge systems.
+   * Running into a few issues with PGI and LSF.
+   * Josh Hursey (IBM) is helping.
 
 ### Status Update Rotation
 1. Cisco, ORNL, UTK, NVIDIA
