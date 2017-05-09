@@ -46,7 +46,9 @@
    * And many failures are still OSHMEM related, so only 12 tests failing in Cisco results.
 * Some confusion as far as which DAY of the month (1st, 30th)?
    * Last Face 2 Face discussed the 15th as the release date.
-
+* Would people be okay doing a release candidate without the PMIx regression?
+   * With a restriction that launching SLURM 16.05 configured with PMIx will fail.
+   * Fallback would be to configure Open MPI PMIX external to use the PMIX the SLURM was configured with.
 * v3.0 Support items:
    * 64bit 
    * MacOSX10.12
