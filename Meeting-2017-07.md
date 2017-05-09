@@ -23,6 +23,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 5. Mohan Gandhi (AWS) [likely]
 6. Shinji Sumimoto (Fujitsu)
 7. Takahiro Kawashima (Fujitsu)
+8. Nathan Hjelm (LANL)
 
 # Topics to discuss
 
