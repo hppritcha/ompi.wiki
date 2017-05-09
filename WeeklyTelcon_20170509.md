@@ -84,7 +84,7 @@
       * Nathan can come to Chicago, but not Dallas.  IBM can send more folks to Dallas, but not Chicago.
       * consent was for Chicago (Book to OHARE).
    * Cisco has space in Chicago (amazon does too if that falls through).
-      * Jeff will update   
+      * Jeff will update Meeting-2017-07.
 
 ---
 ### Status Updates:
