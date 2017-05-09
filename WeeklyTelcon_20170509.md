@@ -49,7 +49,8 @@
 * Would people be okay doing a release candidate without the PMIx regression?
    * With a restriction that launching SLURM 16.05 configured with PMIx will fail.
    * Fallback would be to configure Open MPI PMIX external to use the PMIX the SLURM was configured with.
-* Shoot to have a release canidate on the 23rd with new PMIx changes in.
+* Shoot to have a release candidate on the 23rd with new PMIx changes in.
+* Should talk at the developer's meeting if we should merge instead of cherry pick.
 
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
@@ -68,6 +69,13 @@
 
 ---
 ### Exceptional topics
+* Security FYI.
+   * When you create a PR from a fork to a repo, GitHub opens up the branch permissions for all folks with write access to the REPO.
+      * Anyone can even rebase your private fork's branch.
+   * GitHub assumes that projects have code-czars "maintainers" who may want to modify your private forks.
+   * When you create a PR, there is a check-box off to the side "allow maintainers to modify PR".
+      * Most users assume that this check-box only refer to PR title, and comments, not actual Content.
+
 * Request for folks to conclude discussion about [PR2941](https://github.com/open-mpi/ompi/pull/2941)
    * Jeff will refresh and comment on.
 
