@@ -28,21 +28,22 @@
 * All set to go last week, but got two down-stream issues from packagers.
    * 3450 - opal_fifo test was stalling in SUSE.  PR3468 resolved this in master, and important to put into v2.0.x, v2.1.x and v3.x.
 * Two other PRs on v2.1.1 filed in the last 24 hours.  Seem relatively small corner cases, but want to cut it now.
+* v2.0.x is in same situation (a bunch is backed up).  Main hold up is sequencing of 4 release branches.
 
 
 ### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
-* Seems like no one is doing v3.0 testing or reporting back to MTT.
-   * Only v3.0 results are being submitted by LLNL only on Cray.
-* Discussion about lack of focus on v3.0 branch.
-* What are folks impressions?
-   * IBM want's v3.0 this summer (as currently planned)
-   * Discussion that time based releases require sticking with schedule.
-   * MUST have folks start contributing MTT testing. 
-* Bad spike yesterday, new tests added, and need to wait for PRs for them to resolve.
-* PMIx v2.0 is off track, and may not be able to hit.
-   * Last major piece needed (and needed ASAP) is the PMIx backwards compatibility.
-* Comm create quite slow, decision was to NOT bring in v3.0.
-   * Release managers will get on phone and make a decision about this, and then roll a v2.1.1.
+* Brian sent out email Friday, about branching - think we misnamed the branch as v3.x rather than v3.0.x
+   * PRs that are outstanding Friday night against v3.x will need to be refiled against v3.0.x monday morning.
+   * Logistically this would involve creating the new v3.0.x branch from where v3.x is, and delete the v3.x branch.  This will invalidate any outstanding PR.
+* Thanks to all who've added testing of v3.x branch.
+* PMIx - if they configure with PMIx v1 or v2, that will work, but if they configure "out of the box", SLURM with PMIx plugins, won't work.
+   * PMIx shared memory is broken in PMIx (regression from PMIx v1.2)
+   * Artem - as of Friday, it's in testing.  So might be done by end of this week.
+* MTTs look pretty good overall.
+   * Two things are adding some noise.
+       * Absoft tests.
+       * Cisco's running some new tests, with big failure rate, but it's trying to run tests that weren't built.
+   * And many failures are still OSHMEM related, so only 12 tests failing in Cisco results.
 * v3.0 Support items:
    * 64bit 
    * MacOSX10.12
