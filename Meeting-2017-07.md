@@ -54,3 +54,6 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * v2.x (i.e., v2.1.x)
   * v3.0.x
 * Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
+* hwloc integration
+  * Easy way to disable hwloc internals such as NVML from OMPI's configure?
+  * How to deal with hwloc 2.0 ABI break (2 components?)
