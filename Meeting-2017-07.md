@@ -8,16 +8,17 @@ July 11-13, 2017
 
 # Location:
 
-Will either be Dallas / IBM or Chicago / Cisco-or-Amazon.  IBM, Cisco, and Amazon are checking into availability.
-
-[Location Google form/survey](https://docs.google.com/forms/d/e/1FAIpQLSdtl2xU_yPZr-ugSGylGZNx9fDZTdkXjQNgFvtNmVTU9n_-vQ/viewform) that was used to determine these locations.
+Cisco, Chicago ([google maps link](https://www.google.com/maps/place/Cisco+Systems/@41.9754984,-87.8849489,14.77z/data=!4m5!3m4!1s0x880fb5fcac973f39:0xb33bd2cc29422ac4!8m2!3d41.9747613!4d-87.8650182?hl=en)),
+9501 Technology Blvd,
+West Office Center,
+Rosemont, Illinois 60018
 
 # Attendees
 
 Please add your name to the wiki list below if you are coming to the meeting:
 
 1. Ralph Castain (Intel) [likely - waiting confirmation]
-2. Jeff Squyres (Cisco) [likely - waiting for confirmation]
+2. Jeff Squyres (Cisco)
 3. Brice Goglin (Inria)
 4. Brian Barrett (AWS)
 5. Mohan Gandhi (AWS) [likely]
