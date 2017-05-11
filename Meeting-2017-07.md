@@ -17,7 +17,7 @@ Rosemont, Illinois 60018
 
 Please add your name to the wiki list below if you are coming to the meeting:
 
-1. Ralph Castain (Intel) [likely - waiting confirmation]
+1. Ralph Castain (Intel)
 2. Jeff Squyres (Cisco)
 3. Brice Goglin (Inria)
 4. Brian Barrett (AWS)
@@ -29,7 +29,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 
 # Topics to discuss
 
-* Should be forward all `OMPI_` env vars from `mpirun` envoronments to started process environments?
+* Should we forward all `OMPI_` env vars from `mpirun` environments to started process environments?
   * If so, should we also for `ORTE_` and `OPAL_` env vars?
   * Or should we only forward `OMPI_MCA_` env vars?
   * Should we make a non-`OMPI_MCA_` prefix that we also forward, but something less than all of `OMPI_`?  (E.g., `OMPI_FORWARD_`, or something better)
