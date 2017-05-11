@@ -24,6 +24,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 6. Shinji Sumimoto (Fujitsu)
 7. Takahiro Kawashima (Fujitsu)
 8. Nathan Hjelm (LANL)
+9. Howard Prichard (LANL)
 
 # Topics to discuss
 
