@@ -34,27 +34,25 @@
 * Current schedule is start RCs May 23rd (or so).
 
 ### Review [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestones/v2.1.2)
-* v2.1.1 Shipped last week.
+* v2.1.1 Shipped last week!!!
 * Howard has begun merging stuff into v2.x
-* All set to go last week, but got two down-stream issues from packagers.
-   * 3450 - opal_fifo test was stalling in SUSE.  PR3468 resolved this in master, and important to put into v2.0.x, v2.1.x and v3.x.
-* Two other PRs on v2.1.1 filed in the last 24 hours.  Seem relatively small corner cases, but want to cut it now.
-* v2.0.x is in same situation (a bunch is backed up).  Main hold up is sequencing of 4 release branches.
-
+* Question on PR3427 - remove ugenie ___ call.  Work in Progress - Nathan will get to next week.  Not a current bug.
+* Issue 3442 - 32bit builds are busted, probably affects v2.1.x also. 
 
 ### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
-* Brian sent out email Friday, about branching - think we misnamed the branch as v3.x rather than v3.0.x
-   * PRs that are outstanding Friday night against v3.x will need to be refiled against v3.0.x monday morning.
-   * Logistically this would involve creating the new v3.0.x branch from where v3.x is, and delete the v3.x branch.  This will invalidate any outstanding PR.
-* Thanks to all who've added testing of v3.x branch.
-* PMIx - if they configure with PMIx v1 or v2, that will work, but if they configure "out of the box", SLURM with PMIx plugins, won't work.
-   * PMIx shared memory is broken in PMIx (regression from PMIx v1.2)
-   * Artem - as of Friday, it's in testing.  So might be done by end of this week.
-* MTTs look pretty good overall.
-   * Two things are adding some noise.
-       * Absoft tests.
-       * Cisco's running some new tests, with big failure rate, but it's trying to run tests that weren't built.
-   * And many failures are still OSHMEM related, so only 12 tests failing in Cisco results.
+* PMIx update:
+   * Cross version update is out there, but not working correctly.  No shmem either.
+   * what's IN, seems to be working well other than dynamics (due to back end mapping system).
+   * one thing that needs to be done (internal stuff is looking okay)
+   * Need someone to look at external PMIx v1.2.2 and run with SLURM.
+      * Artem reported orte integration in external PMIx is broken.  Issue PMIx 3200 -not resolved.
+      * Nathan could look at.
+   * Could we NAME PMIx something?  Yes, quite possibly, Ralph will talk with PMIx community so that Open MPI v3.0 can go out with SOME PMIx versioned quantitity... possibly PMIx v2.0.0 (without compatibility).
+* Brian would like to do a Release Canidate next week.
+   * Howard would like to push the release canidate back a bit more.
+   * Want to do due-dilligence to ensure that all bugfixes in v2.x is in v3.0.
+* PR on master 3441 - slightly disturbing, and had to do some other changes to get it to merge into v3.0.
+* Brian has NOT yet done the branch renaming thing.
 * Some confusion as far as which DAY of the month (1st, 30th)?
    * Last Face 2 Face discussed the 15th as the release date.
 * Would people be okay doing a release candidate without the PMIx regression?
