@@ -75,7 +75,7 @@
 
 ---
 ### Exceptional topics
-* Security FYI.
+* This week re-reiterated Security FYI.
    * When you create a PR from a fork to a repo, GitHub opens up the branch permissions for all folks with write access to the REPO.
       * Anyone can even rebase your private fork's branch.
    * GitHub assumes that projects have code-czars "maintainers" who may want to modify your private forks.
@@ -85,12 +85,12 @@
    * Before this announcement, we thought that forks were always private... but not once you create a PR.
 * Request for folks to conclude discussion about [PR2941](https://github.com/open-mpi/ompi/pull/2941)
    * Jeff will refresh and comment on.
-* Face2Face - 
-   * Date: July 11-13
-      * Nathan can come to Chicago, but not Dallas.  IBM can send more folks to Dallas, but not Chicago.
-      * consent was for Chicago (Book to OHARE).
-   * Cisco has space in Chicago (amazon does too if that falls through).
-      * Jeff will update [[Meeting-2017-07]].
+* Face2Face [[Meeting-2017-07]]
+   * Date: July 11-13 (9am Tuesday - noon on Thursday.
+   * Cisco has booked space in Chicago.
+      * Cisco has reserved some space right next to O Hare  (can get shuttle to hotel).  
+         * we have met there before.
+      * Jeff will come in Monday evening.
 
 ---
 ### Status Updates:
