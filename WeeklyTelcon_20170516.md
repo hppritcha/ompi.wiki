@@ -5,12 +5,10 @@
 ## Attendees
 * Geoff Paulsen
 * Jeff Squyres
-* Call-in User_2
 * David Bernholdt
 * Geoffroy Vallee
 * George
 * Howard
-* Mohan (Amazon)
 * Nathan Hjelm
 * Ralph
 * Sylvain Jeaugey
@@ -23,7 +21,7 @@
 *
 
 ### 1.10.7
-* Ralph has all PRs in there but PR2247.  Once that's in, then 1.10.7 RC will roll today.
+* releasing today unless anyone says "wait".   no one said "wait".
 
 
 ### Review [Milestones v2.1.1](https://github.com/open-mpi/ompi/milestones/v2.1.1)
