@@ -24,7 +24,18 @@
 * releasing today unless anyone says "wait".   no one said "wait".
 
 
-### Review [Milestones v2.1.1](https://github.com/open-mpi/ompi/milestones/v2.1.1)
+### 2.0.3
+* We still have some ARM issue 
+   * What does our distro-repackagers for example Fedora / Debian do?
+   * If distro repackagers see that 32bit isn't working, do they still release 64bit?
+* Still planning to ship v2.0.3 despite Pasha and Oreon's Issue 2643
+* Open HPC is on Open MPI 1.10.6.
+   * Ralph will ask if they can upgrade.
+* Current schedule is start RCs May 23rd (or so).
+
+### Review [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestones/v2.1.2)
+* v2.1.1 Shipped last week.
+* Howard has begun merging stuff into v2.x
 * All set to go last week, but got two down-stream issues from packagers.
    * 3450 - opal_fifo test was stalling in SUSE.  PR3468 resolved this in master, and important to put into v2.0.x, v2.1.x and v3.x.
 * Two other PRs on v2.1.1 filed in the last 24 hours.  Seem relatively small corner cases, but want to cut it now.
