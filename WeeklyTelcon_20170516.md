@@ -52,22 +52,17 @@
    * Howard would like to push the release canidate back a bit more.
    * Want to do due-dilligence to ensure that all bugfixes in v2.x is in v3.0.
 * PR on master 3441 - slightly disturbing, and had to do some other changes to get it to merge into v3.0.
-* Brian has NOT yet done the branch renaming thing.
-* Some confusion as far as which DAY of the month (1st, 30th)?
-   * Last Face 2 Face discussed the 15th as the release date.
-* Would people be okay doing a release candidate without the PMIx regression?
-   * With a restriction that launching SLURM 16.05 configured with PMIx will fail.
-   * Fallback would be to configure Open MPI PMIX external to use the PMIX the SLURM was configured with.
-* Shoot to have a release candidate on the 23rd with new PMIx changes in.
-* Should talk at the developer's meeting if we should merge instead of cherry pick.
-
+* Brian has NOT yet done the branch renaming thing.  We still see v3.x not v3.0.x
+   * Mohan will mention this to Brian, but he's out this week.
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * 
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-* When having discussion about a PR, please ONLY PR it to master, and only after the discussion has completed, PR that to other branches.  Multiple PRs for "the same" content confuses the discussion.
+* Absoft - still seeing Make Check fail - Issue 3522 (George) 
+   * Giles is saying we should not make something const.  George will look at it.
+
 
 ### MTT Dev status:
 * Made a change to ONLY allow Open MPI community members trigger build / test of PRs to prevent possible malicious commit PRs.
