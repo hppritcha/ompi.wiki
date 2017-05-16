@@ -62,7 +62,8 @@
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * Absoft - still seeing Make Check fail - Issue 3522 (George) 
    * Giles is saying we should not make something const.  George will look at it.
-
+* Putting asside OSHMEM errors.
+   * All failures seem to fall into dynamic and one-sided.
 
 ### MTT Dev status:
 * Made a change to ONLY allow Open MPI community members trigger build / test of PRs to prevent possible malicious commit PRs.
