@@ -64,8 +64,12 @@
    * Giles is saying we should not make something const.  George will look at it.
 * Putting asside OSHMEM errors.
    * All failures seem to fall into dynamic and one-sided.
+* Geoffroy Valle - found a bug in PGI.  He's starting to push master more.  Running tests and successfully pushing back.
 
 ### MTT Dev status:
+* A bunch of PRs put in last week by Intel.  Things are running well enough to begin pulling in Giles ini files.
+* Intel has an intern who's helping.
+* Ralph wanted to write a python script to read the perl ini files.
 * Made a change to ONLY allow Open MPI community members trigger build / test of PRs to prevent possible malicious commit PRs.
 
 
