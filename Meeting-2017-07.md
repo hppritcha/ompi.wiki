@@ -26,6 +26,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 7. Takahiro Kawashima (Fujitsu)
 8. Nathan Hjelm (LANL)
 9. Howard Prichard (LANL)
+A. George Bosilca (UTK) [at least partially]
 
 # Topics to discuss
 
