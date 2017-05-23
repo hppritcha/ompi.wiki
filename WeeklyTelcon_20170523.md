@@ -56,21 +56,9 @@
 * Schedule for v3.0.0
    * We're behind.
    * Not sure if we're ready for a CR when the runtime isn't ready.
-* PMIx update:
-   * PMIx team has updated
-   * Cross version update is out there, but not working correctly.  No shmem either.
-   * what's IN, seems to be working well other than dynamics (due to back end mapping system).
-   * one thing that needs to be done (internal stuff is looking okay)
-   * Need someone to look at external PMIx v1.2.2 and run with SLURM.
-      * Artem reported orte integration in external PMIx is broken.  Issue PMIx 3200 -not resolved.
-      * Nathan could look at.
-   * Could we NAME PMIx something?  Yes, quite possibly, Ralph will talk with PMIx community so that Open MPI v3.0 can go out with SOME PMIx versioned quantitity... possibly PMIx v2.0.0 (without compatibility).
-* Brian would like to do a Release Canidate next week.
-   * Howard would like to push the release canidate back a bit more.
-   * Want to do due-dilligence to ensure that all bugfixes in v2.x is in v3.0.
-* PR on master 3441 - slightly disturbing, and had to do some other changes to get it to merge into v3.0.
-* Brian has NOT yet done the branch renaming thing.  We still see v3.x not v3.0.x
-   * Mohan will mention this to Brian, but he's out this week.
+* PMIx update (via Josh as Ralph is out):
+   * PMIx team has agreed to release the current state of PMIx master as v2.0, and will release the cross-version support as v2.1 since it doesn't represent a change to the "standard".  There is one more bug fix we want to get into it and then Ralph will roll the release candidate.
+
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * 
@@ -81,15 +69,11 @@
 * Amazon is about to add ARM with Pasha (ARM). - isn't stock ARMv8, 64bit.
 * Amazon is trying to track down a testing failure, that they're seeing.  Probably not the specific PR that failed, but mpirun hung.
 * Don't have a great way to bot:retest:ARM because of the way that Jenkins works.
-   * Don't stress about it too much.
+   * Don't stress about it too much, just :retest: all of the platforms.
 * Edgar - UH Platform should be back today.
-* Geoffroy Valle - found a bug in PGI.  He's starting to push master more.  Running tests and successfully pushing back.
+
 
 ### MTT Dev status:
-* A bunch of PRs put in last week by Intel.  Things are running well enough to begin pulling in Giles ini files.
-* Intel has an intern who's helping.
-* Ralph wanted to write a python script to read the perl ini files.
-* Made a change to ONLY allow Open MPI community members trigger build / test of PRs to prevent possible malicious commit PRs.
 
 ---
 ### Exceptional topics
@@ -106,6 +90,8 @@
    * Been running on some IBM system with master / PGI, but it's having failures submitting back to the MTT database.  Josh Hursey (IBM) is helping.
    * having problems getting the .tar (wget or curl fails).
    * Running into a few issues with PGI and LSF.
+* IBM Spectrum MPI v10.1.1 - based on Open MPI v2.x moving to invite only mode.
+   * Working to PR bugfixes that hasn't gone upstream yet.
 
 ### Status Update Rotation
 1. Cisco, ORNL, UTK, NVIDIA
