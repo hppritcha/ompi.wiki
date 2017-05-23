@@ -45,10 +45,19 @@
 ### Review [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestones/v2.1.2)
 * Someone commented on a Closed Issue 1162 - looks like we missed a 1.10 bugfix in 2.1.1
 * A bunch that still need reviews.
-* Issue 3442 - 32bit builds are busted, probably affects v2.1.x also. 
+* Issue 3442 - 32bit builds are busted, probably affects v2.1.x also.
+   * Could be exotic architecture issue, or possibly just our CMA glue isn't right.  CMA seems to be masking the issue?
 
 ### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
+* v3.x update to v3.0.x change send out an email this afternoon, another go this weekend.
+   * Will invalidate any PRs to the v3.x that are still open, so those will need to be re-PRed.
+* When we did v2.x we pulled out Checkpoint Restart out of master, and then remove it from v3.x/v3.0.x also.
+   * Brian will do this after the rename.
+* Schedule for v3.0.0
+   * We're behind.
+   * Not sure if we're ready for a CR when the runtime isn't ready.
 * PMIx update:
+   * PMIx team has updated
    * Cross version update is out there, but not working correctly.  No shmem either.
    * what's IN, seems to be working well other than dynamics (due to back end mapping system).
    * one thing that needs to be done (internal stuff is looking okay)
@@ -68,10 +77,13 @@
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-* Absoft - still seeing Make Check fail - Issue 3522 (George) 
-   * Giles is saying we should not make something const.  George will look at it.
-* Putting asside OSHMEM errors.
-   * All failures seem to fall into dynamic and one-sided.
+* Amazon is not testing SuSE right now, but they are testing SLES.
+* Amazon is about to add ARM with Pasha (ARM). - isn't stock ARMv8, 64bit.
+* Amazon is trying to track down a testing failure, that they're seeing.  Probably not the specific PR that failed, but mpirun hung.
+* Don't have a great way to bot:retest:ARM because of the way that Jenkins works.
+   * Don't stress about it too much.
+* Edgar - UH Platform should be back today.
+
 * Geoffroy Valle - found a bug in PGI.  He's starting to push master more.  Running tests and successfully pushing back.
 
 ### MTT Dev status:
