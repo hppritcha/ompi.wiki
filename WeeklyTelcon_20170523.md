@@ -77,6 +77,11 @@
 
 ---
 ### Exceptional topics
+* Spectrum MPI customers asking for help on Open MPI mailing lists.
+   * IBM will identify the Spectrum mailing list and send customers there for support issues.
+   * Sorry for the confusion.
+   * this particular issue boiled down to an installation issue, or an IBM Pami PML specific issue.
+   * Community members graciously said not to worry about it, but to please have someone from IBM regularly monitor the mailing lists.
 * Face2Face [[Meeting-2017-07]]
    * Date: July 11-13 (9am Tuesday - noon on Thursday.
    * Cisco has booked space in Chicago.
