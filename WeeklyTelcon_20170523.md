@@ -22,7 +22,7 @@
 *
 
 ### 1.10.7
-* Tagged an released last week.
+* Tagged and released last week.
 * Tag Kerfuffle:
    * It was originally tagged in the wrong place (in master).
    * It was deleted, and recreated in the correct place.
