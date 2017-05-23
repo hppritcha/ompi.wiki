@@ -37,12 +37,14 @@
    * pinged him a while ago, and no progress on this. 
 * Current schedule is start RCs May 23rd.
    * Need to update News and .so versions.  Maybe May 24th.
+* There are a lot of issues on v2.0.x.  We'd like to move these to either v2.1.x or v3.x  Do we need to fix them in v2.0.x?  or beyond?
+   * EVERYONE please review open v2.0.x Issues.
+   * Close them if it's already addressed.
+   * Move them if needed.
 
 ### Review [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestones/v2.1.2)
-* A Closed Issue 1162 - looks like we missed a 1.10 bugfix in 2.1.1
-* v2.1.1 Shipped last week!!!
-* Howard has begun merging stuff into v2.x
-* Question on PR3427 - remove ugenie ___ call.  Work in Progress - Nathan will get to next week.  Not a current bug.
+* Someone commented on a Closed Issue 1162 - looks like we missed a 1.10 bugfix in 2.1.1
+* A bunch that still need reviews.
 * Issue 3442 - 32bit builds are busted, probably affects v2.1.x also. 
 
 ### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
