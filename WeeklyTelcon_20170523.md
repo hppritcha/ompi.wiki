@@ -27,18 +27,19 @@
    * It was originally tagged in the wrong place (in master).
    * It was deleted, and recreated in the correct place.
    * HAVE disallowed forced pushes on master.  (Don't know if it applies to tags or not).
-
+   * Please delete your old repos and use a new one (with this new tag) to make things sane again.
 
 ### 2.0.3
 * We still have some ARM issue 
    * What does our distro-repackagers for example Fedora / Debian do?
    * If distro repackagers see that 32bit isn't working, do they still release 64bit?
-* Still planning to ship v2.0.3 despite Pasha and Oreon's Issue 2643
-* Open HPC is on Open MPI 1.10.6.
-   * Ralph will ask if they can upgrade.
-* Current schedule is start RCs May 23rd (or so).
+* Still planning to ship v2.0.3 despite Pasha and Oreon's Issue 2643.
+   * pinged him a while ago, and no progress on this. 
+* Current schedule is start RCs May 23rd.
+   * Need to update News and .so versions.  Maybe May 24th.
 
 ### Review [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestones/v2.1.2)
+* A Closed Issue 1162 - looks like we missed a 1.10 bugfix in 2.1.1
 * v2.1.1 Shipped last week!!!
 * Howard has begun merging stuff into v2.x
 * Question on PR3427 - remove ugenie ___ call.  Work in Progress - Nathan will get to next week.  Not a current bug.
