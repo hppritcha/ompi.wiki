@@ -83,7 +83,6 @@
 * Don't have a great way to bot:retest:ARM because of the way that Jenkins works.
    * Don't stress about it too much.
 * Edgar - UH Platform should be back today.
-
 * Geoffroy Valle - found a bug in PGI.  He's starting to push master more.  Running tests and successfully pushing back.
 
 ### MTT Dev status:
@@ -92,19 +91,8 @@
 * Ralph wanted to write a python script to read the perl ini files.
 * Made a change to ONLY allow Open MPI community members trigger build / test of PRs to prevent possible malicious commit PRs.
 
-
 ---
 ### Exceptional topics
-* This week re-reiterated Security FYI.
-   * When you create a PR from a fork to a repo, GitHub opens up the branch permissions for all folks with write access to the REPO.
-      * Anyone can even rebase your private fork's branch.
-   * GitHub assumes that projects have code-czars "maintainers" who may want to modify your private forks.
-   * When you create a PR, there is a check-box off to the side "allow edits by maintainers to modify PR".
-      * Most users assume that this check-box only refer to PR title, and comments, not actual Content.
-   * As a Policy we agree that good community behavior would be to NOT do this, and only talk to the person before changing anything in their fork.
-   * Before this announcement, we thought that forks were always private... but not once you create a PR.
-* Request for folks to conclude discussion about [PR2941](https://github.com/open-mpi/ompi/pull/2941)
-   * Jeff will refresh and comment on.
 * Face2Face [[Meeting-2017-07]]
    * Date: July 11-13 (9am Tuesday - noon on Thursday.
    * Cisco has booked space in Chicago.
@@ -114,9 +102,10 @@
 
 ---
 ### Status Updates:
-* Geoffroy Vallee - Starting to run MTT Open MPI v3.x and Master on Oakridge systems.
+* Geoffroy Vallee - 
+   * Been running on some IBM system with master / PGI, but it's having failures submitting back to the MTT database.  Josh Hursey (IBM) is helping.
+   * having problems getting the .tar (wget or curl fails).
    * Running into a few issues with PGI and LSF.
-   * Josh Hursey (IBM) is helping.
 
 ### Status Update Rotation
 1. Cisco, ORNL, UTK, NVIDIA
