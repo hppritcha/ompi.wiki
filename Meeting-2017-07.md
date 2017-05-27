@@ -62,3 +62,6 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * Easy way to disable hwloc internals such as NVML from OMPI's configure?
   * How to deal with hwloc 2.0 ABI break (2 components?)
 * Can we get a NEWS decoration to commit messages on branches so that we know what to put in NEWS?
+* Proposal for OMPI signed-off-by policy:
+  1. Do not grandfather old commits
+  1. If you cherry pick someone else's commit, you need to sign off
