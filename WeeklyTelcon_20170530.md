@@ -4,8 +4,6 @@
 
 ## Attendees
 * Geoff Paulsen
-*** UPDATING.
-* Brian Barrett
 * Edgar Gabriel
 * Artem Polyakov
 * Jeff Squyres (Cisco)
@@ -22,30 +20,33 @@
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 *
 
-### 1.10.8 - no plans currently.
+### 1.10.8 - no plans.
+* 1.10.x branch is closed, don't bother filing PRs. 
 
-### 2.0.3 
-* We still have some ARM issue 
-   * What does our distro-repackagers for example Fedora / Debian do?
-   * If distro repackagers see that 32bit isn't working, do they still release 64bit?
-* Still planning to ship v2.0.3 despite Pasha and Oreon's Issue 2643.
-   * pinged him a while ago, and no progress on this. 
-* Current schedule is start RCs May 23rd.
-   * Need to update News and .so versions.  Maybe May 24th.
-* There are a lot of issues on v2.0.x.  We'd like to move these to either v2.1.x or v3.x  Do we need to fix them in v2.0.x?  or beyond?
+### 2.0.3
+* Howard is doing a few more items on the Checklist, with plans to release June 1st.
+* Ralph closed some really old Issues that were not updated in a long time.
+* This week - There are a lot of issues on v2.0.x milestone.  We'd like to move these to either v2.1.x or v3.x  Do we need to fix them in v2.0.x?  or beyond?
    * EVERYONE please review open v2.0.x Issues.
    * Close them if it's already addressed.
    * Move them if needed.
 
-### Review [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestones/v2.1.2)
-* Someone commented on a Closed Issue 1162 - looks like we missed a 1.10 bugfix in 2.1.1
-* A bunch that still need reviews.
-* Issue 3442 - 32bit builds are busted, probably affects v2.1.x also.
+### Review v2.x
+* No update here.  No reason to update, or Schedule for next release.
+* Take this offline to talk at face to face: 
+   * Issue 3442 - 32bit builds are busted, probably affects v2.1.x also.
    * Could be exotic architecture issue, or possibly just our CMA glue isn't right.  CMA seems to be masking the issue?
 
 ### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
-* v3.x update to v3.0.x change send out an email this afternoon, another go this weekend.
-   * Will invalidate any PRs to the v3.x that are still open, so those will need to be re-PRed.
+* Ralph created an unofficial RC1 of PMIx 2.0
+   * updated master with this.
+   * Rolled this into giant orted PR.
+* Some discussion last week about Checkpoint restart - 
+   * Think we decided that they'd remove take CR 3554 (remove various sub components)
+   * We still need a PR to remove CR from v3.x  (leave it in master).
+* Brian is in driver seat for RCs on this one.
+   * Howard hasn't been able to talk to Brian in 2 weeks.  He will reach out.
+* v3.x update to v3.0.x changes didn't happen.
 * When we did v2.x we pulled out Checkpoint Restart out of master, and then remove it from v3.x/v3.0.x also.
    * Brian will do this after the rename.
 * Schedule for v3.0.0
@@ -60,13 +61,11 @@
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-* Amazon is not testing SuSE right now, but they are testing SLES.
-* Amazon is about to add ARM with Pasha (ARM). - isn't stock ARMv8, 64bit.
-* Amazon is trying to track down a testing failure, that they're seeing.  Probably not the specific PR that failed, but mpirun hung.
-* Don't have a great way to bot:retest:ARM because of the way that Jenkins works.
-   * Don't stress about it too much, just :retest: all of the platforms.
-* Edgar - UH Platform should be back today.
-
+* Still seeing some 'make check' errors, which is disturbing.
+   * Jeff hasn't been able to focus on that.
+   * Some kind of compile error, but not seeing the compile error.
+      * 32bit, 64bit is fine.
+* Should clean up compiler warnings.
 
 ### MTT Dev status:
 
