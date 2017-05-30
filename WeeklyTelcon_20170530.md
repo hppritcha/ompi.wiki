@@ -15,6 +15,7 @@
 * David Bernholdt
 * Nathan Hjelm
 * Ralph
+* Brian (Amazon)
 
 ---
 ## Agenda
