@@ -4,6 +4,7 @@
 
 ## Attendees
 * Geoff Paulsen
+*** UPDATING.
 * Brian Barrett
 * Edgar Gabriel
 * Artem Polyakov
@@ -21,15 +22,9 @@
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 *
 
-### 1.10.7
-* Tagged and released last week.
-* Tag Kerfuffle:
-   * It was originally tagged in the wrong place (in master).
-   * It was deleted, and recreated in the correct place.
-   * HAVE disallowed forced pushes on master.  (Don't know if it applies to tags or not).
-   * Please delete your old repos and use a new one (with this new tag) to make things sane again.
+### 1.10.8 - no plans currently.
 
-### 2.0.3
+### 2.0.3 
 * We still have some ARM issue 
    * What does our distro-repackagers for example Fedora / Debian do?
    * If distro repackagers see that 32bit isn't working, do they still release 64bit?
