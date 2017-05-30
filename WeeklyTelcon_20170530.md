@@ -70,6 +70,17 @@
 * MPI_Send_receive_replace - seems to fail consistently.
 * Simply large send, managed CUDA.
 * Timeouts are all CUDA related - nvidia.
+* Issue: Redhat stock autoconf (rather than build our own)
+* Someone added autogen requirement of "correct" 1.15 version.
+   * update broke Travis, but Travis always break (bad)
+   * website specifies versions of automake / autoconf we require.
+      * bug in 1.14, so everyone jumped to 1.15.  (thought 1.12 is reported to work)
+   * We should not merge things to master, If PR checker breaks.
+   * https://github.com/open-mpi/ompi/pull/3602 - make autoconf track posted requirements.
+   * PMIx requires 1.15 - got dinged that they weren't checking for version of autoconf that website says we require.
+   * Came up on mailing list - Do sometimes get people reporting the 1.14 bug, because no requirement check.
+
+
 
 ### MTT Dev status:
 
