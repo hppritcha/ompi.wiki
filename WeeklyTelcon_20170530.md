@@ -79,7 +79,7 @@
    * https://github.com/open-mpi/ompi/pull/3602 - make autoconf track posted requirements.
    * PMIx requires 1.15 - got dinged that they weren't checking for version of autoconf that website says we require.
    * Came up on mailing list - Do sometimes get people reporting the 1.14 bug, because no requirement check.
-
+   * ACTION - will update PRchecker / CI to use correct version of autogen.
 
 
 ### MTT Dev status:
