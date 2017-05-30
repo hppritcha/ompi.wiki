@@ -7,13 +7,14 @@
 * Edgar Gabriel
 * Artem Polyakov
 * Jeff Squyres (Cisco)
-* Geoffroy Vallee (ORNL)
 * Howard
 * Josh Hursey
 * Joshua Ladd
 * Murali (LLNL)
-* Sylvain Jeaugey
 * Todd Kordenbrock
+* David Bernholdt
+* Nathan Hjelm
+* Ralph
 
 ---
 ## Agenda
