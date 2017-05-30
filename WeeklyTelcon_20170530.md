@@ -48,13 +48,15 @@
 * Brian is in driver seat for RCs on this one.
    * Howard hasn't been able to talk to Brian in 2 weeks.  He will reach out.
 * v3.x update to v3.0.x changes didn't happen.
+   * Like to do this after Pacific time hours tonight.
+   * Open PRs will have to be re-created.
+   * Brian will send out email to devel.
 * When we did v2.x we pulled out Checkpoint Restart out of master, and then remove it from v3.x/v3.0.x also.
    * Brian will do this after the rename.
 * Schedule for v3.0.0
-   * We're behind.
-   * Not sure if we're ready for a CR when the runtime isn't ready.
-* PMIx update (via Josh as Ralph is out):
-   * PMIx team has agreed to release the current state of PMIx master as v2.0, and will release the cross-version support as v2.1 since it doesn't represent a change to the "standard".  There is one more bug fix we want to get into it and then Ralph will roll the release candidate.
+   * branch rename tonight.
+   * pull in PMIx orted changes, and PMIx v2.0
+   *
 
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
@@ -80,24 +82,22 @@
    * PMIx requires 1.15 - got dinged that they weren't checking for version of autoconf that website says we require.
       * Came in on Thursday, and started failing when we recurse down there.
    * Came up on mailing list - Do sometimes get people reporting the 1.14 bug, because no requirement check.
-   * ACTION - will update PRchecker / CI to use correct version of autogen.
+   * ACTION - Brian will update PRchecker / CI to use correct version of autogen.
 
 
 ### MTT Dev status:
 
 ---
 ### Exceptional topics
-* Spectrum MPI customers asking for help on Open MPI mailing lists.
-   * IBM will identify the Spectrum mailing list and send customers there for support issues.
-   * Sorry for the confusion.
-   * this particular issue boiled down to an installation issue, or an IBM Pami PML specific issue.
-   * Community members graciously said not to worry about it, but to please have someone from IBM regularly monitor the mailing lists.
 * Face2Face [[Meeting-2017-07]]
    * Date: July 11-13 (9am Tuesday - noon on Thursday.
    * Cisco has booked space in Chicago.
       * Cisco has reserved some space right next to O Hare  (can get shuttle to hotel).  
          * we have met there before.
       * Jeff will come in Monday evening.
+* Ralph's goal is to get all PMIx runtime bugs into v3.0, make it as clean as possible.
+   * Scalability?  All the scaling fixing in there, exception of 3 mappers, that could be updated if someone wanted to (to improve scalability with new PMIx 2.0 way of doing things):
+      * Non-updated (anyone interested?): sequential mapper, rankfile, and min-dist mappers
 
 ---
 ### Status Updates:
