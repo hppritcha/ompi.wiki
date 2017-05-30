@@ -76,8 +76,9 @@
    * website specifies versions of automake / autoconf we require.
       * bug in 1.14, so everyone jumped to 1.15.  (thought 1.12 is reported to work)
    * We should not merge things to master, If PR checker breaks.
-   * https://github.com/open-mpi/ompi/pull/3602 - make autoconf track posted requirements.
+   * https://github.com/open-mpi/ompi/pull/3602 - make autoconf track posted requirements.,
    * PMIx requires 1.15 - got dinged that they weren't checking for version of autoconf that website says we require.
+      * Came in on Thursday, and started failing when we recurse down there.
    * Came up on mailing list - Do sometimes get people reporting the 1.14 bug, because no requirement check.
    * ACTION - will update PRchecker / CI to use correct version of autogen.
 
