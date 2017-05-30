@@ -66,6 +66,9 @@
    * Some kind of compile error, but not seeing the compile error.
       * 32bit, 64bit is fine.
 * Should clean up compiler warnings.
+* MPI_Send_receive_replace - seems to fail consistently.
+* Simply large send, managed CUDA.
+* Timeouts are all CUDA related - nvidia.
 
 ### MTT Dev status:
 
