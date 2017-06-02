@@ -65,3 +65,5 @@ Please add your name to the wiki list below if you are coming to the meeting:
 * Proposal for OMPI signed-off-by policy:
   1. Do not grandfather old commits
   1. If you cherry pick someone else's commit, you need to sign off
+* Threading model
+  - see https://github.com/pmix/pmix/pull/384
