@@ -60,25 +60,17 @@
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-* Still seeing some 'make check' errors, which is disturbing.
-   * Jeff hasn't been able to focus on that.
-   * Some kind of compile error, but not seeing the compile error.
-      * 32bit, 64bit is fine.
-* Should clean up compiler warnings.
-* MPI_Send_receive_replace - seems to fail consistently.
-* Simply large send, managed CUDA.
+* Still seeing some 'make check' errors has been fixed.
+   * IBM still seeing a hang in 'make check' - must be ppc64le specific.  No timeout.
+* 32bit compiler stuff fixed in pmix fix.
+* Geoffroy Vallee - still seeing some problems disabling make check.
+* MPI_Send_receive_replace - got fixed.
 * Timeouts are all CUDA related - nvidia.
+   * still there.
 * Issue: Redhat stock autoconf (rather than build our own)
-* Someone added autogen requirement of "correct" 1.15 version.
-   * update broke Travis, but Travis always break (bad)
-   * website specifies versions of automake / autoconf we require.
-      * bug in 1.14, so everyone jumped to 1.15.  (thought 1.12 is reported to work)
-   * We should not merge things to master, If PR checker breaks.
-   * https://github.com/open-mpi/ompi/pull/3602 - make autoconf track posted requirements.,
-   * PMIx requires 1.15 - got dinged that they weren't checking for version of autoconf that website says we require.
-      * Came in on Thursday, and started failing when we recurse down there.
-   * Came up on mailing list - Do sometimes get people reporting the 1.14 bug, because no requirement check.
-   * ACTION - Brian will update PRchecker / CI to use correct version of autogen.
+* Need a maintainer for rankfile mapper.
+   * IBM will take up maintaining rankfile mapper from Ralph.
+
 
 
 ### MTT Dev status:
