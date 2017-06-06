@@ -25,39 +25,24 @@
    * Especially Mark Allen and Nathan
 
 ### 2.0.3
-* Howard is doing a few more items on the Checklist, with plans to release June 1st.
-* Ralph closed some really old Issues that were not updated in a long time.
-* This week - There are a lot of issues on v2.0.x milestone.  We'd like to move these to either v2.1.x or v3.x  Do we need to fix them in v2.0.x?  or beyond?
-   * EVERYONE please review open v2.0.x Issues.
-   * Close them if it's already addressed.
-   * Move them if needed.
+* released June 1st.
+* No driver for a v2.0.4 at this time.
 
 ### Review v2.x
-* No update here.  No reason to update, or Schedule for next release.
-* Take this offline to talk at face to face: 
-   * Issue 3442 - 32bit builds are busted, probably affects v2.1.x also.
-   * Could be exotic architecture issue, or possibly just our CMA glue isn't right.  CMA seems to be masking the issue?
+* v2.1.1 went out in May
+* No Driver for v2.1.2 at this time.
 
 ### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
-* Ralph created an unofficial RC1 of PMIx 2.0
-   * updated master with this.
-   * Rolled this into giant orted PR.
-* Some discussion last week about Checkpoint restart - 
-   * Think we decided that they'd remove take CR 3554 (remove various sub components)
-   * We still need a PR to remove CR from v3.x  (leave it in master).
-* Brian is in driver seat for RCs on this one.
-   * Howard hasn't been able to talk to Brian in 2 weeks.  He will reach out.
-* v3.x update to v3.0.x changes didn't happen.
-   * Like to do this after Pacific time hours tonight.
-   * Open PRs will have to be re-created.
-   * Brian will send out email to devel.
-* When we did v2.x we pulled out Checkpoint Restart out of master, and then remove it from v3.x/v3.0.x also.
-   * Brian will do this after the rename.
-* Schedule for v3.0.0
-   * branch rename tonight.
-   * pull in PMIx orted changes, and PMIx v2.0
-   *
-
+* Planning to do v3.0 RC today, but lots of failures in nightly MTTs.
+   * Cisco killed a bunch, and will re-kick-off a bunch.
+* Datatype and Info Key type errors out of IBM tests.
+* Amazon false positives because they're direct launching, but don't support dynamic processes in direct launch.
+* Howard sent out request for NEWs updates.
+* orte, opal and PMIx, threading issue from IBM.
+   * Some confusion if we have assembly backwards in PMIx 2.0 (Nathan or George)
+   * Nathan can take a look when he gets into office.
+   * only seen evidence in PMIx.
+   * Issue is in PMIx: https://github.com/pmix/pmix/issues/347
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * 
