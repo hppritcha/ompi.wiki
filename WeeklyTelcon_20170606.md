@@ -8,15 +8,19 @@
 * Edgar Gabriel
 * Artem Polyakov
 * Jeff Squyres (Cisco)
-* Howard
+* Howard Pritchard
 * Josh Hursey
 * Joshua Ladd
-* Murali (LLNL)
+* Mohan
 * Todd Kordenbrock
 * David Bernholdt
 * Nathan Hjelm
 * Ralph
-* Brian (Amazon)
+* Brian Barrett (Amazon)
+* Geoffroy Vallee
+* Mark Allen (IBM)
+* Sylvain Jeaugey
+* Thomas Naughton
 
 ---
 ## Agenda
