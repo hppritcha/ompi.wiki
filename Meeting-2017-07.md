@@ -67,3 +67,4 @@ Please add your name to the wiki list below if you are coming to the meeting:
   1. If you cherry pick someone else's commit, you need to sign off
 * Threading model
   - see https://github.com/pmix/pmix/pull/384
+* Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer?
