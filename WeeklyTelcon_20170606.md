@@ -21,8 +21,8 @@
 ---
 ## Agenda
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
-* After 10:30, discuss [Progression Issue](https://github.com/open-mpi/ompi/issues/3616)
-   * Especially Mark Allen and Nathan
+* Discuss [Progression Issue](https://github.com/open-mpi/ompi/issues/3616)
+   * openib progression issue.
 
 ### 2.0.3
 * released June 1st.
@@ -38,11 +38,13 @@
 * Datatype and Info Key type errors out of IBM tests.
 * Amazon false positives because they're direct launching, but don't support dynamic processes in direct launch.
 * Howard sent out request for NEWs updates.
-* orte, opal and PMIx, threading issue from IBM.
+* One additional PMIx issue.
+   * orte, opal and PMIx, threading issue from IBM.
    * Some confusion if we have assembly backwards in PMIx 2.0 (Nathan or George)
    * Nathan can take a look when he gets into office today.
    * only seen evidence in PMIx.
    * Issue is in PMIx: https://github.com/pmix/pmix/issues/347
+* Ralph sync up with Brian and Howard end of day to hear status of issue, for v3.0 RC.
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * 
