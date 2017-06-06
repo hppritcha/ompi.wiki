@@ -79,23 +79,24 @@
 * Does everyone have to transition the same day, or can the transition be one by one.
    * Yes, everyone can transition in their own time.
 
-
 ---
 ### Exceptional topics
 * Face2Face [[Meeting-2017-07]]
    * Date: July 11-13 (9am Tuesday - noon on Thursday.
    * Cisco has booked space in Chicago.
-      * Cisco has reserved some space right next to O Hare  (can get shuttle to hotel).  
+      * Cisco has reserved some space right next to O-Hare  (can get shuttle to hotel).  
          * we have met there before.
       * Jeff will come in Monday evening.
-* Ralph's goal is to get all PMIx runtime bugs into v3.0, make it as clean as possible.
-   * Scalability?  All the scaling fixing in there, exception of 3 mappers, that could be updated if someone wanted to (to improve scalability with new PMIx 2.0 way of doing things):
-      * Non-updated (anyone interested?): sequential mapper, rankfile, and min-dist mappers
 
 ---
 ### Status Updates:
+* Amazon - bringing much more testing online, and CI processes.
+   * v3.0.0 Release work
+   * Improved Jenkins infrastructure. Hopefully some changes yesterday (in Jenkins setup at Amazon) will make it run a little faster.
+* Travis is now officially deactivated.  No longer using Travis.
 
 ### Status Update Rotation
+1. Amazon
 1. Cisco, ORNL, UTK, NVIDIA
 1. Mellanox, Sandia, Intel
 1. LANL, Houston, IBM, Fujitsu
