@@ -4,7 +4,6 @@
 
 ## Attendees
 * Geoff Paulsen
----
 * Edgar Gabriel
 * Artem Polyakov
 * Jeff Squyres (Cisco)
@@ -27,6 +26,10 @@
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 * Discuss [Progression Issue](https://github.com/open-mpi/ompi/issues/3616)
    * openib progression issue.
+   * Nathan will try to look at this, this week.
+   * Not sure where we might block in the callbacks.
+   * George is re-working progression model, but because we're getting new model, we just need an ugly solution for now.
+
 
 ### 2.0.3
 * released June 1st.
