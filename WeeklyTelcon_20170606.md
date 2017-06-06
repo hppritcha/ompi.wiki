@@ -29,6 +29,7 @@
    * Nathan will try to look at this, this week.
    * Not sure where we might block in the callbacks.
    * George is re-working progression model, but because we're getting new model, we just need an ugly solution for now.
+   * Hit this in a non-contiguous one-sided put down in openib via osc_rdma.  The accumulate wants to trigger another callback.  And then a barrier to get the timing right.
 
 
 ### 2.0.3
