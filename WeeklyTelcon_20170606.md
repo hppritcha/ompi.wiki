@@ -74,6 +74,11 @@
 
 
 ### MTT Dev status:
+* Intel making lots of progress.  Nice features, but not sure how to make the transition.
+* .ini files would need to be transitioned across because python doesn't support funclets.
+* Does everyone have to transition the same day, or can the transition be one by one.
+   * Yes, everyone can transition in their own time.
+
 
 ---
 ### Exceptional topics
