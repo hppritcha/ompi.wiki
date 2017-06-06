@@ -40,7 +40,7 @@
 * Howard sent out request for NEWs updates.
 * orte, opal and PMIx, threading issue from IBM.
    * Some confusion if we have assembly backwards in PMIx 2.0 (Nathan or George)
-   * Nathan can take a look when he gets into office.
+   * Nathan can take a look when he gets into office today.
    * only seen evidence in PMIx.
    * Issue is in PMIx: https://github.com/pmix/pmix/issues/347
 
