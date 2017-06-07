@@ -68,3 +68,4 @@ Please add your name to the wiki list below if you are coming to the meeting:
 * Threading model
   - see https://github.com/pmix/pmix/pull/384
 * Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer?
+* Issue/old PR roundup, esp. for the v2.0.x and v2.1.x releases.
