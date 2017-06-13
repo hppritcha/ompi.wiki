@@ -28,6 +28,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 9. Howard Prichard (LANL)
 10. George Bosilca (UTK) [at least partially]
 11. Edgar Gabriel (UH)
+12. Artem Polyakov (Mellanox)
 
 # Topics to discuss
 
