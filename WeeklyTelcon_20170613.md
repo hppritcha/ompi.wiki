@@ -69,7 +69,6 @@
    * Ralph just has an issue with 3696 master PR.
    * failing in an munmap with an invalid pointer.  Brian will try tonight.
 
-
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * 
 
