@@ -63,46 +63,23 @@
       * Don't know what it would take to fix this.
    * Direct Launch is all handled by SLURM, so PMIx isn't involved.
    * Brian will follow up with Ralph about running with earlier SLURM, but not SLURM 17.x  Might be a different issue.
+* Looks like we'll be a little late on v3.0.
+* Lets push back branching of next release branch to July 13th for face to face.
+* v3.0 RC, will we hit Friday?
+   * Ralph just has an issue with 3696 master PR.
+   * failing in an munmap with an invalid pointer.  Brian will try tonight.
 
-
-
-
-
-
-* Datatype and Info Key type errors out of IBM tests.
-* Amazon false positives because they're direct launching, but don't support dynamic processes in direct launch.
-* Howard sent out request for NEWs updates.
-* One additional PMIx issue.
-   * orte, opal and PMIx, threading issue from IBM.
-   * Some confusion if we have assembly backwards in PMIx 2.0 (Nathan or George)
-   * Nathan can take a look when he gets into office today.
-   * only seen evidence in PMIx.
-   * Issue is in PMIx: https://github.com/pmix/pmix/issues/347
-* Ralph sync up with Brian and Howard end of day to hear status of issue, for v3.0 RC.
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * 
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-* Still seeing some 'make check' errors has been fixed.
-   * IBM still seeing a hang in 'make check' - must be ppc64le specific.  No timeout.
-* 32bit compiler stuff fixed in pmix fix.
-* Geoffroy Vallee - still seeing some problems disabling make check.
-* MPI_Send_receive_replace - got fixed.
-* Timeouts are all CUDA related - nvidia.
-   * still there.
-* Issue: Redhat stock autoconf (rather than build our own)
-* Need a maintainer for rankfile mapper.
-   * IBM will take up maintaining rankfile mapper from Ralph.
-
+* 
 
 
 ### MTT Dev status:
-* Intel making lots of progress.  Nice features, but not sure how to make the transition.
-* .ini files would need to be transitioned across because python doesn't support funclets.
-* Does everyone have to transition the same day, or can the transition be one by one.
-   * Yes, everyone can transition in their own time.
+
 
 ---
 ### Exceptional topics
