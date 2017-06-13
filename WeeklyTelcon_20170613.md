@@ -16,10 +16,8 @@
 * Nathan Hjelm
 * Ralph
 * Brian Barrett (Amazon)
-* Geoffroy Vallee
-* Mark Allen (IBM)
-* Sylvain Jeaugey
-* Thomas Naughton
+* George
+* Ryan Grant
 
 ---
 ## Agenda
@@ -38,13 +36,24 @@
 ### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
 * PMIx - Looking good.  Need Josh Hursey to confirm the threading issue is resolved.
    * Ralph finished a branch that Josh can build (just now),  Josh will kick off build and test today.
-* Cisco tests had lots of issues.
+* Cisco tests had lots of issues (everything hung, some issue with slurm on cluster).
    * Yesterday switched it over to rsh instead.  Maybe not enabling prefix by default.  Not getting LD_LIBRARY_PATH propagation by default.
    * libquadmath, and libimf issues.
    * Has so many things that he preloads on launching node before he launches, so rsh is problematic for that.
    * Cisco is using little older SLURM 14.03.  (just after 2.6 after numbering scheme change).
-* Planning to do v3.0 RC today, but lots of failures in nightly MTTs.
-   * Sporadic hangs (may be fixed now, but it's sporadic), and failures on ppc64le chips.
+* We were Planning to do a v3.0 RC last week, but that didn't happen.
+* We'll wait on an RC for two things:
+   * Cisco MTT is a bit concerning.  Doing an srun under the covers, it just hangs on all Master, 3.0, 2.0.
+      * Sporadic hangs (may be fixed now, but it's sporadic), and failures on ppc64le chips.
+      * sbatch, and mpirun.
+      * both manually runs fine.
+      * Similar issue at UT - crank up the logging of SLURMD or run in foreground.
+      * Tripple check that it's not picking up daemons on the node.
+      * Amazon is running under SLURM 16.? - though currently direct launching.
+      * LLNL "gadget" is running okay.
+   * Ralphs PR, sounds like a few more days - 
+* 3677 - PMIx external component - 
+
 
 
 
