@@ -56,14 +56,15 @@
    * OMPI 2.0 has a bunch of event notification in orte and opal
    * OMPI 3.0, because PMIx now has event notification.
       * Debugger attach now flows through PMIx 2.0.
-   * IF you want to support PMIx 1.x series (via external) in OMPI 3.0, someone will have to write notification support. [Issue 3660](https://github.com/open-mpi/ompi/issues/3660).
+   * IF Open MPI want to support PMIx 1.x series (via external) in OMPI 3.0, someone will have to write notification support. [Issue 3660](https://github.com/open-mpi/ompi/issues/3660).
       * It WILL compile with external PMIx 1.x, and will run many things, but without event notification support, you can't attach debuggers.
    * OMPI 3.0 (default configure) doesn't work with SLURM 17.x
       * Default out of the box results in launch failures.
       * Don't know what it would take to fix this.
    * Direct Launch is all handled by SLURM, so PMIx isn't involved.
+   * Brian will follow up with Ralph about running with earlier SLURM, but not SLURM 17.x  Might be a different issue.
 
-   3677 - PMIx external component - 
+
 
 
 
