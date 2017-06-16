@@ -26,7 +26,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 7. Takahiro Kawashima (Fujitsu)
 8. Nathan Hjelm (LANL)
 9. Howard Prichard (LANL)
-10. George Bosilca (UTK) [at least partially]
+10. George Bosilca (UTK) [at least partially] (_I hope we get the good half_)
 11. Edgar Gabriel (UH)
 12. Artem Polyakov (Mellanox)
 13. Matthew Dosanjh (SNL)
