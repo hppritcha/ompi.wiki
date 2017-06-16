@@ -61,6 +61,8 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * v2.x (i.e., v2.1.x)
   * v3.0.x
 * Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
+   * Remove MPI symbols removed in MPI-3.0
+   * Any other Binary incompatible changes we want to do for v4.0.x (ASAP)?
 * hwloc integration
   * Easy way to disable hwloc internals such as NVML from OMPI's configure?
   * How to deal with hwloc 2.0 ABI break (2 components?)
@@ -78,3 +80,4 @@ Please add your name to the wiki list below if you are coming to the meeting:
 * Signal forwarding
   * Came up on the user list again, this time wanting a way to signal only child procs that call MPI_Init (and not any intermediate procs such as shell scripts)
   * Ralph added an MCA param to either hit only direct children, or all descendants of those children - but not exactly what the user requested
+* Remove CR from master before we branch for v4.0.x
