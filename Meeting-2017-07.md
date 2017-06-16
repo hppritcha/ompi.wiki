@@ -30,6 +30,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 11. Edgar Gabriel (UH)
 12. Artem Polyakov (Mellanox)
 13. Matthew Dosanjh (SNL)
+14. Geoff Paulsen (IBM)
 
 # Topics to discuss
 
