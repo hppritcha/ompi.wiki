@@ -74,3 +74,6 @@ Please add your name to the wiki list below if you are coming to the meeting:
 * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
 * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
 * [PR #XXXX] Internal PML tags
+* Signal forwarding
+  * Came up on the user list again, this time wanting a way to signal only child procs that call MPI_Init (and not any intermediate procs such as shell scripts)
+  * Ralph added an MCA param to either hit only direct children, or all descendants of those children - but not exactly what the user requested
