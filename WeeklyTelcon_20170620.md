@@ -33,6 +33,13 @@
    * This is an enhancement not bugfix for running under SLURM.
    * It's a bug because, if they are using mpirun on SLURM, Scancel won't get the signal.
    * It's certainly not a regression.
+   * LLNL - will handle this with a patch.
+   * whenever we mess with job termination, it causes issues.
+   * we'll think about it... no rush for next 2.1.x
+* [PR3487](https://github.com/open-mpi/ompi/pull/3487) - 
+   * Continue to discuss in PR.
+* Looked at timelines for 2.0.x and 2.1.x
+   * No super critical bugs / bugfixes.
 
 ### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
 * PMIx - Looking good.  Need Josh Hursey to confirm the threading issue is resolved.
