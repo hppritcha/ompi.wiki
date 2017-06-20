@@ -45,14 +45,8 @@
       * Still iterating on.  Once that's done, can PR it to v3.x
       * Ralph thinks he's got that running cleanly now.
    * We want these changes inside of v3.0.
-
-Looking good.  Need Josh Hursey to confirm the threading issue is resolved.
-   * Ralph finished a branch that Josh can build (just now),  Josh will kick off build and test today.
-* Cisco tests had lots of issues (everything hung, some issue with slurm on cluster).
-   * Yesterday switched it over to rsh instead.  Maybe not enabling prefix by default.  Not getting LD_LIBRARY_PATH propagation by default.
-   * libquadmath, and libimf issues.
-   * Has so many things that he preloads on launching node before he launches, so rsh is problematic for that.
-   * Cisco is using little older SLURM 14.03.  (just after 2.6 after numbering scheme change).
+* Cisco tests still having some weird issue in their MTT with 
+   * Leave Session Attached is busted.
 * We were Planning to do a v3.0 RC last week, but that didn't happen.
 * We'll wait on an RC for two things:
    * Cisco MTT is a bit concerning.  Doing an srun under the covers, it just hangs on all Master, 3.0, 2.0.
