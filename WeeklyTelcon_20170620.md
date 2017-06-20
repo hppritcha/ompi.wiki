@@ -11,7 +11,7 @@
 * Mohan
 * Murali Emani (LLNL)
 * Todd Kordenbrock
-* David Bernholdt
+* David Bernholdt (ORNL)
 * Nathan Hjelm
 * Ralph
 * Brian Barrett (Amazon)
@@ -20,7 +20,6 @@
 ## Agenda
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 * 
-
 
 ### 2.0.3
 * just a few PRs going in.
@@ -65,33 +64,40 @@
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-* 
-
+* Mellanox was having some MTT testing issue, Artem will look at it.
+   * Mellanox might be seeing it because of deprecated build status stuff.
+* Some issues with tests running successfully, but then hangs at the end of output, and dies due to Timeout.
+* Right Now PRs, building exactly what the person PRs,
+   * But could build AFTER a merge of the PR and test THAT.
+   * IBM has seen internally this method has caught a failure before it was merged to the branch.
+   * Amazon likes this approach also.
+* Have always allowed merging to Master without a PR, but trying to make it more attracted to PR.
+* Still test each commit to master, and also 
+* ompi_scripts/Jenkins - all available, can make changes there.
 
 ### MTT Dev status:
-
+* Intel is pushing content somewhat regularly, but unclear how much longer.
+   * Not seeing much benefit.
+* Howard - Trying to use it an trying to work on viewer.
 
 ---
 ### Exceptional topics
 * Face2Face [[Meeting-2017-07]]
    * Date: July 11-13 (9am Tuesday - noon on Thursday.
    * Cisco has booked space in Chicago.
-      * Cisco has reserved some space right next to O-Hare  (can get shuttle to hotel).  
-         * we have met there before.
-      * Jeff will come in Monday evening.
+   * Jeff will see about setting up a Web-Ex for those who are interested.
+      * Please email him if you are interested in attending via Web-Ex.
 
 ---
 ### Status Updates:
-* Amazon - bringing much more testing online, and CI processes.
-   * v3.0.0 Release work
-   * Improved Jenkins infrastructure. Hopefully some changes yesterday (in Jenkins setup at Amazon) will make it run a little faster.
-* Travis is now officially deactivated.  No longer using Travis.
+* Cisco - Focused on release manager things.
+* ORNL - IBM helping with some cluster issue.
 
 ### Status Update Rotation
-1. Amazon
-1. Cisco, ORNL, UTK, NVIDIA
 1. Mellanox, Sandia, Intel
 1. LANL, Houston, IBM, Fujitsu
+1. Amazon,
+1. Cisco, ORNL, UTK, NVIDIA
 
 ---
 ### Back to 2017 [[WeeklyTelcon-2017]]
