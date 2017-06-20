@@ -4,20 +4,17 @@
 
 ## Attendees
 * Geoff Paulsen
-* Edgar Gabriel
 * Artem Polyakov
 * Jeff Squyres (Cisco)
 * Howard Pritchard
 * Josh Hursey
-* Joshua Ladd
 * Mohan
+* Murali Emani (LLNL)
 * Todd Kordenbrock
 * David Bernholdt
 * Nathan Hjelm
 * Ralph
 * Brian Barrett (Amazon)
-* George
-* Ryan Grant
 
 ---
 ## Agenda
