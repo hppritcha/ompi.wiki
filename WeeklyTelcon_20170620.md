@@ -42,7 +42,14 @@
    * No super critical bugs / bugfixes.
 
 ### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
-* PMIx - Looking good.  Need Josh Hursey to confirm the threading issue is resolved.
+* PMIx - [PR3696]()
+   * When PMIx fixed IBM Load/Store issue, opened a can of issue (memory corruption, alignment in PMIx Lib).
+      * was hitting some hangs and data corruption.
+      * Still iterating on.  Once that's done, can PR it to v3.x
+      * Ralph thinks he's got that running cleanly now.
+   * We want these changes inside of v3.0.
+
+Looking good.  Need Josh Hursey to confirm the threading issue is resolved.
    * Ralph finished a branch that Josh can build (just now),  Josh will kick off build and test today.
 * Cisco tests had lots of issues (everything hung, some issue with slurm on cluster).
    * Yesterday switched it over to rsh instead.  Maybe not enabling prefix by default.  Not getting LD_LIBRARY_PATH propagation by default.
