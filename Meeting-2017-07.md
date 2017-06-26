@@ -81,3 +81,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * Came up on the user list again, this time wanting a way to signal only child procs that call MPI_Init (and not any intermediate procs such as shell scripts)
   * Ralph added an MCA param to either hit only direct children, or all descendants of those children - but not exactly what the user requested
 * Remove CR from master before we branch for v4.0.x
+* Multithreaded Onesided - It's buggy, just fix bugs or refactor?
+   * https://github.com/open-mpi/ompi/issues/2530
+   * https://github.com/open-mpi/ompi/issues/2614
+
