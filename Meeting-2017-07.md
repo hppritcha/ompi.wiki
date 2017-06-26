@@ -84,4 +84,5 @@ Please add your name to the wiki list below if you are coming to the meeting:
 * Multithreaded Onesided - It's buggy, just fix bugs or refactor?
    * https://github.com/open-mpi/ompi/issues/2530
    * https://github.com/open-mpi/ompi/issues/2614
+      * https://github.com/open-mpi/ompi/pull/2615
 
