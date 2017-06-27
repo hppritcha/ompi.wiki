@@ -82,7 +82,8 @@
    * Lots of pros / cons to having date in build.
    * Put it in ompi_info - build host, build date, Manpages (stamped at make dist).
    * maybe add some DATE env to force the date for post v3.0
-* each mca library should be linked against libraries they have actual dependencies 
+* dlopen LOCAL is painful - Issue 3705
+   * each mca library should be linked against libraries they have actual dependencies 
    * We used to link the components against the libraries, but then we stopped.
       * Jeff Recalls: But then we stopped because we'd link MPI components against both MPI and ORTE.
       * Jeff Recalls: But if you do an upgrade, then you're screwed...
