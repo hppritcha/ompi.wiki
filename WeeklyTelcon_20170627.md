@@ -93,11 +93,15 @@
       * Ralph remembers there was SOME reason we don't do this linkage.
    * Not for v3.0 - on Face 2 Face discussion.
    * Maybe add a configure option to do this.
+* For v4.0 do we want to keep hwloc internal, or just use external?
+   * Compromise would be to change precedent to use external over internal for all of our libs?
+      * Then in a future release, remove internals (or some at least) completely?
+   * RHEL5 doesn't have hwloc.
+   * Fixed something that now allows Open MPI to use older hwloc 1.3, 1.4, 1.5 or something, but still not v1.0.
+* What to do about libevent? - look at all of them at face to face.
 
 ---
 ### Status Updates:
-* Cisco - Focused on release manager things.
-* ORNL - IBM helping with some cluster issue.
 
 ### Status Update Rotation
 1. Mellanox, Sandia, Intel
