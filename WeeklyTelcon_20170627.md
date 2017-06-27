@@ -77,6 +77,7 @@
    * Cisco has booked space in Chicago.
    * Jeff will see about setting up a Web-Ex for those who are interested.
       * Please email him if you are interested in attending via Web-Ex.
+   * No Fees at this face to face.
 * From mailing list (From SuSE) - Reproducability of the build.
    * Whatever build you want to be able to binary compare to see if it's the same, but can't because of date.
    * Lots of pros / cons to having date in build.
