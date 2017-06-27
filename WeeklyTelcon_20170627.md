@@ -54,7 +54,6 @@
 * Monitoring components - replaces ptraces stuff.  Some segv in this.
    * Don't think they're supposed to be on by default.  Possibly bug in GLUE.
 
-
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * Mellanox was having some MTT testing issue, Artem will look at it.
@@ -64,9 +63,7 @@
    * But could build AFTER a merge of the PR and test THAT.
    * IBM has seen internally this method has caught a failure before it was merged to the branch.
    * Amazon likes this approach also.
-* Have always allowed merging to Master without a PR, but trying to make it more attracted to PR.
-* Still test each commit to master, and also 
-* ompi_scripts/Jenkins - all available, can make changes there.
+
 
 ### MTT Dev status:
 * Intel is pushing content somewhat regularly, but unclear how much longer.
@@ -80,6 +77,20 @@
    * Cisco has booked space in Chicago.
    * Jeff will see about setting up a Web-Ex for those who are interested.
       * Please email him if you are interested in attending via Web-Ex.
+* From mailing list (From SuSE) - Reproducability of the build.
+   * Whatever build you want to be able to binary compare to see if it's the same, but can't because of date.
+   * Lots of pros / cons to having date in build.
+   * Put it in ompi_info - build host, build date, Manpages (stamped at make dist).
+   * maybe add some DATE env to force the date for post v3.0
+* each mca library should be linked against libraries they have actual dependencies 
+   * We used to link the components against the libraries, but then we stopped.
+      * Jeff Recalls: But then we stopped because we'd link MPI components against both MPI and ORTE.
+      * Jeff Recalls: But if you do an upgrade, then you're screwed...
+      * Brian Recalls: OSX namespacing issue...
+      * need to do some archeology 
+      * Ralph remembers there was SOME reason we don't do this linkage.
+   * Not for v3.0 - on Face 2 Face discussion.
+   * Maybe add a configure option to do this.
 
 ---
 ### Status Updates:
