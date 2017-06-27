@@ -87,3 +87,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
       * https://github.com/open-mpi/ompi/pull/2615
 * Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
   * See https://github.com/open-mpi/ompi/issues/3705
+* What is the plan for 4.0 and beyond regarding embedding of:
+  * hwloc v2 and v1
+  * libevent v2.1 and v2.0
+  * pmix 2.0, 3.0, and 1.x
