@@ -85,4 +85,5 @@ Please add your name to the wiki list below if you are coming to the meeting:
    * https://github.com/open-mpi/ompi/issues/2530
    * https://github.com/open-mpi/ompi/issues/2614
       * https://github.com/open-mpi/ompi/pull/2615
-
+* Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
+  * See https://github.com/open-mpi/ompi/issues/3705
