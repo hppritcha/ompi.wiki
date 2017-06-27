@@ -12,6 +12,7 @@
 * Nathan Hjelm
 * Ralph
 * Brian Barrett (Amazon)
+* Artem
 
 ---
 ## Agenda
@@ -27,30 +28,32 @@
 ### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
 * No RC last week.
 * Going to merge in last couple of Ralph's PMIx changes.
-
-* PMIx - [PR3696](https://github.com/open-mpi/ompi/pull/3696)
-   * IBM will open an issue associated with this.
-   * When PMIx fixed IBM Load/Store issue, opened a can of issue (memory corruption, alignment in PMIx Lib).
-      * was hitting some hangs and data corruption.
-      * Still iterating on.  Once that's done, can PR it to v3.x
-      * Ralph thinks he's got that running cleanly now.
-   * We want these changes inside of v3.0.
-* Cisco tests still having some weird issue in their MTT with 
-   * Leave Session Attached is busted.
-* PMIx & SLURM
-   * in SLURM if you configure (default) you don't get PMIx support.
-   * in 3.0.x if you launch directly, they all throw an error in MPI_Init().
-   * Ralph will improve the error message when MPI_Init() can't find a PMIx server.
-   * Not a blocker, but nice to have.
-* Brian is working on Release Template, and will get v3.0 RC out this week.
-* Schedule for v3.0 is still end of this month.
+* Josh Hursey needs to review [PR 3754](https://github.com/open-mpi/ompi/pull/3754).
+* Will create an Open MPI v3.0.0 RC1 today.
+* Focus of RC1 testing will be around Orte launching.  
+   * Some orteds are still getting killed sometimes.
+   * Some complaints in killing changes 
+* Larger picture schedule for v3.0?
+   * Like to get feedback on RC1.
+   * Haven't had a lot of testing on v3.0 branch now.
+* There are a bunch of MPI layer PRs  (some are review required)
+   * two PRs
+   * ROMIO PR (requires REVIEW)
+   * RDMA PR (requires REVIEW)
+   * Any special features for NEWS?  Only responses from Mellanox.
+* MTT Cisco turned off Leave Session Attached is busted.
+* IBM added some MPI dependencies in OPAL layer, but no CI caught it.
+   * autogen.pl -nompi and some other flag, would catch some abstraction layer violations like this.
 * Branch for next release will be End of Face to Face in July.
 * Expectations for Folks to test RC.
    * Down the road we should make a release tarball each night, and have MTT test THAT nightly.
    * Very different in how they're built, until they call 'make dist'.
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
-* 
+* Some corruption in Cray PMIX component on Master, about a week ago.
+* Monitoring components - replaces ptraces stuff.  Some segv in this.
+   * Don't think they're supposed to be on by default.  Possibly bug in GLUE.
+
 
 ---
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
