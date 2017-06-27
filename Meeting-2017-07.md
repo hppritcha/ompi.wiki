@@ -15,6 +15,8 @@ Rosemont, Illinois 60018
 
 # Attendees
 
+*There are no registration fees to attend this meeting.*
+
 Please add your name to the wiki list below if you are coming to the meeting:
 
 1. Ralph Castain (Intel)
@@ -91,3 +93,4 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * hwloc v2 and v1
   * libevent v2.1 and v2.0
   * pmix 2.0, 3.0, and 1.x
+  * One suggestion: should we make the `external` components higher priority than the embedded components?  This might naturally start deprecating / phasing out the embedded versions.
