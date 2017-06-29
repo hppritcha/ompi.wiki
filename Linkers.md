@@ -5,7 +5,7 @@ How OMPI Interacts with Linkers
 Content of this wiki page was taken from a thread on the Users mailing list started in October of 2010:
 
 1. [Start of thread](https://www.mail-archive.com/users@lists.open-mpi.org/msg04209.html) on the users mailing list
-   * In case it ever matters, [here's the link to the original / frozen / archived thread](https://www.mail-archive.com/users@lists.open-mpi.org/msg04209.html))
+   * In case it ever matters, [here's the link to the original / frozen / archived thread](https://www.mail-archive.com/users@lists.open-mpi.org/msg04209.html)
 1. [Post where these tables / wiki content came from](https://www.mail-archive.com/users@lists.open-mpi.org/msg04273.html)
    * In case it ever matters, [here's the link to the original / frozen / archived post](http://www.open-mpi.org/community/lists/users/2007/10/4220.php)
 
