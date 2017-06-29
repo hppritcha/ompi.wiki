@@ -1,5 +1,5 @@
 
-How OMPI Interacts with Linkers
+How Open MPI Interacts with Linkers
 =====
 
 Content of this wiki page was taken from a thread on the Users mailing list started in October of 2010:
