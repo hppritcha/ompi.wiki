@@ -2,51 +2,48 @@
 How OMPI Interacts with Linkers
 =====
 
-Taken from http://www.open-mpi.org/community/lists/users/2007/10/4220.php.
+Taken from a very lengthy thread started in October 2007: https://www.mail-archive.com/users@lists.open-mpi.org/msg04209.html (original / frozen / archived original thread link: )
+
+The table below is taken from a post in that thread: https://www.mail-archive.com/users@lists.open-mpi.org/msg04273.html (original / frozen / archived original post: http://www.open-mpi.org/community/lists/users/2007/10/4220.php)
 
 This first table represents what happens in the following scenarios:
 
  * compile an application against Open MPI's libmpi, or
  * compile an "application" DSO that is dlopen'ed with RTLD_GLOBAL, or
  * explicitly dlopen Open MPI's libmpi with RTLD_GLOBAL
-```
-                                            OMPI DSO
-                 libmpi        OMPI DSO     components
-    App linked   includes      components   depend on
-    against      components?   available?   libmpi.so?   Result
-    ----------   -----------   ----------   ----------   ----------
-1.  libmpi.so        no           no            NA       won't run
-2.  libmpi.so        no           yes           no       yes
-3.  libmpi.so        no           yes           yes      yes (*1*)
-4.  libmpi.so        yes          no            NA       yes
-5.  libmpi.so        yes          yes           no       maybe (*2*)
-6.  libmpi.so        yes          yes           yes      maybe (*3*)
-    ----------  ------------  ----------  ------------   ----------
-7.  libmpi.a         no           no            NA       won't run
-8.  libmpi.a         no           yes           no       yes (*4*)
-9.  libmpi.a         no           yes           yes      no (*5*)
-10. libmpi.a         yes          no            NA       yes
-11. libmpi.a         yes          yes           no       maybe (*6*)
-12. libmpi.a         yes          yes           yes      no (*7*)
-    ----------  ------------  ----------  ------------   --------
-```
+
+| | App linked against | libmpi includes components? | OMPI DSO components available? | OMPI DSO components depend on libmpi.so? | Result |
+|-----|------------|-----|-----|-----|---|
+| 1.  | libmpi.so  | no  | no  | NA  | won't run |
+| 2.  | libmpi.so  | no  | yes | no  | yes  |
+| 3.  | libmpi.so  | no  | yes | yes | yes (**A**) |
+| 4.  | libmpi.so  | yes | no  | NA  | yes |
+| 5.  | libmpi.so  | yes | yes | no  | maybe (**B**) |
+| 6.  | libmpi.so  | yes | yes | yes | maybe (**C**) |
+| 7.  | libmpi.a   | no  | no  | NA  | won't run |
+| 8.  | libmpi.a   | no  | yes | no  | yes (**D**) |
+| 9.  | libmpi.a   | no  | yes | yes | no (**E**) |
+| 10. | libmpi.a   | yes | no  | NA  | yes |
+| 11. | libmpi.a   | yes | yes | no  | maybe (**F**) |
+| 12. | libmpi.a   | yes | yes | yes | no (**G**) |
+
 All libmpi.a scenarios assume that libmpi.so is also available.
 
 In the OMPI v1.2 series, most components link against libmpi.so, but some do not (it's our mistake for not being uniform).
 
-(*1*) As far as we know, this works on all platforms that have dlopen (i.e., almost everywhere).  But we've only tested (recently) Linux, OSX, and Solaris.  These 3 dynamic loaders are smart enough to realize that they only need to load libmpi.so once (i.e., that the implicit dependency of libmpi.so brought in by the components is the same libmpi.so that is already loaded), so everything works fine.
+**A.** As far as we know, this works on all platforms that have dlopen (i.e., almost everywhere).  But we've only tested (recently) Linux, OSX, and Solaris.  These 3 dynamic loaders are smart enough to realize that they only need to load `libmpi.so` once (i.e., that the implicit dependency of `libmpi.so` brought in by the components is the same `libmpi.so` that is already loaded), so everything works fine.
 
-(*2*) If the *same* component is both in libmpi and available as a DSO, the same symbols will be defined twice when the component is dlopen'ed and Badness will ensure.  If the components are different, all platforms should be ok.
+**B** If the *same* component is both in libmpi and available as a DSO, the same symbols will be defined twice when the component is dlopen'ed and Badness will ensure.  If the components are different, all platforms should be ok.
 
-(*3*) Same caveat as (*2*) about if a components is both in libmpi and available as a DSO.  Same as (*1*) for whether libmpi.so is loaded multiple times by the dynamic loader or not.
+**C** Same caveat as **B** about if a components is both in libmpi and available as a DSO.  Same as **A** for whether `libmpi.so` is loaded multiple times by the dynamic loader or not.
 
-(*4*) Only works if the application was compiled with the equivalent of the GNU linker's --whole-archive flag.
+**D** Only works if the application was compiled with the equivalent of the GNU linker's `--whole-archive` flag.
 
-(*5*) This does not work because libmpi.a will be loaded and libmpi.so will also be pulled in as a dependency of the components.  As such, all the data structures in libmpi will [attempt to] be in the process twice: the "main libmpi" will have one set and the libmpi pulled in by the component dependencies will have a different set.  Nothing good will come of that: possibly dynamic linker run-time symbol conflicts or possibly two separate copies of the symbols.  Both possibilities are Bad.
+**E** This does not work because `libmpi.a` will be loaded and `libmpi.so` will also be pulled in as a dependency of the components.  As such, all the data structures in libmpi will [attempt to] be in the process twice: the "main libmpi" will have one set and the libmpi pulled in by the component dependencies will have a different set.  Nothing good will come of that: possibly dynamic linker run-time symbol conflicts or possibly two separate copies of the symbols.  Both possibilities are Bad.
 
-(*6*) Same caveat as (*2*) about if a components is both in libmpi and available as a DSO.
+**F** Same caveat as **B** about if a components is both in libmpi and available as a DSO.
 
-(*7*) Same problem as (*5*).
+**G** Same problem as **E**.
 
 -----
 
