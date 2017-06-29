@@ -40,6 +40,8 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * If so, should we also for `ORTE_` and `OPAL_` env vars?
   * Or should we only forward `OMPI_MCA_` env vars?
   * Should we make a non-`OMPI_MCA_` prefix that we also forward, but something less than all of `OMPI_`?  (E.g., `OMPI_FORWARD_`, or something better)
+  * What about non-OMPI MCA params (e.g., PMIX_MCA)?
+    * Just envars, or do we add a registration function for cmd line support (e.g., -pmca foo x)?
 * We now have options for merging PRs:
   * Continue the way we do now (merge at current head)
   * Rebase and merge (i.e., much more of linear history)
