@@ -56,44 +56,39 @@ This second table represents what happens in the following scenarios:
 
  * compile an "application" DSO that is dlopen'ed with RTLD_LOCAL, or
  * explicitly dlopen Open MPI's libmpi with RTLD_LOCAL
-```
-                                            OMPI DSO
-    App          libmpi        OMPI DSO     components
-    DSO linked   includes      components   depend on
-    against      components?   available?   libmpi.so?   Result
-    ----------   -----------   ----------   ----------   ----------
-13. libmpi.so        no           no            NA       won't run
-14. libmpi.so        no           yes           no       no (*8*)
-15. libmpi.so        no           yes           yes      maybe (*9*)
-16. libmpi.so        yes          no            NA       ok
-17. libmpi.so        yes          yes           no       no (*10*)
-18. libmpi.so        yes          yes           yes      maybe (*11*)
-    ----------  ------------  ----------  ------------   ----------
-19. libmpi.a         no           no            NA       won't run
-20. libmpi.a         no           yes           no       no (*12*)
-21. libmpi.a         no           yes           yes      no (*13*)
-22. libmpi.a         yes          no            NA       ok
-23. libmpi.a         yes          yes           no       no (*14*)
-24. libmpi.a         yes          yes           yes      no (*15*)
-    ----------  ------------  ----------  ------------   --------
-```
-All libmpi.a scenarios assume that libmpi.so is also available.
 
-(*8*) This does not work because the OMPI DSOs require symbols in libmpi that will not be able to be found because libmpi.so was not loaded in the global scope.
+| | App DSO linked against | libmpi includes components? | OMPI DSO components available? | OMPI DSO components depend on libmpi.so? | Result |
+|-----|------------|-----|-----|-----|---|
+| 13. | libmpi.so  | no  | no  | NA  | won't run |
+| 14. | libmpi.so  | no  | yes | no  | no (**H**) |
+| 15. | libmpi.so  | no  | yes | yes | maybe (**I**) |
+| 16. | libmpi.so  | yes | no  | NA  | ok |
+| 17. | libmpi.so  | yes | yes | no  | no (**J**) |
+| 18. | libmpi.so  | yes | yes | yes | maybe (**K**) |
+| 19. | libmpi.a   | no  | no  | NA  | won't run |
+| 20. | libmpi.a   | no  | yes | no  | no (**L**) |
+| 21. | libmpi.a   | no  | yes | yes | no (**M**) |
+| 22. | libmpi.a   | yes | no  | NA  | ok |
+| 23. | libmpi.a   | yes | yes | no  | no (**N**) |
+| 24. | libmpi.a   | yes | yes | yes | no (**O**) |
 
-(*9*) This is a fun case: the Linux dynamic linker is smart enough to make it work, but others likely will not.  What happens is that libmpi.so is loaded in a LOCAL scope, but then OMPI dlopens its own DSOs that require symbols from libmpi.  The Linux linker figures this out and resolves the required symbols from the already-loaded LOCAL libmpi.so.  Other linkers will fail to figure out that there is a libmpi.so already loaded in the process and will therefore load a 2nd copy.  This results in the problems cited in (*5*).
+All `libmpi.a` scenarios assume that `libmpi.so` is also available.
 
-(*10*) This does not work either a) because of the caveat stated in (*2*) or b) because the unresolved symbol issue stated in (*8*).
+**H.** This does not work because the OMPI DSOs require symbols in libmpi that will not be able to be found because `libmpi.so` was not loaded in the global scope.
 
-(*11*) This may not work either because of the caveat stated in (*2*) or because the duplicate libmpi.so issue cited in (*9*).  If you are using the Linux linker, then (*9*) is not an issue, and it should work.
+**I.** This is a fun case: the Linux dynamic linker is smart enough to make it work, but others likely will not.  What happens is that `libmpi.so` is loaded in a LOCAL scope, but then OMPI dlopens its own DSOs that require symbols from libmpi.  The Linux linker figures this out and resolves the required symbols from the already-loaded LOCAL `libmpi.so`.  Other linkers will fail to figure out that there is a `libmpi.so` already loaded in the process and will therefore load a 2nd copy.  This results in the problems cited in **E**.
 
-(*12*) Essentially the same as the unresolved symbol issue cited in (*8*), but with libmpi.a instead of libmpi.so.
+**J.** This does not work either a) because of the caveat stated in **B** or b) because the unresolved symbol issue stated in **H**.
 
-(*13*) Worse than (*9*); the Linux linker will not figure this one out because the libmpi.so symbols are not part of "libmpi" -- they are simply part of the application DSO and therefore there's no way for the linker to know that by loading libmpi.so, it's going to be loading a 2nd set of the same symbols that are already in the process.  Hence, we devolve down to the duplicate symbol issue cited in (*5*).
+**K.** This may not work either because of the caveat stated in **B** or because the duplicate `libmpi.so` issue cited in **I**.  If you are using the Linux linker, then **I** is not an issue, and it should work.
 
-(*14*) This does not work either a) because of the caveat stated in (*2*) or b) because the unresolved symbols issue stated in (*8*).
+**L.** Essentially the same as the unresolved symbol issue cited in **H**, but with `libmpi.a` instead of `libmpi.so`.
 
-(*15*) This may not work either because of the caveat stated in (*2*) or because the duplicate libmpi.so issue cited in (*13*).
+**M.** Worse than **I**; the Linux linker will not figure this one out because the `libmpi.so` symbols are not part of "libmpi" -- they are simply part of the application DSO and therefore there's no way for the linker to know that by loading `libmpi.so`, it's going to be loading a 2nd set of the same symbols that are already in the process.  Hence, we devolve down to the duplicate symbol issue cited in **E**.
+
+**N.** This does not work either a) because of the caveat stated in **B** or b) because the unresolved symbols issue stated in **H**.
+
+**O.** This may not work either because of the caveat stated in **B** or because the duplicate `libmpi.so` issue cited in **M**.
 
 -----
 
@@ -103,6 +98,6 @@ The problematic scenario that the R and Python MPI plugins are running into is 1
 
 With all this being said, if you are looking for a general solution for the Python and R plugins, dlopen() of libmpi with RTLD_GLOBAL before MPI_INIT seems to be the way to go. Specifically, even if we updated osc_pt2pt to link against libmpi, that will work on Linux, but not elsewhere. dlopen'ing libmpi with GLOBAL seems to be the most portable solution. 
 
-Indeed, table 1 also suggests that we should change our components (as Brian suggests) to all *not* link against libmpi, because then we'll gain the ability to work properly with a static libmpi.a, putting OMPI's common usage into scenarios 2 and 8 (which is better than the 2, 3, 8, and 9 scenarios that are used today, which means we don't work with libmpi.a). 
+Indeed, table 1 also suggests that we should change our components (as Brian suggests) to all *not* link against libmpi, because then we'll gain the ability to work properly with a static `libmpi.a`, putting OMPI's common usage into scenarios 2 and 8 (which is better than the 2, 3, 8, and 9 scenarios that are used today, which means we don't work with `libmpi.a`). 
 
 ...but I think that this would break the current R and Python plugins until they put in the explicit call to dlopen(). 
