@@ -32,9 +32,9 @@ This first table represents what happens in the following scenarios:
 | 11. | libmpi.a   | yes | yes | no  | maybe (**F**) |
 | 12. | libmpi.a   | yes | yes | yes | no (**G**) |
 
-All libmpi.a scenarios assume that libmpi.so is also available.
+All libmpi.a scenarios assume that `libmpi.so` is also available.
 
-In the OMPI v1.2 series, most components link against libmpi.so, but some do not (it's our mistake for not being uniform).
+In the OMPI v1.2 series, most components link against `libmpi.so`, but some do not (it's our mistake for not being uniform).
 
 **A.** As far as we know, this works on all platforms that have dlopen (i.e., almost everywhere).  But we've only tested (recently) Linux, OSX, and Solaris.  These 3 dynamic loaders are smart enough to realize that they only need to load `libmpi.so` once (i.e., that the implicit dependency of `libmpi.so` brought in by the components is the same `libmpi.so` that is already loaded), so everything works fine.
 
