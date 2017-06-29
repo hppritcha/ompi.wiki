@@ -39,6 +39,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 * Should we forward all `OMPI_` env vars from `mpirun` environments to started process environments?
   * If so, should we also for `ORTE_` and `OPAL_` env vars?
   * Or should we only forward `OMPI_MCA_` env vars?
+    * NOTE: current master forwards all `OMPI_` env vars
   * Should we make a non-`OMPI_MCA_` prefix that we also forward, but something less than all of `OMPI_`?  (E.g., `OMPI_FORWARD_`, or something better)
   * What about non-OMPI MCA params (e.g., PMIX_MCA)?
     * Just envars, or do we add a registration function for cmd line support (e.g., -pmca foo x)?
