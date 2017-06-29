@@ -32,7 +32,7 @@ This first table represents what happens in the following scenarios:
 | 11. | libmpi.a   | yes | yes | no  | maybe (**F**) |
 | 12. | libmpi.a   | yes | yes | yes | no (**G**) |
 
-All libmpi.a scenarios assume that `libmpi.so` is also available.
+All `libmpi.a` scenarios assume that `libmpi.so` is also available.
 
 In the OMPI v1.2 series, most components link against `libmpi.so`, but some do not (it's our mistake for not being uniform).
 
@@ -46,7 +46,7 @@ In the OMPI v1.2 series, most components link against `libmpi.so`, but some do n
 
 **E.** This does not work because `libmpi.a` will be loaded and `libmpi.so` will also be pulled in as a dependency of the components.  As such, all the data structures in libmpi will [attempt to] be in the process twice: the "main libmpi" will have one set and the libmpi pulled in by the component dependencies will have a different set.  Nothing good will come of that: possibly dynamic linker run-time symbol conflicts or possibly two separate copies of the symbols.  Both possibilities are Bad.
 
-**F.** Same caveat as **B** about if a components is both in libmpi and available as a DSO.
+**F.** Same caveat as **B** about if a component is both in libmpi and available as a DSO.
 
 **G.** Same problem as **E**.
 
