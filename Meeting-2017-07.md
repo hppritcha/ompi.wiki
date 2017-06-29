@@ -98,3 +98,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * One suggestion: should we make the `external` components higher priority than the embedded components?  This might naturally start deprecating / phasing out the embedded versions.
 * What can we do about the fragility of the Jenkins infrastructure?
   * It seems like one or more of the CI's is broken every week due to lost connections or changed protocols, thereby blocking all commits
+* PMIx working group meetings
+  * Network
+  * Tiered Storage
+  * OpenMP/MPI coordination
