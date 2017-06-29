@@ -62,13 +62,13 @@ This second table represents what happens in the following scenarios:
 | 13. | libmpi.so  | no  | no  | NA  | won't run |
 | 14. | libmpi.so  | no  | yes | no  | no (**H**) |
 | 15. | libmpi.so  | no  | yes | yes | maybe (**I**) |
-| 16. | libmpi.so  | yes | no  | NA  | ok |
+| 16. | libmpi.so  | yes | no  | NA  | yes |
 | 17. | libmpi.so  | yes | yes | no  | no (**J**) |
 | 18. | libmpi.so  | yes | yes | yes | maybe (**K**) |
 | 19. | libmpi.a   | no  | no  | NA  | won't run |
 | 20. | libmpi.a   | no  | yes | no  | no (**L**) |
 | 21. | libmpi.a   | no  | yes | yes | no (**M**) |
-| 22. | libmpi.a   | yes | no  | NA  | ok |
+| 22. | libmpi.a   | yes | no  | NA  | yes |
 | 23. | libmpi.a   | yes | yes | no  | no (**N**) |
 | 24. | libmpi.a   | yes | yes | yes | no (**O**) |
 
