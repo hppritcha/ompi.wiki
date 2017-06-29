@@ -33,17 +33,17 @@ In the OMPI v1.2 series, most components link against libmpi.so, but some do not
 
 **A.** As far as we know, this works on all platforms that have dlopen (i.e., almost everywhere).  But we've only tested (recently) Linux, OSX, and Solaris.  These 3 dynamic loaders are smart enough to realize that they only need to load `libmpi.so` once (i.e., that the implicit dependency of `libmpi.so` brought in by the components is the same `libmpi.so` that is already loaded), so everything works fine.
 
-**B** If the *same* component is both in libmpi and available as a DSO, the same symbols will be defined twice when the component is dlopen'ed and Badness will ensure.  If the components are different, all platforms should be ok.
+**B.** If the *same* component is both in libmpi and available as a DSO, the same symbols will be defined twice when the component is dlopen'ed and Badness will ensure.  If the components are different, all platforms should be ok.
 
-**C** Same caveat as **B** about if a components is both in libmpi and available as a DSO.  Same as **A** for whether `libmpi.so` is loaded multiple times by the dynamic loader or not.
+**C.** Same caveat as **B** about if a components is both in libmpi and available as a DSO.  Same as **A** for whether `libmpi.so` is loaded multiple times by the dynamic loader or not.
 
-**D** Only works if the application was compiled with the equivalent of the GNU linker's `--whole-archive` flag.
+**D.** Only works if the application was compiled with the equivalent of the GNU linker's `--whole-archive` flag.
 
-**E** This does not work because `libmpi.a` will be loaded and `libmpi.so` will also be pulled in as a dependency of the components.  As such, all the data structures in libmpi will [attempt to] be in the process twice: the "main libmpi" will have one set and the libmpi pulled in by the component dependencies will have a different set.  Nothing good will come of that: possibly dynamic linker run-time symbol conflicts or possibly two separate copies of the symbols.  Both possibilities are Bad.
+**E.** This does not work because `libmpi.a` will be loaded and `libmpi.so` will also be pulled in as a dependency of the components.  As such, all the data structures in libmpi will [attempt to] be in the process twice: the "main libmpi" will have one set and the libmpi pulled in by the component dependencies will have a different set.  Nothing good will come of that: possibly dynamic linker run-time symbol conflicts or possibly two separate copies of the symbols.  Both possibilities are Bad.
 
-**F** Same caveat as **B** about if a components is both in libmpi and available as a DSO.
+**F.** Same caveat as **B** about if a components is both in libmpi and available as a DSO.
 
-**G** Same problem as **E**.
+**G.** Same problem as **E**.
 
 -----
 
