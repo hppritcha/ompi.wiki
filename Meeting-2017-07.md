@@ -105,3 +105,4 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * Network
   * Tiered Storage
   * OpenMP/MPI coordination
+  * Language bindings as apps begin using PMIx? (Jeff volunteers to do Fortran!)
