@@ -12,11 +12,11 @@ There are a number of disadvantages to starting/stoping an instance (roughly equ
 
 | AMI          | Description        | Parent AMI   | Default User |
 |--------------|--------------------|--------------|--------------|
-| ami-d0c75eb0 | Amazon Linux 17.03 | ami-8ca83fec | ec2-user     |
-| ami-aef960ce | FreeBSD 11         | ami-6926f809 | ec2-user     |
-| ami-0e9b086e | RHEL 7.3           | ami-6f68cf0f | ec2-user     |
-| ami-569c0f36 | SLES 12            | ami-e4a30084 | ec2-user     |
-| ami-68950608 | Ubuntu 16.04       | ami-a58d0dc5 | ubuntu       |
+| ami-3f130246 | Amazon Linux 17.03 | ami-8ca83fec | ec2-user     |
+| ami-e0120399 | FreeBSD 11         | ami-6926f809 | ec2-user     |
+| ami-6c100115 | RHEL 7.3           | ami-6f68cf0f | ec2-user     |
+| ami-9c1302e5 | SLES 12            | ami-e4a30084 | ec2-user     |
+| ami-ab1001d2 | Ubuntu 16.04       | ami-a58d0dc5 | ubuntu       |
 
 ### Building a New AMI
 
