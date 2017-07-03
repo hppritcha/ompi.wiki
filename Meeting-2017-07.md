@@ -33,6 +33,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 12. Artem Polyakov (Mellanox)
 13. Matthew Dosanjh (SNL)
 14. Geoff Paulsen (IBM)
+15. Geoffroy Vallee (ORNL)
 
 # Topics to discuss
 
