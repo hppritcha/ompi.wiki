@@ -59,6 +59,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
       * `hotfix` (**temporal**, branched from `master`, merged back: to fix post-release bugs). (!) Once the `hotfix` is merged to `master`, `master` is merged back to `develop`, **not vice-versa** to keep `develop` consistent with `master`.
       * `release` (**temporal**, branched from `develop`, merger to `master`: to harden before next release)
     * Currently: a) our `master` = `developer`; b) we don't have `master` equivalent; c) we keep `release` branches which force us to do cherry-picking and we sometimes have problems with lost commits.
+    * This is not to say that we should follow this, one disadvantage I already see - not easy to support the old releases as release branches are eliminated after it stabilized. Just to keep in mind.
   * This puts more emphasis on master to be more stable.  But maybe with all of our new CI, master is more stable these days...?
   * There are pros, cons, and differences: e.g., things wouldn't go on master unless we intend to merge them to release branches.
 * Move the entire Open MPI web site behind a CDN?
