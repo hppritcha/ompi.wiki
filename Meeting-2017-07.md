@@ -108,3 +108,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * OpenMP/MPI coordination
   * Language bindings as apps begin using PMIx? (Jeff volunteers to do Fortran!)
 * Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
+* Strict C99 stuff (e.g., pointer to constant)
+  * Per Paul Hargrove's discovery; adapted in PR https://github.com/open-mpi/ompi/pull/3813
+  * Note: there's non-C99 elsewhere in OMPI (i.e., if you enable "strict C99", OPAL fails to compile in at least a few places)
+  * Do we really care about strict C99?
