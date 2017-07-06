@@ -52,6 +52,13 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * ...?
 * Revisit this old discussion: should we continue cherry-picking from master to release branches?
   * The Git Way is usually to *merge* from master to release branches
+    * (Artem) Few comments: my impression is that Git way is vice-versa (https://www.atlassian.com/git/tutorials/comparing-workflows#gitflow-workflow). It assumes following types of branches:
+      * `develop` (**persistent**, where all new features go), 
+      * `master` (**persistent**, where all the releases are, each marked with the tag)
+      * `feature` (**temporal**, branched from `develop`, merged back: for the temp work on new feature)
+      * `hotfix` (**temporal**, branched from `master`, merged back: to fix post-release bugs). (!) Once the `hotfix` is merged to `master`, `master` is merged back to `develop`, **not vice-versa** to keep `develop` consistent with `master`.
+      * `release` (**temporal**, branched from `develop`, merger to `master`: to harden before next release)
+    * Currently: a) our `master` = `developer`; b) we don't have `master` equivalent; c) we keep `release` branches which force us to do cherry-picking and we sometimes have problems with lost commits.
   * This puts more emphasis on master to be more stable.  But maybe with all of our new CI, master is more stable these days...?
   * There are pros, cons, and differences: e.g., things wouldn't go on master unless we intend to merge them to release branches.
 * Move the entire Open MPI web site behind a CDN?
