@@ -20,20 +20,21 @@ Rosemont, Illinois 60018
 Please add your name to the wiki list below if you are coming to the meeting:
 
 1. Ralph Castain (Intel)
-2. Jeff Squyres (Cisco)
-3. Brice Goglin (Inria)
-4. Brian Barrett (AWS)
-5. Mohan Gandhi (AWS) [likely]
-6. Shinji Sumimoto (Fujitsu)
-7. Takahiro Kawashima (Fujitsu)
-8. Nathan Hjelm (LANL)
-9. Howard Prichard (LANL)
-10. George Bosilca (UTK) [at least partially] (_I hope we get the good half_)
-11. Edgar Gabriel (UH)
-12. Artem Polyakov (Mellanox)
-13. Matthew Dosanjh (SNL)
-14. Geoff Paulsen (IBM)
-15. Geoffroy Vallee (ORNL)
+1. Jeff Squyres (Cisco)
+1. Brice Goglin (Inria)
+1. Brian Barrett (AWS)
+1. Mohan Gandhi (AWS) [likely]
+1. Shinji Sumimoto (Fujitsu)
+1. Takahiro Kawashima (Fujitsu)
+1. Nathan Hjelm (LANL)
+1. Howard Prichard (LANL)
+1. George Bosilca (UTK) [at least partially] (_I hope we get the good half_)
+1. Edgar Gabriel (UH)
+1. Artem Polyakov (Mellanox)
+1. Matthew Dosanjh (SNL)
+1. Geoff Paulsen (IBM)
+1. Geoffroy Vallee (ORNL)
+1. **If you sign up after this point, be sure to let Jeff Squyres know so that he can get you a guest badge and wifi access!**
 
 # Topics to discuss
 
