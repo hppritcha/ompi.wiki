@@ -22,7 +22,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 1. Ralph Castain (Intel)
 1. Jeff Squyres (Cisco)
 1. Brice Goglin (Inria)
-1. Brian Barrett (AWS)
+1. Brian Barrett (AWS) [only Tuesday and Wednesday]
 1. Mohan Gandhi (AWS) [likely]
 1. Shinji Sumimoto (Fujitsu)
 1. Takahiro Kawashima (Fujitsu)
