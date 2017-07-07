@@ -121,3 +121,5 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * Per Paul Hargrove's discovery; adapted in PR https://github.com/open-mpi/ompi/pull/3813
   * Note: there's non-C99 elsewhere in OMPI (i.e., if you enable "strict C99", OPAL fails to compile in at least a few places)
   * Do we really care about strict C99?
+* MPI_File backing file location
+  * https://github.com/open-mpi/ompi/pull/3739
