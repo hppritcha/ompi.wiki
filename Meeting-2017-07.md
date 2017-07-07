@@ -89,9 +89,9 @@ Please add your name to the wiki list below if you are coming to the meeting:
   - see https://github.com/pmix/pmix/pull/384
 * Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer?
 * Issue/old PR roundup, esp. for the v2.0.x and v2.1.x releases.
-* [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
-* [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
-* [PR #XXXX] Internal PML tags
+* Fujitsu Status
+  * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
+  * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
 * Signal forwarding
   * Came up on the user list again, this time wanting a way to signal only child procs that call MPI_Init (and not any intermediate procs such as shell scripts)
   * Ralph added an MCA param to either hit only direct children, or all descendants of those children - but not exactly what the user requested
