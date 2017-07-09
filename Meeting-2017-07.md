@@ -2,7 +2,7 @@
 
 # Logistics:
 
-9am US Central time July 11, - noon US Central time July 13, 2017
+9am US Central time July 11 - noon US Central time July 13, 2017
 
 # Location:
 
