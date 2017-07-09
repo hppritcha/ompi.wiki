@@ -6,7 +6,7 @@
 
 # Location:
 
-Cisco, Chicago ([google maps link](https://www.google.com/maps/place/Cisco+Systems/@41.9754984,-87.8849489,14.77z/data=!4m5!3m4!1s0x880fb5fcac973f39:0xb33bd2cc29422ac4!8m2!3d41.9747613!4d-87.8650182?hl=en)),
+Cisco, Chicago (pretty much directly next to O'Hare airport, [google maps link](https://www.google.com/maps/place/Cisco+Systems/@41.9754984,-87.8849489,14.77z/data=!4m5!3m4!1s0x880fb5fcac973f39:0xb33bd2cc29422ac4!8m2!3d41.9747613!4d-87.8650182?hl=en)),
 9501 Technology Blvd,
 West Office Center,
 Rosemont, Illinois 60018
