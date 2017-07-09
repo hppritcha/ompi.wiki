@@ -2,9 +2,7 @@
 
 # Logistics:
 
-July 11-13, 2017
-
-[Date Doodle poll](https://beta.doodle.com/poll/6cprfywavwsh9gws) that was used to determine this date.
+9am US Central time July 11, - noon US Central time July 13, 2017
 
 # Location:
 
