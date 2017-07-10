@@ -34,21 +34,24 @@ Please add your name to the wiki list below if you are coming to the meeting:
 1. Geoffroy Vallee (ORNL)
 1. **If you sign up after this point, be sure to let Jeff Squyres know so that he can get you a guest badge and wifi access!**
 
+Attending Remotely:
+1. Josh Hursey - IBM (_Available from 8:30am-5pm Central_) (Added a :phone: icon next to the items I'd like to call in for, if possible)
+
 # Topics to discuss
 
-* Should we forward all `OMPI_` env vars from `mpirun` environments to started process environments?
+* :phone: Should we forward all `OMPI_` env vars from `mpirun` environments to started process environments?
   * If so, should we also for `ORTE_` and `OPAL_` env vars?
   * Or should we only forward `OMPI_MCA_` env vars?
     * NOTE: current master forwards all `OMPI_` env vars
   * Should we make a non-`OMPI_MCA_` prefix that we also forward, but something less than all of `OMPI_`?  (E.g., `OMPI_FORWARD_`, or something better)
   * What about non-OMPI MCA params (e.g., PMIX_MCA)?
     * Just envars, or do we add a registration function for cmd line support (e.g., -pmca foo x)?
-* We now have options for merging PRs:
+* :phone: We now have options for merging PRs:
   * Continue the way we do now (merge at current head)
   * Rebase and merge (i.e., much more of linear history)
   * Rebase and squash
   * ...?
-* Revisit this old discussion: should we continue cherry-picking from master to release branches?
+* :phone: Revisit this old discussion: should we continue cherry-picking from master to release branches?
   * The Git Way is usually to *merge* from master to release branches
     * (Artem) Few comments: my impression is that Git way is vice-versa (https://www.atlassian.com/git/tutorials/comparing-workflows#gitflow-workflow). It assumes following types of branches:
       * `develop` (**persistent**, where all new features go), 
@@ -63,38 +66,38 @@ Please add your name to the wiki list below if you are coming to the meeting:
 * Move the entire Open MPI web site behind a CDN?
   * If so, we can remove the mirrors program
 * Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
-* How to better track PRs across multiple release branches?
+* :phone: How to better track PRs across multiple release branches?
   * E.g., ensure it has already been merged to master
   * E.g., ensure that we merge at vX only when it has been merged at all desired versions < vX
   * One possibility: should we *always* make an issue, and put a tag on it for each version that a given PR is merged against?
   * Can this be automated via bot somehow?
-* Release branch status:
+* :phone: Release branch status:
   * v1.10
   * v2.0.x
   * v2.x (i.e., v2.1.x)
   * v3.0.x
-* Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
+* :phone: Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
    * Remove MPI symbols removed in MPI-3.0
    * Any other Binary incompatible changes we want to do for v4.0.x (ASAP)?
 * hwloc integration
   * Easy way to disable hwloc internals such as NVML from OMPI's configure?
   * How to deal with hwloc 2.0 ABI break (2 components?)
-* Can we get a NEWS decoration to commit messages on branches so that we know what to put in NEWS?
-* Proposal for OMPI signed-off-by policy:
+* :phone: Can we get a NEWS decoration to commit messages on branches so that we know what to put in NEWS?
+* :phone: Proposal for OMPI signed-off-by policy:
   1. Do not grandfather old commits
   1. If you cherry pick someone else's commit, you need to sign off
-* Threading model
+* :phone: Threading model
   - see https://github.com/pmix/pmix/pull/384
-* Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer?
-* Issue/old PR roundup, esp. for the v2.0.x and v2.1.x releases.
-* Fujitsu Status
+* :phone: Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer? (IBM volunteered)
+* :phone: Issue/old PR roundup, esp. for the v2.0.x and v2.1.x releases.
+* :phone: Fujitsu Status
   * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
   * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
-* Signal forwarding
+* :phone: Signal forwarding
   * Came up on the user list again, this time wanting a way to signal only child procs that call MPI_Init (and not any intermediate procs such as shell scripts)
   * Ralph added an MCA param to either hit only direct children, or all descendants of those children - but not exactly what the user requested
-* Remove CR from master before we branch for v4.0.x
-* Multithreaded Onesided - It's buggy, just fix bugs or refactor?
+* :phone: Remove CR from master before we branch for v4.0.x
+* :phone: Multithreaded Onesided - It's buggy, just fix bugs or refactor?
    * https://github.com/open-mpi/ompi/issues/2530
    * https://github.com/open-mpi/ompi/issues/2614
       * https://github.com/open-mpi/ompi/pull/2615
@@ -102,14 +105,14 @@ Please add your name to the wiki list below if you are coming to the meeting:
   * See https://github.com/open-mpi/ompi/issues/3705
   * Required reading before the discussion: https://github.com/open-mpi/ompi/wiki/Linkers
   * Remember: there *is* a workaround -- `--disable-dlopen` (i.e., cases 4 and 16 in the tables on that wiki).  But that doesn't help if the OS/distro installs a "case 2" Open MPI by default.
-* What is the plan for 4.0 and beyond regarding embedding of:
+* :phone: What is the plan for 4.0 and beyond regarding embedding of:
   * hwloc v2 and v1
   * libevent v2.1 and v2.0
   * pmix 2.0, 3.0, and 1.x
   * One suggestion: should we make the `external` components higher priority than the embedded components?  This might naturally start deprecating / phasing out the embedded versions.
-* What can we do about the fragility of the Jenkins infrastructure?
+* :phone: What can we do about the fragility of the Jenkins infrastructure?
   * It seems like one or more of the CI's is broken every week due to lost connections or changed protocols, thereby blocking all commits
-* PMIx working group meetings
+* :phone: PMIx working group meetings
   * Network
   * Tiered Storage
   * OpenMP/MPI coordination
