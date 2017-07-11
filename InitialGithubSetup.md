@@ -127,39 +127,7 @@ remote: Total 250629 (delta 206704), reused 250629 (delta 206704)
 Receiving objects: 100% (250629/250629), 67.77 MiB | 12.65 MiB/s, done.
 Resolving deltas: 100% (206704/206704), done.
 Checking connectivity... done.
-
-$ cd ompi
-
-$ git remote add release git@github.com:open-mpi/ompi-release.git
-
-$ git fetch release
-warning: no common commits
-remote: Counting objects: 231486, done.
-remote: Compressing objects: 100% (39315/39315), done.
-remote: Total 231486 (delta 191101), reused 231486 (delta 191101)
-Receiving objects: 100% (231486/231486), 62.70 MiB | 12.39 MiB/s, done.
-Resolving deltas: 100% (191101/191101), done.
-From github.com:open-mpi/ompi-release
- * [new branch]      v1.7       -> release/v1.7
- * [new branch]      v1.8       -> release/v1.8
 ```
-
-Now at this point we also want to create a user fork of
-`open-mpi/ompi-release` on the GitHub site.  This user fork will be used
-to submit pull requests back to the restricted release branches (e.g., 1.8 and
-1.9).  We can do this via the web interface by visiting:
-https://github.com/open-mpi/ompi-release/fork
-
-You can also do this with the `gh` command if you already installed it (**`goodell` is my username below, replace it with your github user name**):
-
-```sh
-$ gh repo --fork ompi-release --user open-mpi
-gh [info] Forking repo open-mpi/ompi-release on goodell/ompi-release
-gh [success] https://github.com/goodell/ompi-release
-
-$ git remote add goodell https://github.com/goodell/ompi-release
-```
-
 
 Workflow For Cherry-Pick Model
 ==============================
@@ -308,14 +276,12 @@ Fixing a Bug In Both `master` and `v1.8`
 
 ***A.K.A.*** Fixing a bug in master and then submitting a pull request to get it over to the appropriate release branch.
 
-### NOTE: THIS SECTION IS A BIT STALE; WE NO LONGER HAVE AN `ompi-release` REPO. THIS SECTION NEEDS TO BE UPDATED.
-
 In general, the sequence of steps are:
 
 1. Start by performing the steps in the previous subsection to fix the bug on `master`.
 1. Cherry pick the commit(s) to a topic branch created from the desired release branch (in your local clone).
-1. Push a topic branch containing these cherry-pick commits up to **your** personal Github fork of the `ompi-release` repo
-1. Submit a Pull Request to pull your commits to the official `ompi-release` repo
+1. Push a topic branch containing these cherry-pick commits up to **your** personal Github fork of the `ompi` repo
+1. Submit a Pull Request to pull your commits to one of the release branches in the official `ompi` repo
 1. When the pull request is complete, you can optionally delete the topic branch on your local and Github clones
 
 Here's an example showing how to create a topic branch for the v1.8
@@ -385,7 +351,7 @@ Continuing with the example...
 #####################################################
 
 # Push the topic to your personal Github fork
-# (remember: we made a fork of the ompi-release
+# (remember: we made a fork of the ompi
 # repo earlier in this tutorial)
 $ git push goodell topic/fix-examples-v1.8
 Counting objects: 14, done.
@@ -393,20 +359,20 @@ Delta compression using up to 32 threads.
 Compressing objects: 100% (8/8), done.
 Writing objects: 100% (8/8), 808 bytes | 0 bytes/s, done.
 Total 8 (delta 6), reused 0 (delta 0)
-To git@github.com:goodell/ompi-release.git
+To git@github.com:goodell/ompi.git
  * [new branch]      topic/fix-examples-v1.8 -> topic/fix-examples-v1.8
 ```
 
 Finally, you need to open a pull request to request that the Release
-Manager pull these commits to the official `ompi-release` repo.
+Manager pull these commits to the official `ompi` repo.
 
 You can do this in one of several ways:
 
-1. Via the web.  Goto https://github.com/goodell/ompi-release and click on "Compare & pull request".
+1. Via the web.  Goto https://github.com/goodell/ompi and click on "Compare & pull request".
 1. Via the command line:
 ```sh
 $ hub pull-request -m "fix examples" \
-    -b open-mpi/ompi-release:v1.8 \
+    -b open-mpi/ompi:v1.8 \
     -h goodell:topic/fix-examples-v1.8
 ```
 
@@ -414,7 +380,7 @@ or with 'gh' utility:
 
 ```sh
 $ gh pull-request -m "fix examples" \
-    -b open-mpi/ompi-release:v1.8 \
+    -b open-mpi/ompi:v1.8 \
     -h goodell:topic/fix-examples-v1.8
 ```
 
