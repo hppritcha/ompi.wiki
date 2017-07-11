@@ -71,7 +71,13 @@
 * Discussion
    * Need a better way to do NEWS and AUTHORS (should be able to totally automate AUTHORS)
    * Could cause merge conflicts if done in PRs, and then one would have to rebase (BAD).
-   * 
+   * People generally like NEWS, and the argument that developers should add NEWS worthy things to the NEWS file themselves in their PRs.
+   * We have full NEWS of all older releases in NEWS.
+       * REVISIT - doesn't this screw up the developer modifying this file also?  Or always pull NEWS from Master???
+   * AUTHORS - Jenkins can run 
+   
+
+
 #---
 
 * :phone: We now have options for merging PRs:
