@@ -154,6 +154,7 @@
   * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
   * Precedent?  libfabric was pre-released with Open MPI in Dec 2nd, 2014 and removed June 9th, 2015.
      * Temporary measure.
+  * DELAYED discussion until tomorrow.
 
 #----
 
