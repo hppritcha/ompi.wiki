@@ -46,12 +46,6 @@ Attending Remotely:
 
 # Topics to discuss
 
-* :phone: We now have options for merging PRs:
-  * Continue the way we do now (merge at current head)
-  * Rebase and merge (i.e., much more of linear history)
-  * Rebase and squash
-  * ...?
-
 * UCX packaging in OMPI sources (Mellanox)
   * Want this in OMPI v 4.0
   * Configuration prerequisites
@@ -203,3 +197,13 @@ Attending Remotely:
       * Github
  * ***RESOLVED:***
    * Leave the plans in place for all downloads going to S3 (not Github)
+
+* :phone: We now have options for merging PRs:
+  * Continue the way we do now (merge at current head)
+  * Rebase and merge (i.e., much more of linear history)
+  * Rebase and squash
+  * ***RESOLVED:***
+    * On master: ...
+      * Brian thinks rebase and merge is good
+      * Howard thinks merge @HEAD is good (i.e., what we do today)
+    * On release branches: continue merging @HEAD
