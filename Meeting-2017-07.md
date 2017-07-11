@@ -63,6 +63,12 @@ Attending Remotely:
     * This is not to say that we should follow this, one disadvantage I already see - not easy to support the old releases as release branches are eliminated after it stabilized. Just to keep in mind.
   * This puts more emphasis on master to be more stable.  But maybe with all of our new CI, master is more stable these days...?
   * There are pros, cons, and differences: e.g., things wouldn't go on master unless we intend to merge them to release branches.
+* UCX packaging in OMPI sources (Mellanox)
+  * Want this in OMPI v 4.0
+  * Configuration prerequisites
+    * When we turn it on (check available fabrics, tcp should be available soon, then UCX can be always on)
+  * How new versions are updated
+  * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
 * Move the entire Open MPI web site behind a CDN?
   * If so, we can remove the mirrors program
 * Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
@@ -129,12 +135,7 @@ Attending Remotely:
 * Automate reduction of symbol name pollution?
   * https://github.com/open-mpi/ompi/pull/3258
   * some CI to ensure MPI not in OPAL layer?
-* UCX packaging in OMPI sources (Mellanox)
-  * Want this in OMPI v 4.0
-  * Configuration prerequisites
-    * When we turn it on (check available fabrics, tcp should be available soon, then UCX can be always on)
-  * How new versions are updated
-  * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
+
 * SPI: Any updates / action items?
   * (This is an open question)
 * Other pending PR's that require any discussion...?
