@@ -291,15 +291,11 @@ commits we made in the previous section:
 ```sh
 #####################################################
 # Step 1: Fetch upstream commits from the release
-# branch
+# branch (well actually all branches in the ompi repo)
 #####################################################
 
-# The "release" in the command line below refers
-# to the git remote named "release" that we added
-# earlier in this tutorial via "git remote add
-# release ...".  It refers to the ompi-release repo.
 $ cd my-ompi-git-clone
-$ git fetch release
+$ git fetch origin
 ...
 
 #####################################################
@@ -308,7 +304,7 @@ $ git fetch release
 
 # Yes, you *must* make a topic branch just for
 # these commits
-$ git checkout -b topic/fix-examples-v1.8 release/v1.8
+$ git checkout -b topic/fix-examples-v1.8 origin/v1.8
 Branch topic/fix-examples-v1.8 set up to track remote branch v1.8 from release.
 Switched to a new branch 'topic/fix-examples-v1.8'
 
