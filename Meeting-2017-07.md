@@ -153,3 +153,5 @@ Attending Remotely:
   * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
 * SPI: Any updates / action items?
   * (This is an open question)
+* Other pending PR's that require any discussion...?
+  * ...
