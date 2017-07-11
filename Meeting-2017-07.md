@@ -81,7 +81,6 @@ Attending Remotely:
 * hwloc integration
   * Easy way to disable hwloc internals such as NVML from OMPI's configure?
   * How to deal with hwloc 2.0 ABI break (2 components?)
-* :phone: Can we get a NEWS decoration to commit messages on branches so that we know what to put in NEWS?
 * :phone: Proposal for OMPI signed-off-by policy:
   1. Do not grandfather old commits
   1. If you cherry pick someone else's commit, you need to sign off
@@ -187,3 +186,7 @@ Attending Remotely:
     * NEWS: this is a problem.  Want to change this to only top-level / broad-strokes of features.  Do not include individual bug fixes -- there will be a line in there saying "Here's the URL where all the Github fixed issues and PRs can be found for this release".
       * Big change: RM's will not assemble NEWS.  If a dev wants an item in NEWS, they need to PR it.
     * Commit messages: we need to get better about "Reported by ___helpful user___" in commit messages.  If we're not going to cite people in NEWS any more, then we want to make sure to cite them in commit messages.
+
+* :phone: Can we get a NEWS decoration to commit messages on branches so that we know what to put in NEWS?
+  * ***RESOLVED:***
+    * This is now moot, per above.
