@@ -138,3 +138,4 @@ Attending Remotely:
     * When we turn it on (check available fabrics, tcp should be available soon, then UCX can be always on)
   * How new versions are updated
   * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
+* Mark Allen's namespace pollution PR: https://github.com/open-mpi/ompi/pull/3258
