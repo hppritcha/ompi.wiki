@@ -79,9 +79,15 @@
          * script need mailcap that lives in ompi.
          * git username / email.
          * Organization list.
-      *  
+      * Some drawbacks to organization list.
+      * Generally like people to just auto-generate list.
+      * When you clone, won't get AUTHORS, might be some legal.
+* Brian has some fix on how to make nightly build tarballs, and he will PR these to hwloc and Pmix.
+   * The goal is that everyone who has open mpi community access should have access to login to jenkins.
 
-   
+# CI
+   * Open MPI does some CI on each
+   * 
 
 
 #---
