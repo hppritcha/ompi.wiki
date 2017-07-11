@@ -82,9 +82,9 @@
 * Discussion
    * Need a better way to do NEWS and AUTHORS (should be able to totally automate AUTHORS)
    * Could cause merge conflicts if done in PRs, and then one would have to rebase (BAD).
-   * People generally like NEWS, and the argument that developers should add NEWS worthy things to the NEWS file themselves in their PRs.
+   * Can we get a NEWS decoration to commit messages on branches so that we know what to put in NEWS?
+      * People generally like the idea that developers should add NEWS worthy things to the NEWS file themselves in their PRs.
    * We have full NEWS of all older releases in NEWS.
-       * REVISIT - doesn't this screw up the developer modifying this file also?  Or always pull NEWS from Master???
    * AUTHORS - Jenkins can run a script and auto-commit to release or create a PR.
       * Alternate - what if we just commit the script, and not the AUTHORS file, What if that just ends up tarball?
          * script need mailcap that lives in ompi.
@@ -180,7 +180,6 @@
 * hwloc integration
   * Easy way to disable hwloc internals such as NVML from OMPI's configure?
   * How to deal with hwloc 2.0 ABI break (2 components?)
-* :phone: Can we get a NEWS decoration to commit messages on branches so that we know what to put in NEWS?
 * :phone: Proposal for OMPI signed-off-by policy:
   1. Do not grandfather old commits
   1. If you cherry pick someone else's commit, you need to sign off
