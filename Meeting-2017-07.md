@@ -64,13 +64,6 @@ Attending Remotely:
   * E.g., ensure that we merge at vX only when it has been merged at all desired versions < vX
   * One possibility: should we *always* make an issue, and put a tag on it for each version that a given PR is merged against?
   * Can this be automated via bot somehow?
-* :phone: Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
-   * Remove MPI symbols removed in MPI-3.0
-      - Can we do this in a way to default to being a compiler error (showing the exact file / linenumber of removed symbol).
-      - Any value in providing a non-default way to turn this into a warning to allow customers to make progress without changing their code?  Many of these changes are straight forward, is this even worth the effort?
-   * Any other Binary incompatible changes we want to do for v4.0.x (ASAP)?
-   * (Artem) List of features for 4.0
-   * (Artem) What PMIx version is planned.
 * :phone: Proposal for OMPI signed-off-by policy:
   1. Do not grandfather old commits
   1. If you cherry pick someone else's commit, you need to sign off
@@ -78,21 +71,13 @@ Attending Remotely:
   - see https://github.com/pmix/pmix/pull/384
 * :phone: Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer? (IBM volunteered)
 * :phone: Issue/old PR roundup, esp. for the v2.0.x and v2.1.x releases.
-* :phone: Fujitsu Status
-  * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
-  * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
 * :phone: Signal forwarding
   * Came up on the user list again, this time wanting a way to signal only child procs that call MPI_Init (and not any intermediate procs such as shell scripts)
   * Ralph added an MCA param to either hit only direct children, or all descendants of those children - but not exactly what the user requested
-* :phone: Remove CR from master before we branch for v4.0.x
 * :phone: Multithreaded Onesided - It's buggy, just fix bugs or refactor?
    * https://github.com/open-mpi/ompi/issues/2530
    * https://github.com/open-mpi/ompi/issues/2614
       * https://github.com/open-mpi/ompi/pull/2615
-* THURSDAY/SO GEORGE CAN BE HERE: Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
-  * See https://github.com/open-mpi/ompi/issues/3705
-  * Required reading before the discussion: https://github.com/open-mpi/ompi/wiki/Linkers
-  * Remember: there *is* a workaround -- `--disable-dlopen` (i.e., cases 4 and 16 in [the tables on that wiki](https://github.com/open-mpi/ompi/wiki/Linkers)).  But that doesn't help if the OS/distro installs a "case 2" Open MPI by default.
 * :phone: What is the plan for 4.0 and beyond regarding embedding of:
   * hwloc v2 and v1
     * Easy way to disable hwloc internals such as NVML from OMPI's configure?
@@ -100,12 +85,6 @@ Attending Remotely:
   * libevent v2.1 and v2.0
   * pmix 2.0, 3.0, and 1.x
   * One suggestion: should we make the `external` components higher priority than the embedded components?  This might naturally start deprecating / phasing out the embedded versions.
-* :phone: PMIx working group meetings
-  * Network
-  * Tiered Storage
-  * OpenMP/MPI coordination
-  * Language bindings as apps begin using PMIx? (Ralph volunteers to do Fortran!)
-* Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
 * Strict C99 stuff (e.g., pointer to constant)
   * Per Paul Hargrove's discovery; adapted in PR https://github.com/open-mpi/ompi/pull/3813
   * Note: there's non-C99 elsewhere in OMPI (i.e., if you enable "strict C99", OPAL fails to compile in at least a few places)
@@ -125,6 +104,29 @@ Attending Remotely:
     * It seems like one or more of the CI's is broken every week due to lost connections or changed protocols, thereby blocking all commits.
   * Other random CI updates
 
+## Thursday
+
+* :phone: MAYBE THURSDAY/GEORGE Fujitsu Status
+  * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
+  * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
+* :phone: THURSDAY/GEORGE Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
+   * Remove MPI symbols removed in MPI-3.0
+      - Can we do this in a way to default to being a compiler error (showing the exact file / linenumber of removed symbol).
+      - Any value in providing a non-default way to turn this into a warning to allow customers to make progress without changing their code?  Many of these changes are straight forward, is this even worth the effort?
+   * Any other Binary incompatible changes we want to do for v4.0.x (ASAP)?
+   * (Artem) List of features for 4.0
+   * (Artem) What PMIx version is planned.
+* :phone: THURSDAY/GEORGE Remove CR from master before we branch for v4.0.x
+* THURSDAY/SO GEORGE CAN BE HERE: Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
+  * See https://github.com/open-mpi/ompi/issues/3705
+  * Required reading before the discussion: https://github.com/open-mpi/ompi/wiki/Linkers
+  * Remember: there *is* a workaround -- `--disable-dlopen` (i.e., cases 4 and 16 in [the tables on that wiki](https://github.com/open-mpi/ompi/wiki/Linkers)).  But that doesn't help if the OS/distro installs a "case 2" Open MPI by default.
+* :phone: THURSDAY/GEORGE PMIx working group meetings
+  * Network
+  * Tiered Storage
+  * OpenMP/MPI coordination
+  * Language bindings as apps begin using PMIx? (Ralph volunteers to do Fortran!)
+* THURSDAY/GEORGE Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
 
 # Done
 
