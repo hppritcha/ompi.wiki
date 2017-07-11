@@ -42,6 +42,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 
 Attending Remotely:
 1. Josh Hursey - IBM (_Available from 8:30am-5pm Central_) (Added a :phone: icon next to the items I'd like to call in for, if possible)
+2. David Bernholdt - ORNL (_around other commitments_)
 
 # Topics to discuss
 
