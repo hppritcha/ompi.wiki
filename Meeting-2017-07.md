@@ -58,6 +58,7 @@ Attending Remotely:
     * When we turn it on (check available fabrics, tcp should be available soon, then UCX can be always on)
   * How new versions are updated
   * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
+* (Artem) UCX/OSC component status update (ready for PR)
 * Move the entire Open MPI web site behind a CDN?
   * If so, we can remove the mirrors program
 * Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
@@ -120,7 +121,6 @@ Attending Remotely:
   * (This is an open question)
 * Other pending PR's that require any discussion...?
   * (Artem) https://github.com/open-mpi/ompi/pull/3790
-  * (Artem) UCX/OSC component status update (ready for PR)
   * ...
 
 * :phone: CI:
