@@ -63,7 +63,6 @@
   * Rebase and merge (i.e., much more of linear history)
   * Rebase and squash
   * ...?
-* :phone: [George & Nathan] IMB Unidir_Get with Vader issue - https://github.com/open-mpi/ompi/issues/3821
 * :phone: Revisit this old discussion: should we continue cherry-picking from master to release branches?
   * The Git Way is usually to *merge* from master to release branches
     * (Artem) Few comments: my impression is that Git way is vice-versa (https://www.atlassian.com/git/tutorials/comparing-workflows#gitflow-workflow). It assumes following types of branches:
