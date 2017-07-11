@@ -74,7 +74,13 @@
    * People generally like NEWS, and the argument that developers should add NEWS worthy things to the NEWS file themselves in their PRs.
    * We have full NEWS of all older releases in NEWS.
        * REVISIT - doesn't this screw up the developer modifying this file also?  Or always pull NEWS from Master???
-   * AUTHORS - Jenkins can run 
+   * AUTHORS - Jenkins can run a script and auto-commit to release or create a PR.
+      * Alternate - what if we just commit the script, and not the AUTHORS file, What if that just ends up tarball?
+         * script need mailcap that lives in ompi.
+         * git username / email.
+         * Organization list.
+      *  
+
    
 
 
