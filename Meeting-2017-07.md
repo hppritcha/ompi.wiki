@@ -175,3 +175,12 @@ Attending Remotely:
   * v3.0.x
   * ***RESOLVED:***
     * Talked through all of these -- basically the normal content of a Tuesday webex.
+
+* Release processes / Brian
+  * ***RESOLVED:***
+    * Coming soon: make nightly and release tarballs exactly the same
+    * AUTHORS: we should automate these updates.  Brian will work on this.
+      * should we keep the orgs in there?  It's somewhat of a pain.  And it's also a bit of a relic -- from before we did the "signed off by" stuff.
+      * Should we remove it from git and just auto-generate the file during `make dist`?  Yes, this seems like a good idea.
+    * NEWS: this is a problem.  Want to change this to only top-level / broad-strokes of features.  Do not include individual bug fixes -- there will be a line in there saying "Here's the URL where all the Github fixed issues and PRs can be found for this release".
+    * Commit messages: we need to get better about "Reported by ___helpful user___" in commit messages.  If we're not going to cite people in NEWS any more, then we want to make sure to cite them in commit messages.
