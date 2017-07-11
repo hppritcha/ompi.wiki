@@ -1,9 +1,20 @@
 # Face to Face - July 11, 2017
 
 ## Attendees: 
-*
-*
-*
+* Ralph Castain (Intel)
+* Jeff Squyres (Cisco)
+* Brian Barrett (AWS) [only Tuesday and Wednesday]
+* Mohan Gandhi (AWS)
+* Shinji Sumimoto (Fujitsu)
+* Takahiro Kawashima (Fujitsu)
+* Nathan Hjelm (LANL)
+* Howard Prichard (LANL)
+* George Bosilca (UTK) [at least partially] (I hope we get the good half)
+* Edgar Gabriel (UH)
+* Artem Polyakov (Mellanox)
+* Matthew Dosanjh (SNL)
+* Geoff Paulsen (IBM)
+* Geoffroy Vallee (ORNL)
 
 # First starting off with normal weekly
 * v1.10 - lets move this to unsupported.
