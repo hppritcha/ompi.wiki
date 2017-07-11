@@ -82,6 +82,8 @@ Attending Remotely:
       - Can we do this in a way to default to being a compiler error (showing the exact file / linenumber of removed symbol).
       - Any value in providing a non-default way to turn this into a warning to allow customers to make progress without changing their code?  Many of these changes are straight forward, is this even worth the effort?
    * Any other Binary incompatible changes we want to do for v4.0.x (ASAP)?
+   * (Artem) List of features for 4.0
+   * (Artem) What PMIx version is planned.
 * hwloc integration
   * Easy way to disable hwloc internals such as NVML from OMPI's configure?
   * How to deal with hwloc 2.0 ABI break (2 components?)
