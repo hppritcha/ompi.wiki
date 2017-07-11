@@ -78,9 +78,6 @@ Attending Remotely:
    * Any other Binary incompatible changes we want to do for v4.0.x (ASAP)?
    * (Artem) List of features for 4.0
    * (Artem) What PMIx version is planned.
-* hwloc integration
-  * Easy way to disable hwloc internals such as NVML from OMPI's configure?
-  * How to deal with hwloc 2.0 ABI break (2 components?)
 * :phone: Proposal for OMPI signed-off-by policy:
   1. Do not grandfather old commits
   1. If you cherry pick someone else's commit, you need to sign off
@@ -105,6 +102,8 @@ Attending Remotely:
   * Remember: there *is* a workaround -- `--disable-dlopen` (i.e., cases 4 and 16 in [the tables on that wiki](https://github.com/open-mpi/ompi/wiki/Linkers)).  But that doesn't help if the OS/distro installs a "case 2" Open MPI by default.
 * :phone: What is the plan for 4.0 and beyond regarding embedding of:
   * hwloc v2 and v1
+    * Easy way to disable hwloc internals such as NVML from OMPI's configure?
+    * How to deal with hwloc 2.0 ABI break (2 components?)
   * libevent v2.1 and v2.0
   * pmix 2.0, 3.0, and 1.x
   * One suggestion: should we make the `external` components higher priority than the embedded components?  This might naturally start deprecating / phasing out the embedded versions.
