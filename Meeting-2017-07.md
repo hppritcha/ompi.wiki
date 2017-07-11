@@ -126,3 +126,6 @@ Attending Remotely:
   * Do we really care about strict C99?
 * MPI_File backing file location
   * https://github.com/open-mpi/ompi/pull/3739
+* Automate reduction of symbol name pollution?
+  * https://github.com/open-mpi/ompi/pull/3258
+  * some CI to ensure MPI not in OPAL layer?
