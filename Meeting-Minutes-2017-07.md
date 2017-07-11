@@ -1,6 +1,11 @@
 # Face to Face - July 11, 2017
 
-1. First starting off with normal weekly
+## Attendees: 
+*
+*
+*
+
+# First starting off with normal weekly
 * v1.10 - lets move this to unsupported.
    * stop making nightly tarballs.
 * v2.0.x and v2.1.x
@@ -54,7 +59,19 @@
   * some way during configuration for components to register prefixes for mpirun to forward.
      * Will handle multiple prefixes.
   * Ralph will write something up, and we can discuss in PR.
-
+## Brian Discusses some Release process.
+   * Demonstrates how to build release tarball through Jenkins.
+   * Proposal is to build a release tarball from a nightly tarball.
+      * This used to be hard to release not from tip of release.
+   * Today building nightly tarballs is still somewhat differently.
+   * Wanna fix www git repo (it's 5 or 6 GB, should be 5 or 6 MB).
+   * About 2-3 weeks away from building release tarballs exactly the same as nightly.
+   * Instead of cron, Brian would propose we use Jenkins to build.
+   * Need to make building the tarballs the "same" between nightlies and release.
+* Discussion
+   * Need a better way to do NEWS and AUTHORS (should be able to totally automate AUTHORS)
+   * Could cause merge conflicts if done in PRs, and then one would have to rebase (BAD).
+   * 
 #---
 
 * :phone: We now have options for merging PRs:
