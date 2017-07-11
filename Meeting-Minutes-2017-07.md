@@ -42,8 +42,10 @@
       * Brian will look at hargroves tonight, and come back with a list... most of these either blockers or documentation items.
    * Do another RC tomorrow and get feedback.
 
-# ----
+# ---
 # Discussion
+# ---
+
 ## :phone: Should we forward all `OMPI_` env vars from `mpirun` environments to started process environments?
   * If so, should we also for `ORTE_` and `OPAL_` env vars?
   * Or should we only forward `OMPI_MCA_` env vars?
