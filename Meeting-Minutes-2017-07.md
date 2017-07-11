@@ -85,9 +85,10 @@
 * Brian has some fix on how to make nightly build tarballs, and he will PR these to hwloc and Pmix.
    * The goal is that everyone who has open mpi community access should have access to login to jenkins.
 
-# CI
+# CI - Brian shows off some Jenkins fun.
    * Open MPI does some CI on each commit.
-   * 
+   * looking at jenkins.  Multijob project open-mpi.pull_request
+      * 
 
 
 #---
