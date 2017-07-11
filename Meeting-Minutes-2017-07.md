@@ -9,7 +9,7 @@
 * Takahiro Kawashima (Fujitsu)
 * Nathan Hjelm (LANL)
 * Howard Prichard (LANL)
-* George Bosilca (UTK) [at least partially] (I hope we get the good half)
+* George Bosilca (UTK) [at least partially]
 * Edgar Gabriel (UH)
 * Artem Polyakov (Mellanox)
 * Matthew Dosanjh (SNL)
