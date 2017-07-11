@@ -25,9 +25,10 @@
       * Brian will look at hargroves tonight, and come back with a list... most of these either blockers or documentation items.
    * Do another RC tomorrow and get feedback.
 
+# Topics
+   * 
 # ----
 # Topics to discuss
-
 * :phone: Should we forward all `OMPI_` env vars from `mpirun` environments to started process environments?
   * If so, should we also for `ORTE_` and `OPAL_` env vars?
   * Or should we only forward `OMPI_MCA_` env vars?
@@ -35,6 +36,24 @@
   * Should we make a non-`OMPI_MCA_` prefix that we also forward, but something less than all of `OMPI_`?  (E.g., `OMPI_FORWARD_`, or something better)
   * What about non-OMPI MCA params (e.g., PMIX_MCA)?
     * Just envars, or do we add a registration function for cmd line support (e.g., -pmca foo x)?
+  * PMIx based resource managers are using a mechnaism to allow us to do whatever we want to do before they launch the job.
+     * Intel is using this to set the PSM2 security tolken, and the resource manager propagates that.
+     * COuld use this mechanism for PMIx to read this conf file to understand what env vars to ask PMIx resource manager to propagate.  This would be the portable way to do this.
+  * With MPIRUN, there are lots of ways to do this.
+  * SLURM has a conf file to tell it what env to propagate.  SLURM out of the box doesn't do this.
+  * There are environment variables that people are setting that are not OMPI_ env variables, for example SLURM plugin doesn't know to pull THOSE env vars.
+  * If you have multiple MCA components, do we allow for multiple types of command line options, for example:
+     * -mca - open mpi MCA components.
+     * -pmca - pmix MCA components.
+  * Two pieces:
+     1. Have env pattern; PMIX_MCA-*
+     1. mpirun -mca rmpas_base verbose 5 - now want to set a PMIX mca parameter?
+        * Do we want to provide this command line propagation?
+        * Nathan's proposal --pmix-mca ---  just turn the string before the -mca to uppercase and set that.
+  * 
+
+#---
+
 * :phone: We now have options for merging PRs:
   * Continue the way we do now (merge at current head)
   * Rebase and merge (i.e., much more of linear history)
