@@ -58,7 +58,7 @@ Generic Git information:
 
 ## Engineering / developer meetings
 * [[Week of Jul 11, 2017, Chicago, IL USA|Meeting-2017-07]]
-   * [[Meeting Minutes - Geoff|Meeting-2017-07]]
+   * [[Meeting Minutes - Geoff|Meeting-Minutes-2017-07]]
 * [[Week of Jan 23, 2017, San Jose, CA USA|Meeting-2017-01]]
    * [[Meeting Minutes - Geoff|Meeting-Minutes-2017-01]]
 * [[Aug 16-18, 2016, Dallas, TX USA|Meeting-2016-08]]
