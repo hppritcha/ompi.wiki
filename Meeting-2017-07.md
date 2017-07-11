@@ -46,6 +46,8 @@ Attending Remotely:
 
 # Topics to discuss
 
+* Howard's bug scrub / issue roundup
+
 * UCX packaging in OMPI sources (Mellanox)
   * Want this in OMPI v 4.0
   * Configuration prerequisites
@@ -87,7 +89,7 @@ Attending Remotely:
    * https://github.com/open-mpi/ompi/issues/2530
    * https://github.com/open-mpi/ompi/issues/2614
       * https://github.com/open-mpi/ompi/pull/2615
-* Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
+* THURSDAY/SO GEORGE CAN BE HERE: Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
   * See https://github.com/open-mpi/ompi/issues/3705
   * Required reading before the discussion: https://github.com/open-mpi/ompi/wiki/Linkers
   * Remember: there *is* a workaround -- `--disable-dlopen` (i.e., cases 4 and 16 in [the tables on that wiki](https://github.com/open-mpi/ompi/wiki/Linkers)).  But that doesn't help if the OS/distro installs a "case 2" Open MPI by default.
