@@ -15,3 +15,7 @@ Face to Face - July 11, 2017
       * vader, ugenie, openib all support rget.
    * The fix is to remove the fragmentation,  but this ruins the BTL pipelining.
    * It LOOKs like it's under the eager limit, but really, it was much bigger, but when you look it, the size is wrong.
+* Schedule for v3.0.0 - Originally was scheduled for June.
+   * Took a little longer on getting PMIx, and testing infrastructure.
+   * Will talk later about testing tarballs for release, rather than git clone.
+   * Howard will nping Vidia on testing.
