@@ -51,6 +51,10 @@
         * Do we want to provide this command line propagation?
         * Nathan's proposal --pmix-mca ---  just turn the string before the -mca to uppercase and set that.
   * Some discussion about RegEx package for describing what to propagate.
+  * SLURM always forwards everything, except a few tricky env vars.
+  * some way during configuration for components to register prefixes for mpirun to forward.
+     * Will handle multiple prefixes.
+  * Ralph will write something up, and we can discuss in PR.
 
 #---
 
