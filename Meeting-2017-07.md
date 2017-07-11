@@ -11,6 +11,12 @@ Cisco, Chicago (pretty much directly next to O'Hare airport, [google maps link](
 West Office Center,
 Rosemont, Illinois 60018
 
+We are in the "Midway" conference room, which is *outside* Cisco reception.
+
+Meaning: you don't have to check-in with reception / get a badge.
+
+Just take the first hallway off to your left and Midway is clearly marked immediately on the left.
+
 # Attendees
 
 *There are no registration fees to attend this meeting.*
