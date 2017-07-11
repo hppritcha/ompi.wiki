@@ -115,8 +115,15 @@ Attending Remotely:
   * libevent v2.1 and v2.0
   * pmix 2.0, 3.0, and 1.x
   * One suggestion: should we make the `external` components higher priority than the embedded components?  This might naturally start deprecating / phasing out the embedded versions.
-* :phone: What can we do about the fragility of the Jenkins infrastructure?
-  * It seems like one or more of the CI's is broken every week due to lost connections or changed protocols, thereby blocking all commits
+* :phone: CI:
+  * What can we do about the fragility of the Jenkins infrastructure?
+    * It seems like one or more of the CI's is broken every week due to lost connections or changed protocols, thereby blocking all commits.
+  * Other random CI updates
+  * Release process updates
+    * Where should Open MPI downloads be:
+      * OMPI web site (probably not)
+      * S3
+      * Github
 * :phone: PMIx working group meetings
   * Network
   * Tiered Storage
@@ -138,4 +145,5 @@ Attending Remotely:
     * When we turn it on (check available fabrics, tcp should be available soon, then UCX can be always on)
   * How new versions are updated
   * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
-* Mark Allen's namespace pollution PR: https://github.com/open-mpi/ompi/pull/3258
+* SPI: Any updates / action items?
+  * (This is an open question)
