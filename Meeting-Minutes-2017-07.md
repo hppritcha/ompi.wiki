@@ -96,10 +96,40 @@
 * Brian has some fix on how to make nightly build tarballs, and he will PR these to hwloc and Pmix.
    * The goal is that everyone who has open mpi community access should have access to login to jenkins.
 
-# CI - Brian shows off some Jenkins fun.
+## CI - Brian shows off some Jenkins fun.
    * Open MPI does some CI on each commit.
    * looking at jenkins.  Multijob project open-mpi.pull_request
       * 
+
+# Lunch - Mexican.  Thanks Amazon!
+
+## The git way
+* Now that we've been using git for a while, lets re discuss how we want to handle release branches.
+* Two models to discuss:
+   1. Everyone PRs to master, and then we MERGE to release branches.  Possibly additional commits on release branch to update versions, etc.
+   2. A model where bugfixes go onto release branches and are merged back to master, and new features go onto master.
+* Brian's v3.0 experiences.
+   * Goal should be to keep release branch shorter (perhaps 1 month?)
+   * Need to get developers to be 'okay' with reverting commits that cause failures.
+   * Cherry picking during v3.0.0 has been painful because we broke ABI compatibility, which made cherry-picking painful. 
+
+* :phone: We now have options for merging PRs:
+  * Continue the way we do now (merge at current head)
+  * Rebase and merge (i.e., much more of linear history)
+  * Rebase and squash
+  * ...?
+* :phone: Revisit this old discussion: should we continue cherry-picking from master to release branches?
+  * The Git Way is usually to *merge* from master to release branches
+    * (Artem) Few comments: my impression is that Git way is vice-versa (https://www.atlassian.com/git/tutorials/comparing-workflows#gitflow-workflow). It assumes following types of branches:
+      * `develop` (**persistent**, where all new features go), 
+      * `master` (**persistent**, where all the releases are, each marked with the tag)
+      * `feature` (**temporal**, branched from `develop`, merged back: for the temp work on new feature)
+      * `hotfix` (**temporal**, branched from `master`, merged back: to fix post-release bugs). (!) Once the `hotfix` is merged to `master`, `master` is merged back to `develop`, **not vice-versa** to keep `develop` consistent with `master`.
+      * `release` (**temporal**, branched from `develop`, merger to `master`: to harden before next release)
+    * Currently: a) our `master` = `developer`; b) we don't have `master` equivalent; c) we keep `release` branches which force us to do cherry-picking and we sometimes have problems with lost commits.
+    * This is not to say that we should follow this, one disadvantage I already see - not easy to support the old releases as release branches are eliminated after it stabilized. Just to keep in mind.
+  * This puts more emphasis on master to be more stable.  But maybe with all of our new CI, master is more stable these days...?
+  * There are pros, cons, and differences: e.g., things wouldn't go on master unless we intend to merge them to release branches.
 
 
 #---
