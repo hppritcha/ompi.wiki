@@ -112,6 +112,12 @@
    * Goal should be to keep release branch shorter (perhaps 1 month?)
    * Need to get developers to be 'okay' with reverting commits that cause failures.
    * Cherry picking during v3.0.0 has been painful because we broke ABI compatibility, which made cherry-picking painful. 
+* One of IBM's pain points is the "bugfixes must go to master first"
+   * reasons for that requirement:
+      * Keeps discussion in one place (on the master PR, do that one first).
+      * Have to go to master anyway.
+
+
 
 * :phone: We now have options for merging PRs:
   * Continue the way we do now (merge at current head)
