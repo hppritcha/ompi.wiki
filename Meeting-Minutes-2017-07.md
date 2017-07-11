@@ -42,9 +42,8 @@
       * Brian will look at hargroves tonight, and come back with a list... most of these either blockers or documentation items.
    * Do another RC tomorrow and get feedback.
 
-
 # ----
-# Topics to discuss
+# Discussion
 ## :phone: Should we forward all `OMPI_` env vars from `mpirun` environments to started process environments?
   * If so, should we also for `ORTE_` and `OPAL_` env vars?
   * Or should we only forward `OMPI_MCA_` env vars?
@@ -117,7 +116,11 @@
    * reasons for that requirement:
       * Keeps discussion in one place (on the master PR, do that one first).
       * Have to go to master anyway.
-
+* Discussion about how to query MTT database to get info about "is the product better today than yesterday"
+* Next MTT discuss:
+   * having MTT submitters use the new Restful API approach (cisco, Amazon, and IBM volunteered to test this first.
+   * Next MTT meeting discuss if we want to go with known failure file, or a do-not-run.
+   * 
 
 
 * :phone: We now have options for merging PRs:
