@@ -25,7 +25,7 @@ Fill in a good title for the issue.  This should be a one-sentence/phrase concis
 
 ### Body
 
-Also fill in a good full description for the bug.  *Include as much information as possible! *  No developer has ever said, "Wow, this guy included too much information on the ticket."  Remember that we are not sitting there at your console to see the problem and therefore have no context other than what you include on the bug.  So include information.  Lots of it.  For example, be sure to include at least the following:
+Also fill in a good full description for the bug.  *Include as much information as possible!*  No developer has ever said, "Wow, this guy included too much information on the ticket."  Remember that we are not sitting there at your console to see the problem and therefore have no context other than what you include on the bug.  So include information.  Lots of it.  For example, be sure to include at least the following:
 
 * [Use Github Markdown wiki syntax](https://guides.github.com/features/mastering-markdown/).
 * What version of Open MPI you are using (e.g., a release version, or a Git branch and tag or hash).  If this problem spans more than one version, include all versions that you are aware of where the problem occurs (or, conversely, state that you have not tested / do not know if the problem occurs in other versions, etc.).
