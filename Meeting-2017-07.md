@@ -46,13 +46,6 @@ Attending Remotely:
 
 # Topics to discuss
 
-* :phone: Should we forward all `OMPI_` env vars from `mpirun` environments to started process environments?
-  * If so, should we also for `ORTE_` and `OPAL_` env vars?
-  * Or should we only forward `OMPI_MCA_` env vars?
-    * NOTE: current master forwards all `OMPI_` env vars
-  * Should we make a non-`OMPI_MCA_` prefix that we also forward, but something less than all of `OMPI_`?  (E.g., `OMPI_FORWARD_`, or something better)
-  * What about non-OMPI MCA params (e.g., PMIX_MCA)?
-    * Just envars, or do we add a registration function for cmd line support (e.g., -pmca foo x)?
 * :phone: We now have options for merging PRs:
   * Continue the way we do now (merge at current head)
   * Rebase and merge (i.e., much more of linear history)
@@ -140,8 +133,6 @@ Attending Remotely:
   * Per Paul Hargrove's discovery; adapted in PR https://github.com/open-mpi/ompi/pull/3813
   * Note: there's non-C99 elsewhere in OMPI (i.e., if you enable "strict C99", OPAL fails to compile in at least a few places)
   * Do we really care about strict C99?
-* MPI_File backing file location
-  * https://github.com/open-mpi/ompi/pull/3739
 * Automate reduction of symbol name pollution?
   * https://github.com/open-mpi/ompi/pull/3258
   * some CI to ensure MPI not in OPAL layer?
@@ -159,6 +150,25 @@ Attending Remotely:
 # Done
 
 * :phone: [George & Nathan] IMB Unidir_Get with Vader issue - https://github.com/open-mpi/ompi/issues/3821
-  * @hjelmn to look at this in the immediate future
-  * This is a blocker for v3.0.0
-  * May also necessitate a release in v2.0.x and v2.1.x -- need to investigate further
+  * ***RESOLVED:***
+    * @hjelmn to look at this in the immediate future
+    * This is a blocker for v3.0.0
+    * May also necessitate a release in v2.0.x and v2.1.x -- need to investigate further
+
+* :phone: Should we forward all `OMPI_` env vars from `mpirun` environments to started process environments?
+  * If so, should we also for `ORTE_` and `OPAL_` env vars?
+  * Or should we only forward `OMPI_MCA_` env vars?
+    * NOTE: current master forwards all `OMPI_` env vars
+  * Should we make a non-`OMPI_MCA_` prefix that we also forward, but something less than all of `OMPI_`?  (E.g., `OMPI_FORWARD_`, or something better)
+  * What about non-OMPI MCA params (e.g., PMIX_MCA)?
+    * Just envars, or do we add a registration function for cmd line support (e.g., -pmca foo x)?
+  * ***RESOLVED:***
+    * Yes, we want to forward non-OMPI_MCA env vars.
+    * Ralph: 
+      * Will make a PR that will enable components to register what env vars they want forwarded.  At max, we will support a single `*` for a wildcard (not full regexps) -- e.g. `PSM2_*` -- for forwarding all names that match.
+      * Will probably be something like: a component that wants to register for this stuff will write something to a text file somewhere (e.g., write `PSM2_*` to a text file somewhere) that ORTE/PMIX/whatever will see later and do the forward.  This makes it possible for `orterun` to forward whatever env vars it needs to, without having to open all their corresponding components (e.g., `orterun` doesn't know anything about PSM2 components, but can still forward PSM2 env vars.
+
+* MPI_File backing file location
+  * https://github.com/open-mpi/ompi/pull/3739
+  * ***RESOLVED:***
+    * Ralph and Edgar talked -- added a note to the above issue.
