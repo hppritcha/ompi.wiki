@@ -118,9 +118,9 @@
       * Have to go to master anyway.
 * Discussion about how to query MTT database to get info about "is the product better today than yesterday"
 * Next MTT discuss:
-   * having MTT submitters use the new Restful API approach (cisco, Amazon, and IBM volunteered to test this first.
+   * Having MTT submitters use the new Restful API approach (cisco, Amazon, and IBM volunteered to test this first.
    * Next MTT meeting discuss if we want to go with known failure file, or a do-not-run.
-   * 
+   * Figure out if and how to drive failure results to 0, so that we can trigger on failures.
 
 
 * :phone: We now have options for merging PRs:
