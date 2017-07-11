@@ -10,6 +10,7 @@ Open MPI Git / Github usage:
 * [[Initial GitHub setup|InitialGitHubSetup]]
 * [[Open MPI's Git repositories on Github|GithubRepos]]
 * [[Open MPI Git best practices|GitBestPractices]]
+* [[Open MPI's Pull Request best practices|GitHubPullRequestBestPractices]]
 * [[How to make Git (Github) commit messages affect Github issues|GithubCommitMessages]]
 * [[How to submit a bug or enhancement|SubmittingBugs]]
 * [[How to submit a pull request (i.e., move code to a release branch)|SubmittingPullRequests]]
