@@ -28,7 +28,7 @@
 
 # ----
 # Topics to discuss
-* :phone: Should we forward all `OMPI_` env vars from `mpirun` environments to started process environments?
+## :phone: Should we forward all `OMPI_` env vars from `mpirun` environments to started process environments?
   * If so, should we also for `ORTE_` and `OPAL_` env vars?
   * Or should we only forward `OMPI_MCA_` env vars?
     * NOTE: current master forwards all `OMPI_` env vars
