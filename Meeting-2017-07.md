@@ -71,11 +71,6 @@ Attending Remotely:
   * E.g., ensure that we merge at vX only when it has been merged at all desired versions < vX
   * One possibility: should we *always* make an issue, and put a tag on it for each version that a given PR is merged against?
   * Can this be automated via bot somehow?
-* :phone: Release branch status:
-  * v1.10
-  * v2.0.x
-  * v2.x (i.e., v2.1.x)
-  * v3.0.x
 * :phone: Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
    * Remove MPI symbols removed in MPI-3.0
       - Can we do this in a way to default to being a compiler error (showing the exact file / linenumber of removed symbol).
@@ -172,3 +167,11 @@ Attending Remotely:
   * https://github.com/open-mpi/ompi/pull/3739
   * ***RESOLVED:***
     * Ralph and Edgar talked -- added a note to the above issue.
+
+* :phone: Release branch status:
+  * v1.10
+  * v2.0.x
+  * v2.x (i.e., v2.1.x)
+  * v3.0.x
+  * ***RESOLVED:***
+    * Talked through all of these -- basically the normal content of a Tuesday webex.
