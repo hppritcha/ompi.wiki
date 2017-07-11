@@ -86,7 +86,7 @@
    * The goal is that everyone who has open mpi community access should have access to login to jenkins.
 
 # CI
-   * Open MPI does some CI on each
+   * Open MPI does some CI on each commit.
    * 
 
 
