@@ -144,7 +144,6 @@
   * Problem is that git time is incorrect... 
      * Use -topo to show git log in topographical order, rather than chronological.
   * when you rebase and merge it assigns each new commit a new time, and new commit hash all at rebase time.
-  *
 
 ## UCX packaging in OMPI sources (Mellanox)
   * Want this in OMPI v4.0
@@ -152,7 +151,7 @@
     * When we turn it on (check available fabrics, tcp should be available soon, then UCX can be always on)
   * How new versions are updated
   * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
-  * Precedent?  libfabric was pre-released with Open MPI in Dec 2nd, 2014 and removed June 9th, 2015.
+  * Any Precedent?  libfabric was pre-released with Open MPI in Dec 2nd, 2014 and removed June 9th, 2015.
      * Temporary measure.
   * DELAYED discussion until tomorrow.
 
