@@ -52,7 +52,8 @@ Attending Remotely:
     * When we turn it on (check available fabrics, tcp should be available soon, then UCX can be always on)
   * How new versions are updated
   * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
-* (Artem) UCX/OSC component status update (ready for PR)
+  * ***INITIAL*** Got some push-back about adding more embedded packages.  Will revisit tomorrow.
+
 * Move the entire Open MPI web site behind a CDN?
   * If so, we can remove the mirrors program
 * Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
@@ -207,3 +208,8 @@ Attending Remotely:
       * Brian thinks rebase and merge is good
       * Howard thinks merge @HEAD is good (i.e., what we do today)
     * On release branches: continue merging @HEAD
+
+* (Artem) UCX/OSC component status update (ready for PR)
+  * ***RESOLVED:***
+    * Seems like a no-brainer: a vendor wants to commit a component that supports their hardware.  Go for it.
+    * This will bring up the network selection discussions again, though.  We'll need to figure those out.
