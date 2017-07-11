@@ -134,14 +134,14 @@
   * This puts more emphasis on master to be more stable.  But maybe with all of our new CI, master is more stable these days...?
   * There are pros, cons, and differences: e.g., things wouldn't go on master unless we intend to merge them to release branches.
 
-
-#---
-
-* :phone: We now have options for merging PRs:
+# :phone: We now have options for merging PRs:
   * Continue the way we do now (merge at current head)
   * Rebase and merge (i.e., much more of linear history)
   * Rebase and squash
   * ...?
+
+#----
+
 * Move the entire Open MPI web site behind a CDN?
   * If so, we can remove the mirrors program
 * Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
