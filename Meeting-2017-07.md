@@ -140,6 +140,7 @@ Attending Remotely:
 * SPI: Any updates / action items?
   * (This is an open question)
 * Other pending PR's that require any discussion...?
+  * (Artem) https://github.com/open-mpi/ompi/pull/3790
   * ...
 
 # Done
