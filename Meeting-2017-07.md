@@ -141,6 +141,7 @@ Attending Remotely:
   * (This is an open question)
 * Other pending PR's that require any discussion...?
   * (Artem) https://github.com/open-mpi/ompi/pull/3790
+  * (Artem) UCX/OSC component status update (ready for PR)
   * ...
 
 # Done
