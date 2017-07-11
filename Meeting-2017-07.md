@@ -106,7 +106,7 @@ Attending Remotely:
 * Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
   * See https://github.com/open-mpi/ompi/issues/3705
   * Required reading before the discussion: https://github.com/open-mpi/ompi/wiki/Linkers
-  * Remember: there *is* a workaround -- `--disable-dlopen` (i.e., cases 4 and 16 in the tables on that wiki).  But that doesn't help if the OS/distro installs a "case 2" Open MPI by default.
+  * Remember: there *is* a workaround -- `--disable-dlopen` (i.e., cases 4 and 16 in [the tables on that wiki](https://github.com/open-mpi/ompi/wiki/Linkers)).  But that doesn't help if the OS/distro installs a "case 2" Open MPI by default.
 * :phone: What is the plan for 4.0 and beyond regarding embedding of:
   * hwloc v2 and v1
   * libevent v2.1 and v2.0
