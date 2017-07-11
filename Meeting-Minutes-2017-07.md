@@ -3,6 +3,7 @@
 ## Attendees: 
 * Ralph Castain (Intel)
 * Jeff Squyres (Cisco)
+* Brice Goglin (Inria)
 * Brian Barrett (AWS) [only Tuesday and Wednesday]
 * Mohan Gandhi (AWS)
 * Shinji Sumimoto (Fujitsu)
