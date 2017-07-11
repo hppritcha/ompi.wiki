@@ -19,3 +19,9 @@ Face to Face - July 11, 2017
    * Took a little longer on getting PMIx, and testing infrastructure.
    * Will talk later about testing tarballs for release, rather than git clone.
    * Howard will nping Vidia on testing.
+   * v3.0.0 PMIx 2.0 is good.   Will merge last bugfix.
+   * Outstanding Blockers
+      * [[https://github.com/open-mpi/ompi/issues/3821]]
+      * Brian will look at hargroves tonight, and come back with a list... most of these either blockers or documentation items.
+   * Do another RC tomorrow and get feedback.
+
