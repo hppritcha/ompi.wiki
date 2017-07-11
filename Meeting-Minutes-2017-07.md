@@ -134,11 +134,17 @@
   * This puts more emphasis on master to be more stable.  But maybe with all of our new CI, master is more stable these days...?
   * There are pros, cons, and differences: e.g., things wouldn't go on master unless we intend to merge them to release branches.
 
-# :phone: We now have options for merging PRs:
+## We now have options for merging PRs.
   * Continue the way we do now (merge at current head)
   * Rebase and merge (i.e., much more of linear history)
-  * Rebase and squash
-  * ...?
+  * Rebase and squash - We think this is aweful, but developers should squash as appropriate.
+  * For master do we first rebase folk's branches before merging to Top of master?
+  * USECASE: rebasing a really old branch with multiple commits, is painful because you have to fix EACH on the branch... but if you MERGE, git figures that out.
+     * Tool to help with rebasing a really old branch without MERGING called: "git-rerere"
+  * Problem is that git time is incorrect... 
+     * Use -topo to show git log in topographical order, rather than chronological.
+  * when you rebase and merge it assigns each new commit a new time, and new commit hash all at rebase time.
+  *
 
 #----
 
