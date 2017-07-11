@@ -78,6 +78,8 @@ Attending Remotely:
   * v3.0.x
 * :phone: Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
    * Remove MPI symbols removed in MPI-3.0
+      - Can we do this in a way to default to being a compiler error (showing the exact file / linenumber of removed symbol).
+      - Any value in providing a non-default way to turn this into a warning to allow customers to make progress without changing their code?  Many of these changes are straight forward, is this even worth the effort?
    * Any other Binary incompatible changes we want to do for v4.0.x (ASAP)?
 * hwloc integration
   * Easy way to disable hwloc internals such as NVML from OMPI's configure?
