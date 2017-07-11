@@ -155,7 +155,7 @@ Attending Remotely:
 * Other pending PR's that require any discussion...?
   * ...
 
-## Done:
+# Done
 
 * :phone: [George & Nathan] IMB Unidir_Get with Vader issue - https://github.com/open-mpi/ompi/issues/3821
   * @hjelmn to look at this in the immediate future
