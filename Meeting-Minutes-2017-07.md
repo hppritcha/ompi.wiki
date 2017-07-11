@@ -50,7 +50,7 @@
      1. mpirun -mca rmpas_base verbose 5 - now want to set a PMIX mca parameter?
         * Do we want to provide this command line propagation?
         * Nathan's proposal --pmix-mca ---  just turn the string before the -mca to uppercase and set that.
-  * 
+  * Some discussion about RegEx package for describing what to propagate.
 
 #---
 
