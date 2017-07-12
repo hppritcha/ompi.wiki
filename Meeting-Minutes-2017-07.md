@@ -183,6 +183,8 @@
   * Can't really make both PMIx and MPIR method work, because MPIR API is mostly memory locations, not API calls.
 
 ## Signal propagation
+  * Came up on the user list again, this time wanting a way to signal only child procs that call MPI_Init (and not any intermediate procs such as shell scripts)
+  * Ralph added an MCA param to either hit only direct children, or all descendants of those children - but not exactly what the user requested
   * What we do now, is probably fine???  I missed some discussion here.
 
 ## Fall 2017 release features?
@@ -206,10 +208,10 @@
     * Kinda iffy because configure one way it's ABI compat, one way it's not.
   * May or may not get selection logic in.
 
-# Do we care about Strict C99 stuff (e.g., pointer to constant)
+## Do we care about Strict C99 stuff (e.g., pointer to constant)
   * no
 
-# How to better track PRs across multiple release branches?
+## How to better track PRs across multiple release branches?
   * E.g., ensure it has already been merged to master
      * Don't know how to automate that.
   * E.g., ensure that we merge at vX only when it has been merged at all desired versions < vX
@@ -256,8 +258,6 @@
   * Does SPI have a safe we can put an envelope in?
   * Jeff S will take a to-do to set this up, and give Brian, Ralph and Jeff S. the keys.
   
-
-
 ## hwloc integration
   * Easy way to disable hwloc internals such as NVML from OMPI's configure?
   * How to deal with hwloc 2.0 ABI break (2 components?)
@@ -271,17 +271,16 @@
   * Everything already in, has already shipped.
   * Not an Issue.
 
+## Threading model
+  * see https://github.com/pmix/pmix/pull/384
+  * Artem and Ralph will talk next week.
 
-* :phone: Threading model
-  - see https://github.com/pmix/pmix/pull/384
-* :phone: Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer? (IBM volunteered)
-* :phone: Issue/old PR roundup, esp. for the v2.0.x and v2.1.x releases.
+## Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer? (IBM volunteered)
+
 * :phone: Fujitsu Status
   * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
   * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
-* :phone: Signal forwarding
-  * Came up on the user list again, this time wanting a way to signal only child procs that call MPI_Init (and not any intermediate procs such as shell scripts)
-  * Ralph added an MCA param to either hit only direct children, or all descendants of those children - but not exactly what the user requested
+
 * :phone: Remove CR from master before we branch for v4.0.x
 * :phone: Multithreaded Onesided - It's buggy, just fix bugs or refactor?
    * https://github.com/open-mpi/ompi/issues/2530
