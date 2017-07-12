@@ -56,7 +56,7 @@ Attending Remotely:
   * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
   * ***INITIAL*** Got some push-back about adding more embedded packages.  Will revisit tomorrow.
   * Motivation: 
-    * We see issues on the mailing list related to bad user experience with OMPI on mellanox fabrics for both performance and stability.
+    * We see issues on the mailing list related to bad user experience with OMPI on Mellanox fabrics for both performance and stability.
     * Definitely need UCX for OSHMEM
   * Goal: improve the OOB experience on **IB stacks**:
     * by auto detecting UCX when available (as is done with SLURM autodetection).
