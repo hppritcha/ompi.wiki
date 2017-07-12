@@ -287,19 +287,22 @@
   * Remember: there *is* a workaround -- `--disable-dlopen` (i.e., cases 4 and 16 in [the tables on that wiki](https://github.com/open-mpi/ompi/wiki/Linkers)).  But that doesn't help if the OS/distro installs a "case 2" Open MPI by default.
   * PROBLEM - Python dlopen(LOCAL) libmpi.  Are the linkers smart enough to recognize that the lib
   * Brian, Jeff, and Ralph, all remember this LONG time ago, and explicitly changed these to NOT do this because of customer issues.
-     * CANT remember.
+     * CANT remember.  Made things consistant, and mentioned because it had caused problems somewhere, but no example
   * Distros don't build --disable-dlopen, so python bindings has a problem when using distro versions.
   * Workaround that Python Bindings are currently doing is described in the wiki
-
+  
 * :phone: Fujitsu Status
   * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
   * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
 
 * :phone: Remove CR from master before we branch for v4.0.x
-* :phone: Multithreaded Onesided - It's buggy, just fix bugs or refactor?
+
+##  Multithreaded Onesided - It's buggy, just fix bugs or refactor?
    * https://github.com/open-mpi/ompi/issues/2530
    * https://github.com/open-mpi/ompi/issues/2614
       * https://github.com/open-mpi/ompi/pull/2615
+   * Discussion - we'll just continue to fix Nathan and IBM.
+
 * :phone: What is the plan for 4.0 and beyond regarding embedding of:
   * hwloc v2 and v1
   * libevent v2.1 and v2.0
