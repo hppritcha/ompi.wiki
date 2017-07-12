@@ -70,10 +70,6 @@ Attending Remotely:
 * :phone: Threading model
   - see https://github.com/pmix/pmix/pull/384
 * :phone: Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer? (IBM volunteered)
-* :phone: Issue/old PR roundup, esp. for the v2.0.x and v2.1.x releases.
-* :phone: Signal forwarding
-  * Came up on the user list again, this time wanting a way to signal only child procs that call MPI_Init (and not any intermediate procs such as shell scripts)
-  * Ralph added an MCA param to either hit only direct children, or all descendants of those children - but not exactly what the user requested
 * :phone: Multithreaded Onesided - It's buggy, just fix bugs or refactor?
    * https://github.com/open-mpi/ompi/issues/2530
    * https://github.com/open-mpi/ompi/issues/2614
@@ -96,7 +92,12 @@ Attending Remotely:
     * It seems like one or more of the CI's is broken every week due to lost connections or changed protocols, thereby blocking all commits.
   * Other random CI updates
 
-* What do we do about Pathscale compiler support?
+* Can we delete BTL SM?
+  * Probably?  Need to get Geroge's approval first.
+  * Can we remove it in 3.0.0?
+    * It would have been nice to alias "sm" to "vader".
+    * In principle, ok to delete for 3.0.
+    * Too late to bring in any meaningful aliasing support in 3.0.0.  Maybe add it in 3.1.x...?
 
 ## Thursday
 
@@ -122,25 +123,6 @@ Attending Remotely:
 * THURSDAY/GEORGE Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
 
 # Done
-
-* UCX packaging in OMPI sources (Mellanox)
-  * Want this in OMPI v 4.0
-  * Configuration prerequisites
-    * When we turn it on (check available fabrics, tcp should be available soon, then UCX can be always on)
-  * How new versions are updated
-  * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
-  * ***INITIAL*** Got some push-back about adding more embedded packages.  Will revisit tomorrow.
-  * Motivation:
-    * We see issues on the mailing list related to bad user experience with OMPI on Mellanox fabrics for both performance and stability.
-    * Definitely need UCX for OSHMEM
-  * Goal: improve the OOB experience on **IB stacks**:
-    * by auto detecting UCX when available (as is done with SLURM autodetection).
-    * by using the internal version when it is not available (for IB networks).
-  * ***RESOLVED:***
-    * Adding UCX-based components that auto-configure/build/install when UCX libraries are present: no problem.  Go for it.  The rest of OMPI is like this.
-    * Request: for at least the time being, for MPI, please de-activate the UCX components if only the TCP transport is available for.
-    * Embedding UCX source code directly in Open MPI: the community has many concerns about this, and is generally not in favor of it.
-    * This led to a very lengthy discussion about selection logic of which transport/network stack to use at run-time.  The short version is that there is a half-baked proposal on the table for a new OPAL `transport` MCA framework that can mashall this information together in *all* processes (including `mpirun` and `orted` and friends).  There will be follow up webexes to flesh out this idea (first webex scheduled for July 31: Mellanox, AWS, Cisco, Intel, LANL, IBM).
 
 * :phone: [George & Nathan] IMB Unidir_Get with Vader issue - https://github.com/open-mpi/ompi/issues/3821
   * ***RESOLVED:***
@@ -238,3 +220,35 @@ Attending Remotely:
 * What to do about the pathscale compiler support?
   * ***RESOLVED:***
     * Jeff to file a PR that pathscale is no longer supported after OMPI v3.0.x.
+
+* UCX packaging in OMPI sources (Mellanox)
+  * Want this in OMPI v 4.0
+  * Configuration prerequisites
+    * When we turn it on (check available fabrics, tcp should be available soon, then UCX can be always on)
+  * How new versions are updated
+  * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
+  * ***INITIAL*** Got some push-back about adding more embedded packages.  Will revisit tomorrow.
+  * Motivation:
+    * We see issues on the mailing list related to bad user experience with OMPI on Mellanox fabrics for both performance and stability.
+    * Definitely need UCX for OSHMEM
+  * Goal: improve the OOB experience on **IB stacks**:
+    * by auto detecting UCX when available (as is done with SLURM autodetection).
+    * by using the internal version when it is not available (for IB networks).
+  * ***RESOLVED:***
+    * Adding UCX-based components that auto-configure/build/install when UCX libraries are present: no problem.  Go for it.  The rest of OMPI is like this.
+    * Request: for at least the time being, for MPI, please de-activate the UCX components if only the TCP transport is available for.
+    * Embedding UCX source code directly in Open MPI: the community has many concerns about this, and is generally not in favor of it.
+    * This led to a very lengthy discussion about selection logic of which transport/network stack to use at run-time.  The short version is that there is a half-baked proposal on the table for a new OPAL `transport` MCA framework that can mashall this information together in *all* processes (including `mpirun` and `orted` and friends).  There will be follow up webexes to flesh out this idea (first webex scheduled for July 31: Mellanox, AWS, Cisco, Intel, LANL, IBM).
+
+* Is the next version of OMPI 3.1 or 4.0?
+  * ***RESOLVED:***
+    * Since the recent DDT changes moved from master to 3.0.x, we may well be ABI compatible between master and v3.0.x.
+    * *Someone needs to do an audit*
+    * Geoff Paulsen volunteers Josh Hursey to do this audit.
+    * If all is well, we may well be able to call the next version of 3.1.
+
+* :phone: Signal forwarding
+  * Came up on the user list again, this time wanting a way to signal only child procs that call MPI_Init (and not any intermediate procs such as shell scripts)
+  * Ralph added an MCA param to either hit only direct children, or all descendants of those children - but not exactly what the user requested
+  * ***RESOLVED:***
+    * This does not sound like it's in the high-priority list.
