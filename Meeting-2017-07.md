@@ -69,6 +69,8 @@ Attending Remotely:
       - Any value in providing a non-default way to turn this into a warning to allow customers to make progress without changing their code?  Many of these changes are straight forward, is this even worth the effort?
    * Any other Binary incompatible changes we want to do for v4.0.x (ASAP)?
 
+# Done
+
 * :phone: THURSDAY/GEORGE Remove CR from master before we branch for v4.0.x
 * THURSDAY/SO GEORGE CAN BE HERE: Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
   * See https://github.com/open-mpi/ompi/issues/3705
@@ -80,8 +82,10 @@ Attending Remotely:
   * OpenMP/MPI coordination
   * Language bindings as apps begin using PMIx? (Ralph volunteers to do Fortran!)
 * THURSDAY/GEORGE Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
-
-# Done
+  * ***RESOLVED:***
+    * Per the email thread in Oct 2010, the problem that we fixed in https://github.com/open-mpi/ompi/commit/213b5d5c6e59387f8b700873484aa83795c0d422 was that we were inconsistent about linking in libPROJECT to components (i.e., some did and some did not). We resolved the situation by making them all not link against libPROJECT. In that thread, Brian cited that there was some platform -- he unfortunately did not cite which platform -- did not support the components linking against libPROJECT. :frown:
+    * So let's run a small/non-MPI test and see if we can find a platform where this is not supported these days (that is on our current list of supported platforms).
+    * If we can't find a platform where this is a problem, then let's link all the DSOs against libPROJECT again and solve the problem for mpi4py and friends.
 
 * :phone: [George & Nathan] IMB Unidir_Get with Vader issue - https://github.com/open-mpi/ompi/issues/3821
   * ***RESOLVED:***
