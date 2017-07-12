@@ -110,6 +110,8 @@ Attending Remotely:
     * It seems like one or more of the CI's is broken every week due to lost connections or changed protocols, thereby blocking all commits.
   * Other random CI updates
 
+* What do we do about Pathscale compiler support?
+
 ## Thursday
 
 * :phone: MAYBE THURSDAY/GEORGE Fujitsu Status
