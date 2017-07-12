@@ -254,26 +254,24 @@
 ## Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
   * There are a small number of secrets we have AWS root credentials, some other passwords.
   * Does SPI have a safe we can put an envelope in?
+  * Jeff S will take a to-do to set this up, and give Brian, Ralph and Jeff S. the keys.
+  
 
 
-* :phone: Release branch status:
-  * v1.10
-  * v2.0.x
-  * v2.x (i.e., v2.1.x)
-  * v3.0.x
-* :phone: Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
-   * Remove MPI symbols removed in MPI-3.0
-      - Can we do this in a way to default to being a compiler error (showing the exact file / linenumber of removed symbol).
-      - Any value in providing a non-default way to turn this into a warning to allow customers to make progress without changing their code?  Many of these changes are straight forward, is this even worth the effort?
-   * Any other Binary incompatible changes we want to do for v4.0.x (ASAP)?
-   * (Artem) List of features for 4.0
-   * (Artem) What PMIx version is planned.
-* hwloc integration
+## hwloc integration
   * Easy way to disable hwloc internals such as NVML from OMPI's configure?
   * How to deal with hwloc 2.0 ABI break (2 components?)
-* :phone: Proposal for OMPI signed-off-by policy:
+
+## Proposal for OMPI signed-off-by policy:
   1. Do not grandfather old commits
-  1. If you cherry pick someone else's commit, you need to sign off
+  1. If you cherry pick someone else's commit, you need to sign off.
+     * Not necessary for legal reasons.
+  * No legal implication for cherry-picking from something already in repo.
+  * Commit requirement is for putting INTO repo.
+  * Everything already in, has already shipped.
+  * Not an Issue.
+
+
 * :phone: Threading model
   - see https://github.com/pmix/pmix/pull/384
 * :phone: Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer? (IBM volunteered)
