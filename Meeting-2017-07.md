@@ -51,9 +51,6 @@ Attending Remotely:
    * https://github.com/open-mpi/ompi/issues/2614
       * https://github.com/open-mpi/ompi/pull/2615
 
-* SPI: Any updates / action items?
-  * (This is an open question)
-
 * :phone: CI:
   * What can we do about the fragility of the Jenkins infrastructure?
     * It seems like one or more of the CI's is broken every week due to lost connections or changed protocols, thereby blocking all commits.
@@ -299,3 +296,7 @@ Attending Remotely:
   * ***RESOLVED:***
     * 3258 has been merged.
     * This is now part of "make distcheck", which means it runs on every PR, etc.
+
+* SPI: Any updates / action items?
+  * (This is an open question)
+  * Nope, nothing to report.
