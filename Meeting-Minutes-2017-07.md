@@ -215,6 +215,23 @@
   * E.g., ensure that we merge at vX only when it has been merged at all desired versions < vX
   * One possibility: should we *always* make an issue, and put a tag on it for each version that a given PR is merged against?
   * Can this be automated via bot somehow?
+  * Discussion
+  * More Messages for Developers, and thank-yous for folks finding bugs.
+  * Create a bot to watch issues, and another (or whatever) to watch PRs.
+  * Use Cases:
+     1. PR on master, no issue.  
+        * PR bot sees no "issue" reference, and sets to success
+           * Decided that requiring issue refrence on all PRs is too heavy.
+        * Issue bot does nothing.
+     1. PR bot on master, "fixes #123"
+        * PR bot checks if and "target:*" on Issue, fail  else success.
+        * Once merged, "commit bot", sees issues remove "target:master".
+        * "issue bot" sees close, if more "target *" labels, reopen issue with friendly node.
+     1. New PR on branch with "fixes #123"
+        * PR bot doesn't check issue.
+        * commit bot see issue, removes target ==0 comment "Please close me".
+   * Brian's going to put the picture in.
+
   
 
 #----
