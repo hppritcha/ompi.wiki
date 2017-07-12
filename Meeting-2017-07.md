@@ -46,51 +46,49 @@ Attending Remotely:
 
 # Topics to discuss
 
-* :phone: What is the plan for OMPI-NEXT and beyond regarding embedding of:
-  * hwloc v2 and v1
-    * Easy way to disable hwloc internals such as NVML from OMPI's configure?
-    * How to deal with hwloc 2.0 ABI break (2 components?)
-  * libevent v2.1 and v2.0
-  * pmix 2.0, 3.0, and 1.x
-  * One suggestion: should we make the `external` components higher priority than the embedded components?  This might naturally start deprecating / phasing out the embedded versions.
-   * (Artem) List of features for OMPI-NEXT
-   * (Artem) What PMIx version is planned.
-
 * Move the entire Open MPI web site behind a CDN?
   * If so, we can remove the mirrors program
+
 * Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
+
 * :phone: How to better track PRs across multiple release branches?
   * E.g., ensure it has already been merged to master
   * E.g., ensure that we merge at vX only when it has been merged at all desired versions < vX
   * One possibility: should we *always* make an issue, and put a tag on it for each version that a given PR is merged against?
   * Can this be automated via bot somehow?
+
 * :phone: Proposal for OMPI signed-off-by policy:
   1. Do not grandfather old commits
   1. If you cherry pick someone else's commit, you need to sign off
+
 * :phone: Threading model
   - see https://github.com/pmix/pmix/pull/384
+
 * :phone: Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer? (IBM volunteered)
+
 * :phone: Multithreaded Onesided - It's buggy, just fix bugs or refactor?
    * https://github.com/open-mpi/ompi/issues/2530
    * https://github.com/open-mpi/ompi/issues/2614
       * https://github.com/open-mpi/ompi/pull/2615
+
 * Strict C99 stuff (e.g., pointer to constant)
   * Per Paul Hargrove's discovery; adapted in PR https://github.com/open-mpi/ompi/pull/3813
   * Note: there's non-C99 elsewhere in OMPI (i.e., if you enable "strict C99", OPAL fails to compile in at least a few places)
   * Do we really care about strict C99?
+
 * Automate reduction of symbol name pollution?
   * https://github.com/open-mpi/ompi/pull/3258
   * some CI to ensure MPI not in OPAL layer?
 
 * SPI: Any updates / action items?
   * (This is an open question)
-* Other pending PR's that require any discussion...?
-  * ...
 
 * :phone: CI:
   * What can we do about the fragility of the Jenkins infrastructure?
     * It seems like one or more of the CI's is broken every week due to lost connections or changed protocols, thereby blocking all commits.
   * Other random CI updates
+
+## Thursday
 
 * Can we delete BTL SM?
   * Probably?  Want to get Geroge's approval first.
@@ -98,8 +96,6 @@ Attending Remotely:
     * It would have been nice to alias "sm" to "vader".
     * In principle, RM's are ok to delete for 3.0.
     * Too late to bring in any meaningful aliasing support in 3.0.0.  Maybe add it in OMPI-NEXT...?
-
-## Thursday
 
 * :phone: MAYBE THURSDAY/GEORGE Fujitsu Status
   * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
@@ -194,8 +190,8 @@ Attending Remotely:
       * OMPI web site (probably not)
       * S3
       * Github
- * ***RESOLVED:***
-   * Leave the plans in place for all downloads going to S3 (not Github)
+  * ***RESOLVED:***
+    * Leave the plans in place for all downloads going to S3 (not Github)
 
 * :phone: We now have options for merging PRs:
   * Continue the way we do now (merge at current head)
@@ -271,6 +267,6 @@ Attending Remotely:
     * Features that people are planning:
       * UCX OSC
       * UCX auto-configure/build
-      * (Artem) What PMIx version is planned?
-        * Would like to do PMIx 2.1.  But 2.0 is fine.
-      *
+      * Would like to do PMIx 2.1.  But 2.0 is fine.
+      * Would be very nice to have better tuned collective selections updates.
+      * 
