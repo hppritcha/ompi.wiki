@@ -1,4 +1,3 @@
-
 How Open MPI Interacts with Linkers
 =====
 
@@ -8,6 +7,8 @@ Content of this wiki page was taken from a thread on the Users mailing list star
    * In case it ever matters, [here's the link to the original / frozen / archived thread](https://www.mail-archive.com/users@lists.open-mpi.org/msg04209.html)
 1. [Post where these tables / wiki content came from](https://www.mail-archive.com/users@lists.open-mpi.org/msg04273.html)
    * In case it ever matters, [here's the link to the original / frozen / archived post](http://www.open-mpi.org/community/lists/users/2007/10/4220.php)
+
+Per that thread, the problem that we fixed in https://github.com/brminich/ompi-mirror/commit/213b5d5c6e59387f8b700873484aa83795c0d422 was that we were inconsistent about linking in libPROJECT to components (i.e., some did and some did not).  We resolved the situation by making them all *not* link against libPROJECT.  In that thread, Brian cited that there was some platform -- he unfortunately did not cite *which* platform -- did not support the components linking against libPROJECT.  😦 
 
 -----
 
