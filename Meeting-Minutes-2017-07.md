@@ -287,7 +287,9 @@
   * Remember: there *is* a workaround -- `--disable-dlopen` (i.e., cases 4 and 16 in [the tables on that wiki](https://github.com/open-mpi/ompi/wiki/Linkers)).  But that doesn't help if the OS/distro installs a "case 2" Open MPI by default.
   * PROBLEM - Python dlopen(LOCAL) libmpi.  Are the linkers smart enough to recognize that the lib
   * Brian, Jeff, and Ralph, all remember this LONG time ago, and explicitly changed these to NOT do this because of customer issues.
-     * Some architectures 
+     * CANT remember.
+  * Distros don't build --disable-dlopen, so python bindings has a problem when using distro versions.
+  * Workaround that Python Bindings are currently doing is described in the wiki
 
 * :phone: Fujitsu Status
   * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
