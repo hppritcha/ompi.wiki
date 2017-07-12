@@ -227,5 +227,5 @@ Attending Remotely:
 
 * Howard's bug scrub / issue roundup
   * ***RESOLVED:***
-  * move some issues out of 2.0.4 milestone
-  * update README to reflect not supporting PGI/OS-X and not support aarch64
+    * move some issues out of 2.0.4 milestone
+    * update README to reflect not supporting PGI/OS-X and not support aarch64
