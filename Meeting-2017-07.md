@@ -286,3 +286,7 @@ Attending Remotely:
   * ***RESOLVED:***
      * Old commits that are not signed off and are cherry-picked -- ***these will need to be signed*** (not for legal reasons, but for "you need to pass CI" reasons)
      * Not worrying about signing other people's commits that you cherry pick
+
+* NEED TO MAKE A FOLLOWUP EMAIL TO DEVEL:
+  * Recomendations for new git, github, and issue/PR conventions.
+  * ...need to collect relevant bullets from above.
