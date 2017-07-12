@@ -62,6 +62,15 @@ Attending Remotely:
     * by auto detecting UCX when available (as is done with SLURM autodetection).
     * by using the internal version when it is not available (for IB networks).
 
+* :phone: What is the plan for 4.0 and beyond regarding embedding of:
+  * hwloc v2 and v1
+    * Easy way to disable hwloc internals such as NVML from OMPI's configure?
+    * How to deal with hwloc 2.0 ABI break (2 components?)
+  * libevent v2.1 and v2.0
+  * pmix 2.0, 3.0, and 1.x
+  * One suggestion: should we make the `external` components higher priority than the embedded components?  This might naturally start deprecating / phasing out the embedded versions.
+
+
 * Move the entire Open MPI web site behind a CDN?
   * If so, we can remove the mirrors program
 * Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
@@ -84,13 +93,6 @@ Attending Remotely:
    * https://github.com/open-mpi/ompi/issues/2530
    * https://github.com/open-mpi/ompi/issues/2614
       * https://github.com/open-mpi/ompi/pull/2615
-* :phone: What is the plan for 4.0 and beyond regarding embedding of:
-  * hwloc v2 and v1
-    * Easy way to disable hwloc internals such as NVML from OMPI's configure?
-    * How to deal with hwloc 2.0 ABI break (2 components?)
-  * libevent v2.1 and v2.0
-  * pmix 2.0, 3.0, and 1.x
-  * One suggestion: should we make the `external` components higher priority than the embedded components?  This might naturally start deprecating / phasing out the embedded versions.
 * Strict C99 stuff (e.g., pointer to constant)
   * Per Paul Hargrove's discovery; adapted in PR https://github.com/open-mpi/ompi/pull/3813
   * Note: there's non-C99 elsewhere in OMPI (i.e., if you enable "strict C99", OPAL fails to compile in at least a few places)
