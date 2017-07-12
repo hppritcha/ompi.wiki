@@ -206,19 +206,23 @@
     * Kinda iffy because configure one way it's ABI compat, one way it's not.
   * May or may not get selection logic in.
 
+# Do we care about Strict C99 stuff (e.g., pointer to constant)
+  * no
 
-
+# How to better track PRs across multiple release branches?
+  * E.g., ensure it has already been merged to master
+     * Don't know how to automate that.
+  * E.g., ensure that we merge at vX only when it has been merged at all desired versions < vX
+  * One possibility: should we *always* make an issue, and put a tag on it for each version that a given PR is merged against?
+  * Can this be automated via bot somehow?
+  
 
 #----
 
 * Move the entire Open MPI web site behind a CDN?
   * If so, we can remove the mirrors program
 * Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
-* :phone: How to better track PRs across multiple release branches?
-  * E.g., ensure it has already been merged to master
-  * E.g., ensure that we merge at vX only when it has been merged at all desired versions < vX
-  * One possibility: should we *always* make an issue, and put a tag on it for each version that a given PR is merged against?
-  * Can this be automated via bot somehow?
+
 * :phone: Release branch status:
   * v1.10
   * v2.0.x
@@ -276,10 +280,7 @@
   * OpenMP/MPI coordination
   * Language bindings as apps begin using PMIx? (Ralph volunteers to do Fortran!)
 * Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
-* Strict C99 stuff (e.g., pointer to constant)
-  * Per Paul Hargrove's discovery; adapted in PR https://github.com/open-mpi/ompi/pull/3813
-  * Note: there's non-C99 elsewhere in OMPI (i.e., if you enable "strict C99", OPAL fails to compile in at least a few places)
-  * Do we really care about strict C99?
+
 * MPI_File backing file location
   * https://github.com/open-mpi/ompi/pull/3739
 * Automate reduction of symbol name pollution?
