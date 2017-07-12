@@ -276,3 +276,8 @@ Attending Remotely:
       * Possibly (could only be 4.0, though, so not targeted at 3.1): have a configure option to actually remove all the dead MPI functions (C++ bindings, ...etc.).
       * Would be good to shoot for having some of the new discovery/--mca transport stuff.  Probably won't get all of it, but some of it may be possible in OMPI-NEXT.
       * ...?
+
+* New bots for github automation
+  * ***RESOLVED:***
+    * We talked through 3 bots that would be helpful
+    * Brian will upload pictures of what we talked through
