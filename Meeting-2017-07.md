@@ -60,9 +60,20 @@ Attending Remotely:
     * In principle, RM's are ok to delete for 3.0.
     * Too late to bring in any meaningful aliasing support in 3.0.0.  Maybe add it in OMPI-NEXT...?
 
+* :phone: THURSDAY/GEORGE Remove CR from master before we branch for v4.0.x
+
+* :phone: THURSDAY/GEORGE PMIx working group meetings
+  * Network
+  * Tiered Storage
+  * OpenMP/MPI coordination
+  * Language bindings as apps begin using PMIx? (Ralph volunteers to do Fortran!)
+
+* THURSDAY/GEORGE Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
+
 * :phone: MAYBE THURSDAY/GEORGE Fujitsu Status
   * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
   * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
+
 * :phone: THURSDAY/GEORGE Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
    * Remove MPI symbols removed in MPI-3.0
       - Can we do this in a way to default to being a compiler error (showing the exact file / linenumber of removed symbol).
@@ -71,17 +82,10 @@ Attending Remotely:
 
 # Done
 
-* :phone: THURSDAY/GEORGE Remove CR from master before we branch for v4.0.x
 * THURSDAY/SO GEORGE CAN BE HERE: Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
   * See https://github.com/open-mpi/ompi/issues/3705
   * Required reading before the discussion: https://github.com/open-mpi/ompi/wiki/Linkers
   * Remember: there *is* a workaround -- `--disable-dlopen` (i.e., cases 4 and 16 in [the tables on that wiki](https://github.com/open-mpi/ompi/wiki/Linkers)).  But that doesn't help if the OS/distro installs a "case 2" Open MPI by default.
-* :phone: THURSDAY/GEORGE PMIx working group meetings
-  * Network
-  * Tiered Storage
-  * OpenMP/MPI coordination
-  * Language bindings as apps begin using PMIx? (Ralph volunteers to do Fortran!)
-* THURSDAY/GEORGE Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
   * ***RESOLVED:***
     * Per the email thread in Oct 2010, the problem that we fixed in https://github.com/open-mpi/ompi/commit/213b5d5c6e59387f8b700873484aa83795c0d422 was that we were inconsistent about linking in libPROJECT to components (i.e., some did and some did not). We resolved the situation by making them all not link against libPROJECT. In that thread, Brian cited that there was some platform -- he unfortunately did not cite which platform -- did not support the components linking against libPROJECT. :frown:
     * So let's run a small/non-MPI test and see if we can find a platform where this is not supported these days (that is on our current list of supported platforms).
