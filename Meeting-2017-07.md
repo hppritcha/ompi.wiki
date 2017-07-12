@@ -53,6 +53,10 @@ Attending Remotely:
 
 ## Thursday
 
+* :phone: THURSDAY/GEORGE Fujitsu Status
+  * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
+  * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
+
 * Can we delete BTL SM?
   * Probably?  Want to get Geroge's approval first.
   * Can we remove BTL SM in 3.0.0?
@@ -69,10 +73,6 @@ Attending Remotely:
   * Language bindings as apps begin using PMIx? (Ralph volunteers to do Fortran!)
 
 * THURSDAY/GEORGE Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
-
-* :phone: MAYBE THURSDAY/GEORGE Fujitsu Status
-  * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
-  * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
 
 * :phone: THURSDAY/GEORGE Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
    * Remove MPI symbols removed in MPI-3.0
