@@ -51,11 +51,6 @@ Attending Remotely:
    * https://github.com/open-mpi/ompi/issues/2614
       * https://github.com/open-mpi/ompi/pull/2615
 
-* :phone: CI:
-  * What can we do about the fragility of the Jenkins infrastructure?
-    * It seems like one or more of the CI's is broken every week due to lost connections or changed protocols, thereby blocking all commits.
-  * Other random CI updates
-
 ## Thursday
 
 * Can we delete BTL SM?
@@ -300,3 +295,10 @@ Attending Remotely:
 * SPI: Any updates / action items?
   * (This is an open question)
   * Nope, nothing to report.
+
+* :phone: CI:
+  * What can we do about the fragility of the Jenkins infrastructure?
+    * It seems like one or more of the CI's is broken every week due to lost connections or changed protocols, thereby blocking all commits.
+  * Other random CI updates
+  * ***RESOLVED:***
+    * Things seem to be getting better.
