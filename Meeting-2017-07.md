@@ -46,8 +46,6 @@ Attending Remotely:
 
 # Topics to discuss
 
-* Howard's bug scrub / issue roundup
-
 * UCX packaging in OMPI sources (Mellanox)
   * Want this in OMPI v 4.0
   * Configuration prerequisites
@@ -226,3 +224,8 @@ Attending Remotely:
   * ***RESOLVED:***
     * Seems like a no-brainer: a vendor wants to commit a component that supports their hardware.  Go for it.
     * This will bring up the network selection discussions again, though.  We'll need to figure those out.
+
+* Howard's bug scrub / issue roundup
+  * ***RESOLVED:***
+  * move some issues out of 2.0.4 milestone
+  * update README to reflect not supporting PGI/OS-X and not support aarch64
