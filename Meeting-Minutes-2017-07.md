@@ -183,7 +183,7 @@
   * Can't really make both PMIx and MPIR method work, because MPIR API is mostly memory locations, not API calls.
 
 ## Signal propagation
-  * 
+  * What we do now, is probably fine???  I missed some discussion here.
 
 ## Fall 2017 release features?
   * release date Oct 31st, 2017
