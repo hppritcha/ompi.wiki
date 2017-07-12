@@ -164,7 +164,41 @@
   * Transport_init(...), 
       * returns: latency, bandwidth, capable of talking to remote??? special case for SHMEM==0)
       * components: ucx, libabric, tcp, sm, self?, gni, usnic
-      * 
+      *
+  * Brian will write up a description of proposed 'Transport Framework' that is meant to solve this, and common issues.
+
+## v3.1 versus v4.0
+  * The thing that we thought drove a backwards incompatibliity was George's Datatype stuff, but due to delays in v3.0, that was merged there.
+  * At this time we believe there is no ABI break in master.  So next  release will be 3.1 NOT 4.0
+  * IBM will run some imb testing to detect ABI break between 3.0 and master, to see if there are any other breaks.
+  * IBM will also read through the logs to see if anything looks suspect.
+
+## deprecating internal components
+  * We will deprecate internal components (hwloc, libevent, ___) in v3.1
+  * in v3.1 we will look for external component first, and then internal if can't find.
+  * in v3.1 if we select the internal component, we will emmit a message that it is deprecated.
+
+## deprecate MPIR Interface in v3.1 in favor of PMIx for communication between tools and MPI
+  * MPIR is still current, and older debuggers haven't ported.
+  * Can't really make both PMIx and MPIR method work, because MPIR API is mostly memory locations, not API calls.
+
+## Signal propagation
+  * 
+
+## Fall 2017 release features?
+  * release date Oct 31st, 2017
+  * Cut-off would be Sept 1st, 2017 (try to cut the release branch time to live down to 2 months).
+  * WIll cut the branch off of master, and name it either 3.1 or 4.0 based on ABI breakage in master on Sept 1st.
+  * IBM strongly prefers no new ABI breaks in Fall 2017 release, and can help in the effort to test ABI breakage.
+  * Discuss CI testing to test for ABI breakage.
+     * MPI API can be done, but is also testing.
+     * Fortran can be difficult especially F90 and use_mpi
+  * IBM will write some small CI tests to detect *SOME* ABI breaks (Comm size structure changes, perhaps others)
+  * IBM will add some CI to build 3.0 and run with master.
+
+
+
+
 #----
 
 * Move the entire Open MPI web site behind a CDN?
