@@ -240,20 +240,21 @@
    * cron forall issues, if "autoclose" and just update  > 7 days.  comment, close.
    * issue bot (new update), if "autoclose" tag, remove "auto close tag".
   
-# Move the entire Open MPI web site behind a CDN?
+## Move the entire Open MPI web site behind a CDN?
   * If so, we can remove the mirrors program
   * Discussion for Jeff an Brian, is it contingent on s3?  no.  Just need to move some SSL certs.
   * Michigan creates SSL certs, need to give them a heads up.
 
-# Do we want to get rid of HostGator?
+## Do we want to get rid of HostGator?
   * it would make some things easier since can't use some plugins in S3.
   * Some folks still use it for IMAP, and Outgoing mail.
   * Leave mailbot running here.
   * have it for 2 more years.
 
+## Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
+  * There are a small number of secrets we have AWS root credentials, some other passwords.
+  * Does SPI have a safe we can put an envelope in?
 
-
-* Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
 
 * :phone: Release branch status:
   * v1.10
