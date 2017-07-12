@@ -229,3 +229,7 @@ Attending Remotely:
   * ***RESOLVED:***
     * move some issues out of 2.0.4 milestone
     * update README to reflect not supporting PGI/OS-X and not support aarch64
+
+* What to do about the pathscale compiler support?
+  * ***RESOLVED:***
+    * Jeff to file a PR that pathscale is no longer supported after OMPI v3.0.x.
