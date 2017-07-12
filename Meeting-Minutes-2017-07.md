@@ -197,9 +197,14 @@
   * IBM will add some CI to build 3.0 and run with master.
   * What PMIx version?  v2.1 - will we need to BLOCK for this?
      * No - PMIx v2.1 is API/ABI compatible, adds more compatiblity.
-  * what about sm BTL?
+  * What about sm BTL?
      * either just remove sm for 3.0.0  or
      * or in Fall 2017 add aliasing so sm will use vader (keeps backwards compatibility).
+  * TCP performance enhancements.
+  * From MPI forum - Comm_Asserts - allow_overtake, and no anysrc.
+  * configure flag to remove MPI 3.0 removed symbols.
+    * Kinda iffy because configure one way it's ABI compat, one way it's not.
+  * May or may not get selection logic in.
 
 
 
