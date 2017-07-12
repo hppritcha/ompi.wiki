@@ -46,24 +46,10 @@ Attending Remotely:
 
 # Topics to discuss
 
-* :phone: Threading model
-  - see https://github.com/pmix/pmix/pull/384
-
-* :phone: Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer? (IBM volunteered)
-
 * :phone: Multithreaded Onesided - It's buggy, just fix bugs or refactor?
    * https://github.com/open-mpi/ompi/issues/2530
    * https://github.com/open-mpi/ompi/issues/2614
       * https://github.com/open-mpi/ompi/pull/2615
-
-* Strict C99 stuff (e.g., pointer to constant)
-  * Per Paul Hargrove's discovery; adapted in PR https://github.com/open-mpi/ompi/pull/3813
-  * Note: there's non-C99 elsewhere in OMPI (i.e., if you enable "strict C99", OPAL fails to compile in at least a few places)
-  * Do we really care about strict C99?
-
-* Automate reduction of symbol name pollution?
-  * https://github.com/open-mpi/ompi/pull/3258
-  * some CI to ensure MPI not in OPAL layer?
 
 * SPI: Any updates / action items?
   * (This is an open question)
@@ -290,3 +276,26 @@ Attending Remotely:
 * NEED TO MAKE A FOLLOWUP EMAIL TO DEVEL:
   * Recomendations for new git, github, and issue/PR conventions.
   * ...need to collect relevant bullets from above.
+
+* :phone: Threading model
+  - see https://github.com/pmix/pmix/pull/384
+  * ***RESOLVED:***
+    * This is now mostly moot.  Artem found one more place; Ralph and Artem discussed and seemed to have a way forward.
+
+* :phone: Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer? (IBM volunteered)
+  * ***RESOLVED:***
+    * They are meeting next week to discuss.
+
+* Strict C99 stuff (e.g., pointer to constant)
+  * Per Paul Hargrove's discovery; adapted in PR https://github.com/open-mpi/ompi/pull/3813
+  * Note: there's non-C99 elsewhere in OMPI (i.e., if you enable "strict C99", OPAL fails to compile in at least a few places)
+  * Do we really care about strict C99?
+  * ***RESOLVED:***
+    * No, we do not care about strict C99.
+
+* Automate reduction of symbol name pollution?
+  * https://github.com/open-mpi/ompi/pull/3258
+  * some CI to ensure MPI not in OPAL layer?
+  * ***RESOLVED:***
+    * 3258 has been merged.
+    * ...
