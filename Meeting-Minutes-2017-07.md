@@ -155,8 +155,16 @@
   * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
   * Any Precedent?  libfabric was pre-released with Open MPI in Dec 2nd, 2014 and removed June 9th, 2015.
      * Temporary measure.
-  * DELAYED discussion until tomorrow.
+  * If configure can find libucx on the box, configure can just configure it in (without --withucx), and then use normal selection logic to use ucx.
+  * did not re-discuss embedding ucx
 
+## Discussed the selection logic problem
+  * A new framework before opening PML to gather what transports are available.
+  * During init - have a transport Framework - Everything in common, PSM, Common, everything has a common library in ompi for initialization sharing stuff.
+  * Transport_init(...), 
+      * returns: latency, bandwidth, capable of talking to remote??? special case for SHMEM==0)
+      * components: ucx, libabric, tcp, sm, self?, gni, usnic
+      * 
 #----
 
 * Move the entire Open MPI web site behind a CDN?
