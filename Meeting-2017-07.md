@@ -69,7 +69,8 @@ Attending Remotely:
   * libevent v2.1 and v2.0
   * pmix 2.0, 3.0, and 1.x
   * One suggestion: should we make the `external` components higher priority than the embedded components?  This might naturally start deprecating / phasing out the embedded versions.
-
+   * (Artem) List of features for 4.0
+   * (Artem) What PMIx version is planned.
 
 * Move the entire Open MPI web site behind a CDN?
   * If so, we can remove the mirrors program
@@ -123,8 +124,7 @@ Attending Remotely:
       - Can we do this in a way to default to being a compiler error (showing the exact file / linenumber of removed symbol).
       - Any value in providing a non-default way to turn this into a warning to allow customers to make progress without changing their code?  Many of these changes are straight forward, is this even worth the effort?
    * Any other Binary incompatible changes we want to do for v4.0.x (ASAP)?
-   * (Artem) List of features for 4.0
-   * (Artem) What PMIx version is planned.
+
 * :phone: THURSDAY/GEORGE Remove CR from master before we branch for v4.0.x
 * THURSDAY/SO GEORGE CAN BE HERE: Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
   * See https://github.com/open-mpi/ompi/issues/3705
