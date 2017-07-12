@@ -195,6 +195,11 @@
      * Fortran can be difficult especially F90 and use_mpi
   * IBM will write some small CI tests to detect *SOME* ABI breaks (Comm size structure changes, perhaps others)
   * IBM will add some CI to build 3.0 and run with master.
+  * What PMIx version?  v2.1 - will we need to BLOCK for this?
+     * No - PMIx v2.1 is API/ABI compatible, adds more compatiblity.
+  * what about sm BTL?
+     * either just remove sm for 3.0.0  or
+     * or in Fall 2017 add aliasing so sm will use vader (keeps backwards compatibility).
 
 
 
