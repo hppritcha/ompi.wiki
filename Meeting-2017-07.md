@@ -269,4 +269,7 @@ Attending Remotely:
       * UCX auto-configure/build
       * Would like to do PMIx 2.1.  But 2.0 is fine.
       * Would be very nice to have better tuned collective selections updates.
-      * 
+      * AWS to do some TCP BTL updates
+      * IBM: protocol report functionality probably won't be ready in this timeframe
+      * MPI Forum-based communicator asserts.  ob1 registers optimizes for no-any-source, allow-overtake  Other PMLs could do more.
+      * ...?
