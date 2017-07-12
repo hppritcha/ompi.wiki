@@ -46,14 +46,14 @@ Attending Remotely:
 
 # Topics to discuss
 
-* :phone: What is the plan for 4.0 and beyond regarding embedding of:
+* :phone: What is the plan for OMPI-NEXT and beyond regarding embedding of:
   * hwloc v2 and v1
     * Easy way to disable hwloc internals such as NVML from OMPI's configure?
     * How to deal with hwloc 2.0 ABI break (2 components?)
   * libevent v2.1 and v2.0
   * pmix 2.0, 3.0, and 1.x
   * One suggestion: should we make the `external` components higher priority than the embedded components?  This might naturally start deprecating / phasing out the embedded versions.
-   * (Artem) List of features for 4.0
+   * (Artem) List of features for OMPI-NEXT
    * (Artem) What PMIx version is planned.
 
 * Move the entire Open MPI web site behind a CDN?
@@ -93,11 +93,11 @@ Attending Remotely:
   * Other random CI updates
 
 * Can we delete BTL SM?
-  * Probably?  Need to get Geroge's approval first.
-  * Can we remove it in 3.0.0?
+  * Probably?  Want to get Geroge's approval first.
+  * Can we remove BTL SM in 3.0.0?
     * It would have been nice to alias "sm" to "vader".
-    * In principle, ok to delete for 3.0.
-    * Too late to bring in any meaningful aliasing support in 3.0.0.  Maybe add it in 3.1.x...?
+    * In principle, RM's are ok to delete for 3.0.
+    * Too late to bring in any meaningful aliasing support in 3.0.0.  Maybe add it in OMPI-NEXT...?
 
 ## Thursday
 
@@ -252,3 +252,25 @@ Attending Remotely:
   * Ralph added an MCA param to either hit only direct children, or all descendants of those children - but not exactly what the user requested
   * ***RESOLVED:***
     * This does not sound like it's in the high-priority list.
+
+* :phone: What is the plan for OMPI-NEXT and beyond regarding embedding of:
+  * hwloc v2 and v1
+    * Easy way to disable hwloc internals such as NVML from OMPI's configure?
+    * How to deal with hwloc 2.0 ABI break (2 components?)
+  * libevent v2.1 and v2.0
+  * pmix 2.0, 3.0, and 1.x
+  * One suggestion: should we make the `external` components higher priority than the embedded components?  This might naturally start deprecating / phasing out the embedded versions.
+  * ***RESOLVED:***
+    * Yes, this seems like a good idea.
+    * Also seems like a good idea to put some kind of "deprecated" notice in configure output if the internal versions are used.
+    * We reserve the right to keep the internal versions as long as we want.  :smile:
+
+* (Artem) List of features for OMPI-NEXT?
+  * ***RESOLVED:***
+    * Planned timeline: Oct 2017.  Assume branch Sep 1.
+    * Features that people are planning:
+      * UCX OSC
+      * UCX auto-configure/build
+      * (Artem) What PMIx version is planned?
+        * Would like to do PMIx 2.1.  But 2.0 is fine.
+      *
