@@ -313,10 +313,13 @@
 
 * MPI_File backing file location
   * https://github.com/open-mpi/ompi/pull/3739
-* Automate reduction of symbol name pollution?
+## Automate reduction of symbol name pollution?
   * https://github.com/open-mpi/ompi/pull/3258
+  * Jeff S. Reviewed it.  Merged!
   * some CI to ensure MPI not in OPAL layer?
-* SPI: Any updates / action items?
-  * (This is an open question)
+
+## SPI: Any updates / action items?
+  * No updates.  Pretty sure they got the money.
+
 * Other pending PR's that require any discussion...?
   * ...
