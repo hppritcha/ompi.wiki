@@ -298,4 +298,4 @@ Attending Remotely:
   * some CI to ensure MPI not in OPAL layer?
   * ***RESOLVED:***
     * 3258 has been merged.
-    * ...
+    * This is now part of "make distcheck", which means it runs on every PR, etc.
