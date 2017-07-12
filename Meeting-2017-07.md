@@ -46,21 +46,6 @@ Attending Remotely:
 
 # Topics to discuss
 
-* Move the entire Open MPI web site behind a CDN?
-  * If so, we can remove the mirrors program
-
-* Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
-
-* :phone: How to better track PRs across multiple release branches?
-  * E.g., ensure it has already been merged to master
-  * E.g., ensure that we merge at vX only when it has been merged at all desired versions < vX
-  * One possibility: should we *always* make an issue, and put a tag on it for each version that a given PR is merged against?
-  * Can this be automated via bot somehow?
-
-* :phone: Proposal for OMPI signed-off-by policy:
-  1. Do not grandfather old commits
-  1. If you cherry pick someone else's commit, you need to sign off
-
 * :phone: Threading model
   - see https://github.com/pmix/pmix/pull/384
 
@@ -277,7 +262,27 @@ Attending Remotely:
       * Would be good to shoot for having some of the new discovery/--mca transport stuff.  Probably won't get all of it, but some of it may be possible in OMPI-NEXT.
       * ...?
 
-* New bots for github automation
+* :phone: How to better track PRs across multiple release branches?
+  * E.g., ensure it has already been merged to master
+  * E.g., ensure that we merge at vX only when it has been merged at all desired versions < vX
+  * One possibility: should we *always* make an issue, and put a tag on it for each version that a given PR is merged against?
+  * Can this be automated via bot somehow?
   * ***RESOLVED:***
     * We talked through 3 bots that would be helpful
     * Brian will upload pictures of what we talked through
+
+* Move the entire Open MPI web site behind a CDN?
+  * If so, we can remove the mirrors program
+  * ***RESOLVED:***
+    * Yes, let's do this.  But let's wait until the tarballs move to S3.
+
+* Investigate shared location for OMPI organization secrets/keys/passwords (e.g., LastPass? 1Password? ...?)
+  * ***RESOLVED:***
+    * Yes, Jeff will do this within the next few weeks.  First 3 people on it will be Brian, Jeff, Ralph.
+
+* :phone: Proposal for OMPI signed-off-by policy:
+  1. Old commits that are not signed-off
+  1. If you cherry pick someone else's commit, you need to sign off
+  * ***RESOLVED:***
+     * Old commits that are not signed off and are cherry-picked -- ***these will need to be signed*** (not for legal reasons, but for "you need to pass CI" reasons)
+     * Not worrying about signing other people's commits that you cherry pick
