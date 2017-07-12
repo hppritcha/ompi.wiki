@@ -248,6 +248,7 @@ Attending Remotely:
   * ***RESOLVED:***
     * We talked through 3 bots that would be helpful
     * Brian will upload pictures of what we talked through
+    * Brian points out: https://github.com/probot/
 
 * Move the entire Open MPI web site behind a CDN?
   * If so, we can remove the mirrors program
