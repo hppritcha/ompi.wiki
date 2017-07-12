@@ -236,7 +236,9 @@
    * Many are issues where we keep going back and forth on.
    * Some are because we keep it open, waiting for customer to reply.
    * Could have a 7-day-autoresolve state, and then if no one ever comes back, it just auto-closes after 7 days.
-
+   * customer issue -> add comment "Think I fixed..." -> tag "autoclose"
+   * cron forall issues, if "autoclose" and just update  > 7 days.  comment, close.
+   * issue bot (new update), if "autoclose" tag, remove "auto close tag".
   
 
 #----
