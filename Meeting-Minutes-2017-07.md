@@ -277,6 +277,18 @@
 
 ## Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer? (IBM volunteered)
 
+## Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
+  * See https://github.com/open-mpi/ompi/issues/3705
+  * Required reading before the discussion: https://github.com/open-mpi/ompi/wiki/Linkers
+     * Default is case 2.
+     * --enable-static (builds libmpi.a, still builds libmpi.so, and disable dlopen)
+        * case 7 AND 16.
+     * LOCAL is case 14, and doesn't work for python bindings.
+  * Remember: there *is* a workaround -- `--disable-dlopen` (i.e., cases 4 and 16 in [the tables on that wiki](https://github.com/open-mpi/ompi/wiki/Linkers)).  But that doesn't help if the OS/distro installs a "case 2" Open MPI by default.
+  * PROBLEM - Python dlopen(LOCAL) libmpi.  Are the linkers smart enough to recognize that the lib
+  * Brian, Jeff, and Ralph, all remember this LONG time ago, and explicitly changed these to NOT do this because of customer issues.
+     * Some architectures 
+
 * :phone: Fujitsu Status
   * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
   * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
@@ -286,10 +298,6 @@
    * https://github.com/open-mpi/ompi/issues/2530
    * https://github.com/open-mpi/ompi/issues/2614
       * https://github.com/open-mpi/ompi/pull/2615
-* Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
-  * See https://github.com/open-mpi/ompi/issues/3705
-  * Required reading before the discussion: https://github.com/open-mpi/ompi/wiki/Linkers
-  * Remember: there *is* a workaround -- `--disable-dlopen` (i.e., cases 4 and 16 in [the tables on that wiki](https://github.com/open-mpi/ompi/wiki/Linkers)).  But that doesn't help if the OS/distro installs a "case 2" Open MPI by default.
 * :phone: What is the plan for 4.0 and beyond regarding embedding of:
   * hwloc v2 and v1
   * libevent v2.1 and v2.0
