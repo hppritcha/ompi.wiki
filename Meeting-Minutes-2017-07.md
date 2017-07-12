@@ -225,12 +225,17 @@
         * Issue bot does nothing.
      1. PR bot on master, "fixes #123"
         * PR bot checks if and "target:*" on Issue, fail  else success.
-        * Once merged, "commit bot", sees issues remove "target:master".
+        * Once merged, "commit bot", sees issues remove "target:master", add "target:mergedto_master"
         * "issue bot" sees close, if more "target *" labels, reopen issue with friendly node.
      1. New PR on branch with "fixes #123"
         * PR bot doesn't check issue.
-        * commit bot see issue, removes target ==0 comment "Please close me".
+        * commit bot see issue, removes "target:THIS", add "target:mergedto_THIS", if #targets ==0 comment "Please close me".
    * Brian's going to put the picture in.
+
+## We have a lot of issues open.
+   * Many are issues where we keep going back and forth on.
+   * Some are because we keep it open, waiting for customer to reply.
+   * Could have a 7-day-autoresolve state, and then if no one ever comes back, it just auto-closes after 7 days.
 
   
 
