@@ -46,20 +46,6 @@ Attending Remotely:
 
 # Topics to discuss
 
-* UCX packaging in OMPI sources (Mellanox)
-  * Want this in OMPI v 4.0
-  * Configuration prerequisites
-    * When we turn it on (check available fabrics, tcp should be available soon, then UCX can be always on)
-  * How new versions are updated
-  * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
-  * ***INITIAL*** Got some push-back about adding more embedded packages.  Will revisit tomorrow.
-  * Motivation: 
-    * We see issues on the mailing list related to bad user experience with OMPI on Mellanox fabrics for both performance and stability.
-    * Definitely need UCX for OSHMEM
-  * Goal: improve the OOB experience on **IB stacks**:
-    * by auto detecting UCX when available (as is done with SLURM autodetection).
-    * by using the internal version when it is not available (for IB networks).
-
 * :phone: What is the plan for 4.0 and beyond regarding embedding of:
   * hwloc v2 and v1
     * Easy way to disable hwloc internals such as NVML from OMPI's configure?
@@ -136,6 +122,25 @@ Attending Remotely:
 * THURSDAY/GEORGE Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
 
 # Done
+
+* UCX packaging in OMPI sources (Mellanox)
+  * Want this in OMPI v 4.0
+  * Configuration prerequisites
+    * When we turn it on (check available fabrics, tcp should be available soon, then UCX can be always on)
+  * How new versions are updated
+  * Placement inside the sources: needs to be available for both MPI and SHMEM layers.
+  * ***INITIAL*** Got some push-back about adding more embedded packages.  Will revisit tomorrow.
+  * Motivation:
+    * We see issues on the mailing list related to bad user experience with OMPI on Mellanox fabrics for both performance and stability.
+    * Definitely need UCX for OSHMEM
+  * Goal: improve the OOB experience on **IB stacks**:
+    * by auto detecting UCX when available (as is done with SLURM autodetection).
+    * by using the internal version when it is not available (for IB networks).
+  * ***RESOLVED:***
+    * Adding UCX-based components that auto-configure/build/install when UCX libraries are present: no problem.  Go for it.  The rest of OMPI is like this.
+    * Request: for at least the time being, for MPI, please de-activate the UCX components if only the TCP transport is available for.
+    * Embedding UCX source code directly in Open MPI: the community has many concerns about this, and is generally not in favor of it.
+    * This led to a very lengthy discussion about selection logic of which transport/network stack to use at run-time.  The short version is that there is a half-baked proposal on the table for a new OPAL `transport` MCA framework that can mashall this information together in *all* processes (including `mpirun` and `orted` and friends).  There will be follow up webexes to flesh out this idea (first webex scheduled for July 31: Mellanox, AWS, Cisco, Intel, LANL, IBM).
 
 * :phone: [George & Nathan] IMB Unidir_Get with Vader issue - https://github.com/open-mpi/ompi/issues/3821
   * ***RESOLVED:***
