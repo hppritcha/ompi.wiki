@@ -272,4 +272,6 @@ Attending Remotely:
       * AWS to do some TCP BTL updates
       * IBM: protocol report functionality probably won't be ready in this timeframe
       * MPI Forum-based communicator asserts.  ob1 registers optimizes for no-any-source, allow-overtake  Other PMLs could do more.
+      * Possibly (could only be 4.0, though, so not targeted at 3.1): have a configure option to actually remove all the dead MPI functions (C++ bindings, ...etc.).
+      * Would be good to shoot for having some of the new discovery/--mca transport stuff.  Probably won't get all of it, but some of it may be possible in OMPI-NEXT.
       * ...?
