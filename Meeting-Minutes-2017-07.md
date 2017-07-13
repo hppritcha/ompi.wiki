@@ -313,9 +313,9 @@
    * George suggested using an external tool with debug interface to check message queues on a timer.  This keeps the timer out of the critical progress loop.
    * It may not detect deadlocks, and just 
    * The timeout is disabled, but it adds overhead to critical synchronization progress.
+   * George proposed an alternative solution that doesn't happen in the syncs, and would only cost a single global variable modification overhead.  He will comment in PR.
 
-
-## Discussion about requiring C99 or C11 compilers to build open mpi
+## Discussion about requiring C99 or C11(?) compilers to build open mpi
    * mpi.h must stay at C89.
    * Going to create an issue with compiler versions to remove support for in v3.1
 
