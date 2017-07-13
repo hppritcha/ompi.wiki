@@ -332,6 +332,9 @@
 * So just do the simple removal of configure flag for CR for v3.0.0 and better removal can then  come later.
    * Ralph had a caution about one trickey configure variable need to be careful with.
 
+## Just realized that we need to do our administrative checking of who has commit access.
+   * Jeff will send out email or git doc for people to comment on
+
 ##  Multithreaded Onesided - It's buggy, just fix bugs or refactor?
    * https://github.com/open-mpi/ompi/issues/2530
    * https://github.com/open-mpi/ompi/issues/2614
@@ -348,15 +351,19 @@
       * S3
       * Github
 
-* :phone: PMIx working group meetings
+## PMIx working group meetings
   * Network
   * Tiered Storage
   * OpenMP/MPI coordination
   * Language bindings as apps begin using PMIx? (Ralph volunteers to do Fortran!)
-* Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
 
-* MPI_File backing file location
+## Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
+* This was already done.
+
+## MPI_File backing file location
   * https://github.com/open-mpi/ompi/pull/3739
+  * I missed these 
+
 ## Automate reduction of symbol name pollution?
   * https://github.com/open-mpi/ompi/pull/3258
   * Jeff S. Reviewed it.  Merged!
