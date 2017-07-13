@@ -25,7 +25,9 @@
 * PR 3717 - declare it a bug.
 * v3.0.0
    * Some outstanding PRs that are just waiting for Reviews.
-   * 
+   * Thursday Morning - going out with --enable-builtin-atomics by default (different default than in v2.1.x
+      * --disable-builtin-atomics needs testing in v3.0.0
+      * goal is to improve performance in v3.0.1 by changing default back to --disable-builtin-atomics.
 * BLOCKER - Serious issue on v3.0.0 
    * Vader - https://github.com/open-mpi/ompi/issues/3821
    * RDMA interface in side of OB1 rget protocol.
