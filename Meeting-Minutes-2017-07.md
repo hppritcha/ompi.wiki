@@ -341,6 +341,38 @@
       * https://github.com/open-mpi/ompi/pull/2615
    * Discussion - we'll just continue to fix Nathan and IBM.
 
+## Desire to break ABI for Datatype change to help libraries (like ROMIO / 
+* will wait for after branching for v3.1 at end of september before committing to master.
+
+## Splitting Opal
+* Other projects are using Opal because it fits their needs.  Get MCA and other functionality.
+* Some projects are renaming symbols, and others are not.
+* PMIx has it's own opal, SCX has it's own opal (which PMIx uses for communication), and OMPI of course has it's own OPAL.
+* PROBLEMS:
+   * These projects have to keep syncing with OPAL
+   * These projects have multiple redundant copies of opal.
+   * PMIx will take a while to use any new solution if opal is a new seperate github project.
+* Potential solution
+   * Opal could be modified to take and return a context to support multiple clients.
+   * Would need to think about multiple threads calling into OPAL simultaneously.
+* Projects need: timers, atomics, 
+* WOuld need to do something similar for OMPI for MPI_Sessions.
+* What about datatypes in OPAL?  There are just 8 basic datatypes in OPAL, and maps all MPI datatypes.  It's probably okay to keep this in opal.
+* can start with a default context, and start by moving global variables into context.  Then decide if we want static of dynamic contexts later.
+* Where will this code live?
+   * If it's a separate repo inside of open-mpi organization on github, then devs would have to checkout BOTH, and that would be PAINFUL.
+      * Would also require seperate versioning, release managers, etc...
+   * Can do much of this work in place before separating it out.
+   * If one of the goals is to have a repo you can just get opal from, that could be automatize (rather than submodules)
+* STill have versioning issues.
+   * OPAL (really open-pal, since some other libopal rpm out there) has always been viewed as internal, and versioned with Open MPI.
+   * Could provide a script to help symbol renaming to help multiple versions of opal in a single process for NOW.
+     * Longterm in a perfect world we'd want just one opal in the process... but lots of work to solve this long term.
+  * discussion about script to push upstream to make symbol renaming easier for shortterm.
+
+
+
+
 * :phone: CI:
   * What can we do about the fragility of the Jenkins infrastructure?
     * It seems like one or more of the CI's is broken every week due to lost connections or changed protocols, thereby blocking all commits.
