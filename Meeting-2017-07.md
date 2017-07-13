@@ -327,3 +327,14 @@ Attending Remotely:
 
 * Any other Binary incompatible changes we want to do for v4.0.x (ASAP)?
   * ***RESOLVED:***
+    * Some datatype thingy.  See Geoff Paulsen's notes.
+
+* What to do with OPAL?  We have other projects that use OPAL.  But they all have slightly different copies of OPAL.
+  * PMIx, for example, name shifts his entire OPAL.
+  * But what about those who don't name shift?  You can't have 2 OPALs in a single process.  :frown:
+  * ***RESOLVED:***
+    * ...long complicated discussion...
+    * Would be a good idea over time to add an OPAL context argument to many/most/all OPAL function calls for all the current OPAL global variables.  Nathan and George may work on this over time.
+    * Becomes very, very chanllenging to separate OPAL as an independent project for all kinds of practical release engineering issues
+    * Ralph and George will work together to see if there's any "helper" scripts or support that we can put in OPAL/upstream that will help downstream OPAL consumers (e.g., to help with OPAL symbol renaming, etc.)
+    * More detail in Geoff Paulsen notes.
