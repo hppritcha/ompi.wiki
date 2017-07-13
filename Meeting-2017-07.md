@@ -70,7 +70,7 @@ Attending Remotely:
   * Network
   * Tiered Storage
   * OpenMP/MPI coordination
-  * Language bindings as apps begin using PMIx? (Ralph volunteers to do Fortran!)
+  * Language bindings as apps begin using PMIx? (Josh Hursey volunteers to do Fortran!)
 
 * THURSDAY/GEORGE Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
 
