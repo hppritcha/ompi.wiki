@@ -51,28 +51,6 @@ Attending Remotely:
    * https://github.com/open-mpi/ompi/issues/2614
       * https://github.com/open-mpi/ompi/pull/2615
 
-## Thursday
-
-* :phone: THURSDAY/GEORGE Fujitsu Status
-  * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
-  * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
-
-* :phone: THURSDAY/GEORGE Remove CR from master before we branch for v4.0.x
-
-* :phone: THURSDAY/GEORGE PMIx working group meetings
-  * Network
-  * Tiered Storage
-  * OpenMP/MPI coordination
-  * Language bindings as apps begin using PMIx? (Josh Hursey volunteers to do Fortran!)
-
-* THURSDAY/GEORGE Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
-
-* :phone: THURSDAY/GEORGE Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
-   * Remove MPI symbols removed in MPI-3.0
-      - Can we do this in a way to default to being a compiler error (showing the exact file / linenumber of removed symbol).
-      - Any value in providing a non-default way to turn this into a warning to allow customers to make progress without changing their code?  Many of these changes are straight forward, is this even worth the effort?
-   * Any other Binary incompatible changes we want to do for v4.0.x (ASAP)?
-
 # Done
 
 * THURSDAY/SO GEORGE CAN BE HERE: Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
@@ -315,3 +293,35 @@ Attending Remotely:
     * Yes, it's ok to remove the sm BTL.
     * We still have the SMCUDA BTL.  Would take a bit of work to do all the things that SMCUDA is in VADER.
     * Delete the content of sm BTL and put in an opal_show_help to say "hey, you should be using vader" (call ompi_abort()).  Jeff will do this.
+
+* :phone: THURSDAY/GEORGE Fujitsu Status
+  * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
+  * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
+  * ***RESOLVED:***
+    * Will have slides uploaded.
+
+* THURSDAY/GEORGE Old issue about BTL progress functions: https://github.com/open-mpi/ompi/issues/1695
+  * ***RESOLVED:***
+    * This is done!  Issue closed.
+
+* :phone: THURSDAY/GEORGE Remove CR from master before we branch for v4.0.x
+  * ***RESOLVED:***
+    * See Geoff Paulsen's notes.
+
+* :phone: THURSDAY/GEORGE PMIx working group meetings
+  * Network
+  * Tiered Storage
+  * OpenMP/MPI coordination
+  * Language bindings as apps begin using PMIx? (Josh Hursey volunteers to do Fortran!)
+  * ***RESOLVED:***
+    * Resolved offline with Geoffray, George.  Will continue offline.
+
+* :phone: THURSDAY/GEORGE Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
+   * Remove MPI symbols removed in MPI-3.0
+      - Can we do this in a way to default to being a compiler error (showing the exact file / linenumber of removed symbol).
+      - Any value in providing a non-default way to turn this into a warning to allow customers to make progress without changing their code?  Many of these changes are straight forward, is this even worth the effort?
+  * ***RESOLVED:***
+    * IBM may want to do this in the future.  Probably not any time soon.  Gets a little complicated with removing the C++ bindings.  If not done in 3.0.0, can't do this until 4.0 until the earliest.
+
+* Any other Binary incompatible changes we want to do for v4.0.x (ASAP)?
+  * ***RESOLVED:***
