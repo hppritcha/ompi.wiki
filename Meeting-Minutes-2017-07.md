@@ -291,9 +291,17 @@
   * Distros don't build --disable-dlopen, so python bindings has a problem when using distro versions.
   * Workaround that Python Bindings are currently doing is described in the wiki
   
-* :phone: Fujitsu Status
+# Thursday Morning
+
+## :phone: Fujitsu Status
+  * Presented Status.
+  * Running on ARM8
+     * Discussion about support for ARM8.
+     * Fujitsu doesn't care about ARM8 on v2.0.x or v2.1.x
+     * Fujitsu Cares about v3.0.0 ARM8 support.
   * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
   * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
+  * 
 
 * :phone: Remove CR from master before we branch for v4.0.x
 
@@ -303,11 +311,6 @@
       * https://github.com/open-mpi/ompi/pull/2615
    * Discussion - we'll just continue to fix Nathan and IBM.
 
-* :phone: What is the plan for 4.0 and beyond regarding embedding of:
-  * hwloc v2 and v1
-  * libevent v2.1 and v2.0
-  * pmix 2.0, 3.0, and 1.x
-  * One suggestion: should we make the `external` components higher priority than the embedded components?  This might naturally start deprecating / phasing out the embedded versions.
 * :phone: CI:
   * What can we do about the fragility of the Jenkins infrastructure?
     * It seems like one or more of the CI's is broken every week due to lost connections or changed protocols, thereby blocking all commits.
@@ -317,6 +320,7 @@
       * OMPI web site (probably not)
       * S3
       * Github
+
 * :phone: PMIx working group meetings
   * Network
   * Tiered Storage
