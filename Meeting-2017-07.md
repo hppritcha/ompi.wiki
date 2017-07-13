@@ -46,11 +46,6 @@ Attending Remotely:
 
 # Topics to discuss
 
-* :phone: Multithreaded Onesided - It's buggy, just fix bugs or refactor?
-   * https://github.com/open-mpi/ompi/issues/2530
-   * https://github.com/open-mpi/ompi/issues/2614
-      * https://github.com/open-mpi/ompi/pull/2615
-
 # Done
 
 * THURSDAY/SO GEORGE CAN BE HERE: Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
@@ -315,6 +310,13 @@ Attending Remotely:
   * Language bindings as apps begin using PMIx? (Josh Hursey volunteers to do Fortran!)
   * ***RESOLVED:***
     * Resolved offline with Geoffray, George.  Will continue offline.
+
+* :phone: Multithreaded Onesided - It's buggy, just fix bugs or refactor?
+  * https://github.com/open-mpi/ompi/issues/2530
+  * https://github.com/open-mpi/ompi/issues/2614
+    * https://github.com/open-mpi/ompi/pull/2615
+  * ***RESOLVED:***
+    * Bugs are being worked out over time.
 
 * :phone: THURSDAY/GEORGE Plans for v4.0.x (recall: new datatype stuff on master is backwards incompatible with v3.0.x -- https://github.com/open-mpi/ompi/pull/3441)
    * Remove MPI symbols removed in MPI-3.0
