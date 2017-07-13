@@ -293,15 +293,19 @@
   
 # Thursday Morning
 
-## :phone: Fujitsu Status
-  * Presented Status.
-  * Running on ARM8
-     * Discussion about support for ARM8.
-     * Fujitsu doesn't care about ARM8 on v2.0.x or v2.1.x
-     * Fujitsu Cares about v3.0.0 ARM8 support.
-  * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
-  * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
-  * 
+## Fujitsu Status
+* Presented Status.
+* Running on ARM8 (newly named AARCH64)
+   * Discussion about support for ARM8.
+   * Fujitsu doesn't care about ARM8 on v2.0.x or v2.1.x
+   * Fujitsu Cares about v3.0.0 ARM8 support.
+   * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
+   * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
+* Fujitsu backported some assembly from v3.0 to v2.0.x or v2.1.x
+  * on v3.0.0 open-mpi is enabling-builtin-atomics by default
+     * But the performance is worse (we don't know why).
+* ARM (AARCH64) Support of Open MPI (currently list v4-v8)
+   * Delete v4 and v5
 
 * :phone: Remove CR from master before we branch for v4.0.x
 
