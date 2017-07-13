@@ -150,7 +150,7 @@
   * when you rebase and merge it assigns each new commit a new time, and new commit hash all at rebase time.
 
 ## UCX packaging in OMPI sources (Mellanox)
-  * Want this in OMPI v4.0
+  * Want this in OMPI v3.1
   * Configuration prerequisites
     * When we turn it on (check available fabrics, tcp should be available soon, then UCX can be always on)
   * How new versions are updated
@@ -309,7 +309,11 @@
 * ARM (AARCH64) Support of Open MPI (currently list v4-v8)
    * Delete v4 and v5
 
-* :phone: Remove CR from master before we branch for v4.0.x
+## Discussion about requiring C99 or C11 compilers to build open mpi
+   * mpi.h must stay at C89.
+   * Going to create an issue with compiler versions to remove support for in v3.1
+
+* :phone: Remove CR from master before we branch for v3.1.x
 
 ##  Multithreaded Onesided - It's buggy, just fix bugs or refactor?
    * https://github.com/open-mpi/ompi/issues/2530
