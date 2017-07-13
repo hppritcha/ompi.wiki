@@ -309,6 +309,7 @@
    * Delete v4 and v5
 * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
    * Support non PML persistent requests.
+   * Wants to 'schedule' the requests in a start_all situation to improve bandwidth.
 * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
    * George suggested using an external tool with debug interface to check message queues on a timer.  This keeps the timer out of the critical progress loop.
    * It may not detect deadlocks, and just 
