@@ -57,13 +57,6 @@ Attending Remotely:
   * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
   * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
 
-* Can we delete BTL SM?
-  * Probably?  Want to get Geroge's approval first.
-  * Can we remove BTL SM in 3.0.0?
-    * It would have been nice to alias "sm" to "vader".
-    * In principle, RM's are ok to delete for 3.0.
-    * Too late to bring in any meaningful aliasing support in 3.0.0.  Maybe add it in OMPI-NEXT...?
-
 * :phone: THURSDAY/GEORGE Remove CR from master before we branch for v4.0.x
 
 * :phone: THURSDAY/GEORGE PMIx working group meetings
@@ -311,3 +304,14 @@ Attending Remotely:
   * Other random CI updates
   * ***RESOLVED:***
     * Things seem to be getting better.
+
+* Can we delete BTL SM?
+  * Probably?  Want to get Geroge's approval first.
+  * Can we remove BTL SM in 3.0.0?
+    * It would have been nice to alias "sm" to "vader".
+    * In principle, RM's are ok to delete for 3.0.
+    * Too late to bring in any meaningful aliasing support in 3.0.0.  Maybe add it in OMPI-NEXT...?
+  * ***RESOLVED:***
+    * Yes, it's ok to remove the sm BTL.
+    * We still have the SMCUDA BTL.  Would take a bit of work to do all the things that SMCUDA is in VADER.
+    * Delete the content of sm BTL and put in an opal_show_help to say "hey, you should be using vader" (call ompi_abort()).  Jeff will do this.
