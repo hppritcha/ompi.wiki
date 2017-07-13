@@ -278,6 +278,7 @@
   * Artem and Ralph will talk next week.
 
 ## Rankfile mapper: Ralph can no longer maintain it.  Who will become the maintainer? (IBM volunteered)
+  * Ralph and IBM have a call next week to transition.
 
 ## Shall we link components against their native main library - e.g., ORTE components to libopen-rte?
   * See https://github.com/open-mpi/ompi/issues/3705
@@ -301,13 +302,18 @@
    * Discussion about support for ARM8.
    * Fujitsu doesn't care about ARM8 on v2.0.x or v2.1.x
    * Fujitsu Cares about v3.0.0 ARM8 support.
-   * [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
-   * [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
 * Fujitsu backported some assembly from v3.0 to v2.0.x or v2.1.x
   * on v3.0.0 open-mpi is enabling-builtin-atomics by default
      * But the performance is worse (we don't know why).
 * ARM (AARCH64) Support of Open MPI (currently list v4-v8)
    * Delete v4 and v5
+* [PR #3701](https://github.com/open-mpi/ompi/pull/3701) Non-PML persistent requests
+   * Support non PML persistent requests.
+* [PR #3700](https://github.com/open-mpi/ompi/pull/3700) Hang-up detection feature
+   * George suggested using an external tool with debug interface to check message queues on a timer.  This keeps the timer out of the critical progress loop.
+   * It may not detect deadlocks, and just 
+   * The timeout is disabled, but it adds overhead to critical synchronization progress.
+
 
 ## Discussion about requiring C99 or C11 compilers to build open mpi
    * mpi.h must stay at C89.
