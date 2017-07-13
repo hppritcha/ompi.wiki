@@ -320,7 +320,17 @@
    * mpi.h must stay at C89.
    * Going to create an issue with compiler versions to remove support for in v3.1
 
-* :phone: Remove CR from master before we branch for v3.1.x
+## Removing btl_sm for v3.0.0
+* Discussion that there's no time for aliasing
+   * But not needed since in v3.1 we'll have some transport aliasing
+   * Decided Jeff will remove btl_sm and add some message in a btl_sm that will abort and print message to use sm_vader if they are explicitly requesting btl_sm.
+
+## Remove CR from master before we branch for v3.1.x
+* it was removed for v2.0, but not removed from master.
+* then it is STILL in v3.0.0 (which was branched from master)
+* George will go through and keep the parts he wants, and remove the rest.
+* So just do the simple removal of configure flag for CR for v3.0.0 and better removal can then  come later.
+   * Ralph had a caution about one trickey configure variable need to be careful with.
 
 ##  Multithreaded Onesided - It's buggy, just fix bugs or refactor?
    * https://github.com/open-mpi/ompi/issues/2530
