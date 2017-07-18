@@ -5,6 +5,7 @@
 Add one of these commands to a new comment on the PR. Testing should be retriggered shortly (some sites have a few minute delay in polling).
 
  * All CI tests: `bot:retest`
+ * Open MPI Pull Request Build Checker: `bot:ompi:retest`
  * IBM: `bot:ibm:retest`
    - GNU only: `bot:ibm:gnu:retest`
    - PGI only: `bot:ibm:pgi:retest`
