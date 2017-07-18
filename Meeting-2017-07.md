@@ -338,3 +338,7 @@ Attending Remotely:
     * Becomes very, very chanllenging to separate OPAL as an independent project for all kinds of practical release engineering issues
     * Ralph and George will work together to see if there's any "helper" scripts or support that we can put in OPAL/upstream that will help downstream OPAL consumers (e.g., to help with OPAL symbol renaming, etc.)
     * More detail in Geoff Paulsen notes.
+
+# Presentation Material
+
+* [Fujitsu's Status](https://github.com/open-mpi/ompi/wiki/Meeting-2017-07-attachments/20170711_Fujitsu-OMPI-Dev-Meeting.pdf)
