@@ -22,6 +22,7 @@
 
 ### 2.0.3
 * Targeting next 2.0.x October.
+* Something on nVidia cluster broke, lots of tests failed.
 
 ### Review v2.x
 * Want to do a 2.1 RC by end of this week.
@@ -44,6 +45,9 @@
    * Don't know if external component can handle the new hwloc 2.0.0a
       * Some minor breaks from hwloc 1.x to 2.0.  Don't know if this PR handles the external.
    * If this PR doesn't update the external component, then we'd file a blocker issue to allow external to support hwloc 2.0.0.
+* [dlopen LTDL_PRIVATE for python bindings](https://github.com/open-mpi/ompi/issues/3705)
+   * Other's please test platforms and update platforms.
+
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 
@@ -58,7 +62,8 @@
 ---
 ### Exceptional topics
 * SPI - no news is good news.
-* We'll wait for Jeff S. to put out new auditing google doc.
+* Jeff S. to put out new auditing google sheet.  He will send out "soon".
+* Briant updated release page.
 
 
 ---
