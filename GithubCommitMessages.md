@@ -29,7 +29,7 @@ like; they'll all be linked in a similar manner.
 Attach the commit message and close the ticket
 ----------------------------------------------
 
-Similar to attaching to the commit message, you can also close a Github issue from a git commit message.  For example, if you use the word "Closes" or "Fixes" before the "#<integer>" form (e.g., `Closes #2`), it will both link your commit message *and* close the issue.
+This only works for the `master` branch!  Github's action shortcuts (`closes`, `fixes`, etc.) only work on the default branch of the repository, which is `master` for the ompi repository.  Similar to attaching to the commit message, you can also close a Github issue from a git commit message.  For example, if you use the word "Closes" or "Fixes" before the "#<integer>" form (e.g., `Closes #2`), it will both link your commit message *and* close the issue.
 
 Note that the closing token is case-insensitive -- you can use `Closes` or `closes` (or `fixes` or `Fixes`).
 
