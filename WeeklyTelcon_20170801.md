@@ -36,6 +36,8 @@
 * Released v3.0.0 RC2 on Friday.
 * XLC v12 is giving a lot of issues.
    * IBM will comment by Friday if we can cut support for v12.
+* [Propagating PMIx components directory path - Issue3980](https://github.com/open-mpi/ompi/issues/3980)
+   * Blocker for v3.0.0
 * v3.0.0 Schedule?
    * Need to work on v3.0 bugs!
 
@@ -47,7 +49,6 @@
    * If this PR doesn't update the external component, then we'd file a blocker issue to allow external to support hwloc 2.0.0.
 * [dlopen RTLD_LOCAL for python bindings](https://github.com/open-mpi/ompi/issues/3705)
    * Other's please test platforms and update platforms.
-
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 
