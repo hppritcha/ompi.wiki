@@ -5,9 +5,7 @@
 ## Attendees
 * Geoff Paulsen
 * Jeff Squyres (Cisco)
-* Howard Pritchard
 * Josh Hursey
-* David Bernholdt (ORNL)
 * Edgar Gabriel
 * Geoffroy Vallee (ORNL)
 * Ralph
@@ -15,8 +13,6 @@
 
 ---
 ## Agenda
-* Ralph won't be on the call today, but asked if we could discuss [HWLOC 2.0.0a PR 3951](https://github.com/open-mpi/ompi/pull/3951)
-
 
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 * 
@@ -25,35 +21,26 @@
 * Targeting next 2.0.x October.
 
 ### Review v2.x
-* Targeting next 2.1.x mid-August.
-* At the moment all v2.1 PRs are failing due to [Issue 3890](https://github.com/open-mpi/ompi/issues/3890)
-   * Going to try a run without MxM built in and see if still have issue.
-   * Howard can't reproduce.
+* Want to do a 2.1 RC by end of this week.
+* A whole pile of open PRs on v2.1 series.  Need to go through these as well.
+   * Jeff will review these.
 * Issue looks related to v2.x: [Issue 3685](https://github.com/open-mpi/ompi/issues/3685)
-   * no one has looked at yet.
-
+   * Jeff added a target and milestone to give this visibility.
+   * Discussion.  Could be related to open MPI's memory patcher.
 
 ### Review [Milestones v3.0](https://github.com/open-mpi/ompi/milestones/v3.0)
-* Want to get [PR3863](https://github.com/open-mpi/ompi/pull/3863)
-* Get PRs into v3.0.0 in today, and create RC2 tomorrow.
-* Amazon is showing failure of SLURM PMI1 support (SLURMs default)
-   * easier to see on master.
-   * Howard can fix, need to PR to v3.0.0
-* Testing on v3.0.0
-   * a bunch of errors, but possibly just because SLURM + PMI1 doesn't support Comm_accept.
-* PMI1 or PMI2 keys aren't automatically exchanged.
+* Released v3.0.0 RC2 on Friday.
+* XLC v12 is giving a lot of issues.
+   * IBM will comment by Friday if we can cut support for v12.
 * v3.0.0 Schedule?
-   * Howard wants to create an RC2 tomorrow.
-       * No reason not to put an RC2 out even though not fully automated, and bug count to 0.
-   * Brian Jeff and Howard will discuss Monday.
-   * If we really want it completely automated for v3.0.0 release, it's up to Brian's schedule.
-
-## Next branch (v3.1?)
-   * Branch for next release will be End of Face to Face in July.
+   * Need to work on v3.0 bugs!
 
 ## Master
-   * Ralph working on hwloc upgrade. maybe next week.
-
+* Ralph won't be on the call today, but asked if we could discuss [internal HWLOC 2.0.0a PR 3951](https://github.com/open-mpi/ompi/pull/3951)
+   * Cisco did some sanity checking, They all seem to be working properly.
+   * Don't know if external component can handle the new hwloc 2.0.0a
+      * Some minor breaks from hwloc 1.x to 2.0.  Don't know if this PR handles the external.
+   * If this PR doesn't update the external component, then we'd file a blocker issue to allow external to support hwloc 2.0.0.
 
 ### Review [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 
