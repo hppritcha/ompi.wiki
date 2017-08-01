@@ -15,7 +15,7 @@
 
 ---
 ## Agenda
-* Ralph won't be on the call today, but asked if we could discuss https://github.com/open-mpi/ompi/pull/3951
+* Ralph won't be on the call today, but asked if we could discuss [HWLOC 2.0.0a PR 3951](https://github.com/open-mpi/ompi/pull/3951)
 
 
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
