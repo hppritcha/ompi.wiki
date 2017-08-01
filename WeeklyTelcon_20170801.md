@@ -45,7 +45,7 @@
    * Don't know if external component can handle the new hwloc 2.0.0a
       * Some minor breaks from hwloc 1.x to 2.0.  Don't know if this PR handles the external.
    * If this PR doesn't update the external component, then we'd file a blocker issue to allow external to support hwloc 2.0.0.
-* [dlopen LTDL_PRIVATE for python bindings](https://github.com/open-mpi/ompi/issues/3705)
+* [dlopen RTLD_LOCAL for python bindings](https://github.com/open-mpi/ompi/issues/3705)
    * Other's please test platforms and update platforms.
 
 
