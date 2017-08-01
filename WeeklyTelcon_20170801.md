@@ -3,13 +3,16 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* Geoff Paulsen
+* Geoff Paulsen (IBM)
 * Jeff Squyres (Cisco)
-* Josh Hursey
-* Edgar Gabriel
-* Geoffroy Vallee (ORNL)
+* Brian Barrett (Amazon)
+* Edgar Gabriel (UofH)
+* Josh Hursey (IBM)
 * Ralph
-* Artem
+* Joshua Ladd (Mellanox)
+* Artem (Mellanox)
+* Thomas Naughton
+* Todd Kordenbrock
 
 ---
 ## Agenda
