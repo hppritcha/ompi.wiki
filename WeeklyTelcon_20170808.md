@@ -49,8 +49,8 @@
   - https://github.com/open-mpi/ompi/issues/3811
   - Josh to work on a configure check for XLC version, and `ppc64` vs `ppc64le` support
     - https://github.com/open-mpi/ompi/issues/4053
-* PMIx external v1.2 support (https://github.com/open-mpi/ompi/issues/3977)
-  - Ralph listed as a non-blocker, but if someone wants to get it working again we'll keep accepting patches.
+* Hostfile behavior change (https://github.com/open-mpi/ompi/issues/3984)
+  - Ralph listed as a non-blocker since it changes behavior.
 * A number of blockers still outstanding that need to be addressed
 * Want an rc -soon- but probably not until Monday at the earliest.
 
