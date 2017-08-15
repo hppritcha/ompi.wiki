@@ -12,6 +12,7 @@
 * Howard
 * Ralph Castain (Intel)
 * Nathan Hjelm (LANL)
+* Mohan
 ---
 ## Agenda
 
@@ -29,20 +30,20 @@
 * PR4059 - NEWs
    * Some discussion about -xrc issue.  Is this a regression from v2.x or existed always.
    * Artem will test, and add info to the NEWs.
-* Build issue reported to the OMPI users list:
-  - https://www.mail-archive.com/users@lists.open-mpi.org/msg31383.html
-  - Jeff S. to file an issue for it so we can track it.
-* RC for v2.1.2 by end of the week.
+* Will roll a new v2.1.x RC after tonight's tests look good.
 
 ### Review v3.0.x [Milestones v3.0](https://github.com/open-mpi/ompi/milestone/17)
-* Atomics - builtin atomics disabled for now.
-  - Goal to move to C11 atomics, but performance issues might stand in our way.
+* PR 3980 - If you set OPAL_PREFIX, PMIX has it's own plugin directories.  Moving OPAL_PREFIX
+   * Fixed in 4052.
 * XLC related tickets
   - https://github.com/open-mpi/ompi/issues/3816 (Close as won't fix, compiler too old)
   - https://github.com/open-mpi/ompi/issues/3817
   - https://github.com/open-mpi/ompi/issues/3811
   - Josh to work on a configure check for XLC version, and `ppc64` vs `ppc64le` support
     - https://github.com/open-mpi/ompi/issues/4053
+    * Josh H. Working on configure check but hasn't had cycles.
+* Issue3992 - BSD div-by-0 in hwloc - More of an issue with a particular version of Free BSD issue, just document.
+   * For this particular version, just use GCC, Clang introduces the issue.
 * Hostfile behavior change (https://github.com/open-mpi/ompi/issues/3984)
   - Ralph listed as a non-blocker since it changes behavior.
 * A number of blockers still outstanding that need to be addressed
