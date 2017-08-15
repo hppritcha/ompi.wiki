@@ -28,8 +28,6 @@ Generic Git information:
 
 ## Development Documents
 
-* DRAFT: [[User Migration Guide: 1.8.x and v1.10.x to v2.0.0]]
-* DRAFT: [[Developer Migration Guide: v1.8.x and v1.10.x to v2.x]]
 * [[Are you a new developer to the Open MPI project?|NewDeveloper]]
 * [[Open MPI project infrastructure|infrastructure]]
 * [[Mailing lists used by the Open MPI development team|MailingLists]]
@@ -108,17 +106,6 @@ Generic Git information:
 * [[OpenMPI and Process Affinity: A primer for the hopelessly confused|ProcessAffinity]]
 * [[Modex-less Launches: How to get faster and more scalable launches|ModexlessLaunch]]
 * [[Process placement|ProcessPlacement]]
-
-## Release documents
-
-* General information
-  * [[Release methodology|ReleaseMethodology]]
-  * [[Release procedures|ReleaseProcedures]]
-    * [[Manual tests to conduct before releasing|ManualReleaseTests]]
-  * [[Release Manager management of bugs|RMManagementOfBugs]] (in general, may be superseded by individual release managers/series requirements)
-  * [[How to submit Pull Requests|InitialGitSetup#workflow-for-cherry-pick-model]]
-* [[v1.7 series|Releasev17]]
-* [[v2.x series|Releasev2x]]
 
 ## Administrative documents
 

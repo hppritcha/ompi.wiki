@@ -19,6 +19,11 @@ The following pages are very old and likely completely out of date.  They are re
 * [[Runtime Interposition Project|Runtime_Interposition]] (Code named: Pineapple)
 * [[ORTE Out-of-Band v2.0|OOBv2.0]]
 
+# Development Documents
+
+* DRAFT: [[User Migration Guide: 1.8.x and v1.10.x to v2.0.0]]
+* DRAFT: [[Developer Migration Guide: v1.8.x and v1.10.x to v2.x]]
+
 # ORTE documents
 
 * [[Hostfile Usage Plan|HostFilePlan]]
@@ -31,3 +36,11 @@ The following pages are very old and likely completely out of date.  They are re
   * [[List of current frameworks and what they do, and diagram of how they interact|OrteFrameworks]]
   * [[Sample use cases showing how frameworks are used|OrteUseCases]]
 * [[ORTE Scalability Plan and Measurements|ORTEScalabilityTesting]]
+
+# Release Documents
+* [[Release Methodology | ReleaseMethodology]]
+* [[Release procedures|ReleaseProcedures]]
+* [[Manual tests to conduct before releasing|ManualReleaseTests]]
+* [[Release Manager management of bugs|RMManagementOfBugs]] (in general, may be superseded by individual release managers/series requirements)
+* [[v1.7 series|Releasev17]]
+* [[v2.x series|Releasev2x]]
