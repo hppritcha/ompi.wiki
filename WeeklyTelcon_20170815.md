@@ -30,6 +30,7 @@
 * PR4059 - NEWs
    * Some discussion about -xrc issue.  Is this a regression from v2.x or existed always.
    * Artem will test, and add info to the NEWs.
+* [PR4080](https://github.com/open-mpi/ompi/pull/4080) - More than just VERSION change.  Some cleanup, but also removes some hand-coded assembly.
 * Will roll a new v2.1.x RC after tonight's tests look good.
 
 ### Review v3.0.x [Milestones v3.0](https://github.com/open-mpi/ompi/milestone/17)
