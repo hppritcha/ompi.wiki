@@ -34,20 +34,23 @@
 
 ### Review v3.0.x [Milestones v3.0](https://github.com/open-mpi/ompi/milestone/17)
 * PR 3980 - If you set OPAL_PREFIX, PMIX has it's own plugin directories.  Moving OPAL_PREFIX
-   * Fixed in 4052.
+   * Fixed in 4052. - Will go into RC3.
 * XLC related tickets
-  - https://github.com/open-mpi/ompi/issues/3816 (Close as won't fix, compiler too old)
   - https://github.com/open-mpi/ompi/issues/3817
   - https://github.com/open-mpi/ompi/issues/3811
   - Josh to work on a configure check for XLC version, and `ppc64` vs `ppc64le` support
-    - https://github.com/open-mpi/ompi/issues/4053
+    - https://github.com/open-mpi/ompi/issues/4053 and 3816
     * Josh H. Working on configure check but hasn't had cycles.
-* Issue3992 - BSD div-by-0 in hwloc - More of an issue with a particular version of Free BSD issue, just document.
+* Issue3992(https://github.com/open-mpi/ompi/issues/3984) - BSD div-by-0 in hwloc - More of an issue with a particular version of Free BSD issue, just document.
    * For this particular version, just use GCC, Clang introduces the issue.
 * Hostfile behavior change (https://github.com/open-mpi/ompi/issues/3984)
-  - Ralph listed as a non-blocker since it changes behavior.
-* A number of blockers still outstanding that need to be addressed
-* Want an rc -soon- but probably not until Monday at the earliest.
+* PR - libpmix with devel headers, a linking thing that needs to be fixed [PR4046](https://github.com/open-mpi/ompi/pull/4046)
+* PR - 4022 - hwloc upgrade to v1.11.7.
+* After PRs go in.  Will Generate an RC 3 tomorrow after we get all of these in.
+   * Do an RC4 when Ralph gets PMIx changes in.
+* Some discussion in mail that Open MPI not compatible with libevent 2.1.8,
+   * It's REALLY just a timing issue that hits an IO forwarding issue. - NOT backported.
+   * Add an item to the NEWS that we (v3.0) ARE now compatible with libevent 2.1.8
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * `make check` failure with opal_fifo/opal_lifo issue found by CI tests
