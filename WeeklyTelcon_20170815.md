@@ -54,36 +54,16 @@
    * Add an item to the NEWS that we (v3.0) ARE now compatible with libevent 2.1.8
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
-* `make check` failure with opal_fifo/opal_lifo issue found by CI tests
-  - Here is one example from [PR #4028](https://github.com/open-mpi/ompi/pull/4028)
-    - https://jenkins.open-mpi.org/jenkins/job/open-mpi.pull_request/989/
-    - Suggest getting more information from the `make check` (add [serial-test](https://www.gnu.org/software/automake/manual/html_node/Serial-Test-Harness.html) to automake)
-```shell
-make[4]: Entering directory '/PATHTOTESTDIR/src/test/class'
-PASS: opal_bitmap
-FAIL: opal_hash_table
-FAIL: opal_proc_table
-FAIL: opal_tree
-FAIL: opal_list
-FAIL: opal_value_array
-PASS: opal_pointer_array
-FAIL: opal_lifo
-FAIL: opal_fifo
-============================================================================
-Testsuite summary for Open MPI Run Time Environment gitclone
-============================================================================
-# TOTAL: 9
-# PASS:  2
-# SKIP:  0
-# XFAIL: 0
-# FAIL:  7
-# XPASS: 0
-# ERROR: 0
-============================================================================
-See test/class/test-suite.log
-Please report to http://www.open-mpi.org/community/help/
-============================================================================
-```
+* Does appear we have a number of PMI install failures on master.
+   * Perhaps could have been fixed, since it's dated on the 12th.  Cisco / Absoft.
+      * 'nm_check_prefix' - this test requires an ENV to run.  There is a directive in Makefile.am to run.
+          * This test is used to report exported symbols that shouldn't be exported.
+          * For some environments this check isn't working.  Will get Mark to look at again.
+          * Mark (IBM) will look at.
+   * gds_dstore in PMIx - compile error.  Undefined reference to opal_atomic.
+* Something is missing in hwloc tarball - missing netloc
+* libpmix failed in linking against libopal.
+   * Ralph will look at these.
 
 ---
 ## MTT / Jenkins Testing
@@ -100,10 +80,13 @@ Please report to http://www.open-mpi.org/community/help/
 ---
 
 ## Exceptional topics
+* AWS - 1 year renewal coming up.
+   * Thank you Amazon.  
+   * Brian will take car of renewal.
 
 * Next face-to-face meeting
-  - Do we need another meeting before/around Nov?
-
+  * Jan / Feb
+  * Dallas, San Jose, Portland, Albuquerque
 
 ---
 ### Status Updates:
