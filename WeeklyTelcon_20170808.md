@@ -5,14 +5,13 @@
 ## Attendees
 * Josh Hursey (IBM)
 * Jeff Squyres (Cisco)
+* Geoff Paulsen (IBM)
 * Artem (Mellanox)
-* Edgar Gabriel (UofH)
-* George Bosilca (UTK)
-* Joshua Ladd (Mellanox)
-* Nathan Hjelm (LANL)
+* Brian Barrett
+* Geoffroy Vallee (ORNL)
+* Howard
 * Ralph Castain (Intel)
-* Todd Kordenbrock
-
+* Nathan Hjelm (LANL)
 ---
 ## Agenda
 
@@ -23,6 +22,12 @@
 * Nothing new to report.
 
 ### Review v2.x [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestone/28)
+* 212
+   * Status of 4071 - PMIX visibility.
+   * Released in PMIx 1.2.3.
+   * Take this pending a review.
+* PR4059 - NEWs
+
 * [PR #4042](https://github.com/open-mpi/ompi/pull/4042)
   - Also on [v3.0.x in PR #4041](https://github.com/open-mpi/ompi/pull/4041)
   - Ref [Issue #3685](https://github.com/open-mpi/ompi/issues/3685)
