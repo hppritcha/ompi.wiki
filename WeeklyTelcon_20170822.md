@@ -12,10 +12,6 @@
 * Edgar Gabriel
 * Todd Kordenbrock
 * Mohan
-
-* Geoffroy Vallee (ORNL)
-* Howard
-* Nathan Hjelm (LANL)
 ---
 ## Agenda
 
