@@ -23,12 +23,17 @@
 
 ### Review v2.x [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestone/28)
 * 212
+   * Howard put out an RC last week.
+   * Big Endian Support Stuff to put in here - 4105 needs review.
+
    * Status of 4071 - PMIX visibility.
    * Released in PMIx 1.2.3.
    * Take this pending a review.
-* PR4059 - NEWs
+* [PR4059](https://github.com/open-mpi/ompi/pull/4059) - NEWs
    * Some discussion about -xrc issue.  Is this a regression from v2.x or existed always.
    * Artem will test, and add info to the NEWs.
+      * Still an openib issue, only on the v2.x branch.  v2.0.x and v3.0.x does NOT reproduce.
+      * not reproducible does not mean it's not there.
 * [PR4080](https://github.com/open-mpi/ompi/pull/4080) - More than just VERSION change.  Some cleanup, but also removes some hand-coded assembly.
 * Will roll a new v2.1.x RC after tonight's tests look good.
 
