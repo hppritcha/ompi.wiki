@@ -22,7 +22,7 @@
 * Nothing new to report.
 
 ### Review v2.x [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestone/28)
-* 212
+* v2.1.2
    * Howard put out an RC last week.
    * Big Endian Support Stuff to put in here - 4105 needs review.
 * [PR4059](https://github.com/open-mpi/ompi/pull/4059) - NEWs
@@ -30,28 +30,16 @@
    * Artem tested:
       * Still an openib issue, only on the v2.x branch.  v2.0.x and v3.0.x does NOT reproduce.
       * not reproducible does not mean it's not there.
-* [PR4080](https://github.com/open-mpi/ompi/pull/4080) - More than just VERSION change.  Some cleanup, but also removes some hand-coded assembly.
-* Will roll a new v2.1.x RC after tonight's tests look good.
+* Jeff won't put out an RC, until he can talk to Howard later this week.
 
 ### Review v3.0.x [Milestones v3.0](https://github.com/open-mpi/ompi/milestone/17)
-* PR 3980 - If you set OPAL_PREFIX, PMIX has it's own plugin directories.  Moving OPAL_PREFIX
-   * Fixed in 4052. - Will go into RC3.
-* XLC related tickets
-  - https://github.com/open-mpi/ompi/issues/3817
-  - https://github.com/open-mpi/ompi/issues/3811
-  - Josh to work on a configure check for XLC version, and `ppc64` vs `ppc64le` support
-    - https://github.com/open-mpi/ompi/issues/4053 and 3816
-    * Josh H. Working on configure check but hasn't had cycles.
-* Issue3992(https://github.com/open-mpi/ompi/issues/3984) - BSD div-by-0 in hwloc - More of an issue with a particular version of Free BSD issue, just document.
-   * For this particular version, just use GCC, Clang introduces the issue.
-* Hostfile behavior change (https://github.com/open-mpi/ompi/issues/3984)
-* PR - libpmix with devel headers, a linking thing that needs to be fixed [PR4046](https://github.com/open-mpi/ompi/pull/4046)
-* PR - 4022 - hwloc upgrade to v1.11.7.
-* After PRs go in.  Will Generate an RC 3 tomorrow after we get all of these in.
-   * Do an RC4 when Ralph gets PMIx changes in.
-* Some discussion in mail that Open MPI not compatible with libevent 2.1.8,
-   * It's REALLY just a timing issue that hits an IO forwarding issue. - NOT backported.
-   * Add an item to the NEWS that we (v3.0) ARE now compatible with libevent 2.1.8
+* Last week's RC did NOT go out.
+* How close is Ralph to the next PMIx update.  Ready to go with v2.0.1.  Not a lot of change from what's in there now and v2.0.1
+* Will get PMIx v2.0.1 in today, let MTT run tonight, and do RC4 tomorrow (skipping RC3)
+* What to do with Issue4126?
+   * Could be fairly easy to fix.  Doesn't translate the lower level error into MPI_ERROR_NO_KEY?
+   * PR3743 was a recent change. 
+* Ralph has 4 PRs for v3.0.x, a few need reviews.  Brian will do when he gets some time.
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * Does appear we have a number of PMI install failures on master.
@@ -72,12 +60,28 @@
 * 
 
 ### MTT Dev status:
-*
+* Discussion on moving the nm_check test from 'make check' to MTT tests.
+   * Want this to fail at PR creation time.
+   * 'make check' - users run after they build Open MPI on their systems, so 3rd party libraries cause this to fail.
+   * Prefer this NOT in MTT, but for each PR.  Perhaps a separate jenkin's PR test.
+   * Agree that a check like is good, but MTT is too late.
+   * disable_dlopen caused it to fail.
+   * Absoft added _C version of MPI symbols.
+* Do we even want user's running this?
+   * Open MPI users probably run 'make check'
+   * make it stand alone script included in tarball.
 
 ### Jenkins CI
-*
 
----
+## Master
+* Some things missing out of SHMEM - Issue4098
+* userlist talking about ROCE issue
+* PR4121 - fixes component linking model to link against project level library.
+   * Couldn't figure out something that would work well with automake.
+   * Only adding one library to each component. 
+
+## Master testing
+* Cisco added a bunch of new mtt platforms, but not sure why the v3.0.x tests didn't run in last 48 hours.
 
 ## Exceptional topics
 * AWS - 1 year renewal coming up.
