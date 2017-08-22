@@ -78,15 +78,15 @@
 * userlist talking about ROCE issue
 * PR4121 - fixes component linking model to link against project level library.
    * Couldn't figure out something that would work well with automake.
-   * Only adding one library to each component. 
+   * Only adding one library to each component.
 
 ## Master testing
 * Cisco added a bunch of new mtt platforms, but not sure why the v3.0.x tests didn't run in last 48 hours.
 
 ## Exceptional topics
 * AWS - 1 year renewal coming up.
-   * Thank you Amazon.  
-   * Brian will take car of renewal.
+   * Thank you Amazon.
+   * Brian will take care of renewal.
 
 * Next face-to-face meeting
   * Jan / Feb
