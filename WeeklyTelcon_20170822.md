@@ -79,6 +79,7 @@
 * PR4121 - fixes component linking model to link against project level library.
    * Couldn't figure out something that would work well with automake.
    * Only adding one library to each component.
+   * Josh wrote a script to inject these libraries across the whole tree
 
 ## Master testing
 * Cisco added a bunch of new mtt platforms, but not sure why the v3.0.x tests didn't run in last 48 hours.
@@ -87,6 +88,7 @@
 * AWS - 1 year renewal coming up.
    * Thank you Amazon.
    * Brian will take care of renewal.
+* Ompibot email forwarding setup - Thanks Ralph
 
 * Next face-to-face meeting
   * Jan / Feb
