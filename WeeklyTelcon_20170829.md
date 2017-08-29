@@ -55,11 +55,12 @@
           * This test is used to report exported symbols that shouldn't be exported.
           * For some environments this check isn't working.  Will get Mark to look at again.
           * Mark (IBM) will look at.
-   * Should have a separate PR that takes it out, and have a separate PR to discuss.
+   * IBM will file a separate PR that takes it out, and use the existing PR to discuss.
    * will create a seperate PR to remove it today, and then discuss the correct fix in the existing PR.
 * libpmix failed in linking against libopal.
-   * Ralph will look at these.
    * atomic opal_atomic - 64bit in 32bit?  In PMIX?
+   * Need to look at some more.
+
 
 ---
 ## MTT / Jenkins Testing
@@ -103,56 +104,6 @@
    * v2.0.x and v2.1.x has the same version of PMIx in it.  ABI stayed the same, but some handshake or something.
    * Starting with v3.0.0, we should build tests with v3.0.0 and do testing to ensure they run with future v3.x.x for ABI.
 
-
-* Next face-to-face meeting
-  * Jan / Feb
-  * San Jose, Portland, Albuquerque, Dallas
-
----
-### Status Updates:
-
-### Status Update Rotation
-1. Mellanox, Sandia, Intel
-1. LANL, Houston, IBM, Fujitsu
-1. Amazon,
-1. Cisco, ORNL, UTK, NVIDIA
-
----
-### Back to 2017 [[WeeklyTelcon-2017]]
-
-
-&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&
-
-### MTT Dev status:
-* Discussion on moving the nm_check test from 'make check' to MTT tests.
-   * Want this to fail at PR creation time.
-   * 'make check' - users run after they build Open MPI on their systems, so 3rd party libraries cause this to fail.
-   * Prefer this NOT in MTT, but for each PR.  Perhaps a separate jenkin's PR test.
-   * Agree that a check like is good, but MTT is too late.
-   * disable_dlopen caused it to fail.
-   * Absoft added _C version of MPI symbols.
-* Do we even want user's running this?
-   * Open MPI users probably run 'make check'
-   * make it stand alone script included in tarball.
-
-### Jenkins CI
-
-## Master
-* Some things missing out of SHMEM - Issue4098
-* userlist talking about ROCE issue
-* PR4121 - fixes component linking model to link against project level library.
-   * Couldn't figure out something that would work well with automake.
-   * Only adding one library to each component.
-   * Josh wrote a script to inject these libraries across the whole tree
-
-## Master testing
-* Cisco added a bunch of new mtt platforms, but not sure why the v3.0.x tests didn't run in last 48 hours.
-
-## Exceptional topics
-* AWS - 1 year renewal coming up.
-   * Thank you Amazon.
-   * Brian will take care of renewal.
-* Ompibot email forwarding setup - Thanks Ralph
 
 * Next face-to-face meeting
   * Jan / Feb
