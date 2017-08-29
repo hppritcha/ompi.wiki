@@ -57,12 +57,9 @@
           * Mark (IBM) will look at.
    * Should have a separate PR that takes it out, and have a separate PR to discuss.
    * will create a seperate PR to remove it today, and then discuss the correct fix in the existing PR.
-
-* Something is missing in hwloc tarball - missing netloc
 * libpmix failed in linking against libopal.
    * Ralph will look at these.
    * atomic opal_atomic - 64bit in 32bit?  In PMIX?
-
 
 ---
 ## MTT / Jenkins Testing
@@ -71,20 +68,16 @@
 * 
 
 ### MTT Dev status:
-* Discussion on moving the nm_check test from 'make check' to MTT tests.
-   * Want this to fail at PR creation time.
-   * 'make check' - users run after they build Open MPI on their systems, so 3rd party libraries cause this to fail.
-   * Prefer this NOT in MTT, but for each PR.  Perhaps a separate jenkin's PR test.
-   * Agree that a check like is good, but MTT is too late.
-   * disable_dlopen caused it to fail.
-   * Absoft added _C version of MPI symbols.
-* Do we even want user's running this?
-   * Open MPI users probably run 'make check'
-   * make it stand alone script included in tarball.
+* Added some Spawn tests to MTT in ibm-dynamic.
+   * Can't find executable, due to current working directory.  C works, but Fortran fails.
+* Thanks to Mellanox to renaming MTT tests so they all follow the same naming convention.
+* Amazon started submitting 'intel_mpi' tests to our MTT.
+   * There for the purpose of comparison.
+   * Want to do for MPICH also.
 
 ### Jenkins CI
 
-### Next Week 
+### Next Week Discussion Points.
 * Schedule for NEXT v3.x release (Branch and Ship)
 * Like to enable -Werror.  We've gotten sloppy.
    * Could target this for v3.1.0.  (or later, need to discuss).
