@@ -86,6 +86,7 @@
 
 ### Next Week 
 * Schedule for NEXT v3.x release (Branch and Ship)
+* Like to enable -Werror.  We've gotten sloppy.
 
 ## Master
 * Some things missing out of SHMEM - Issue4098
