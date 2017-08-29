@@ -3,12 +3,11 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* Josh Hursey (IBM)
-* Jeff Squyres (Cisco)
 * Geoff Paulsen (IBM)
 * Artem (Mellanox)
-* Brian Barrett
 * Ralph Castain (Intel)
+* Jeff Squyres (Cisco)
+* Brian Barrett
 * Edgar Gabriel
 * Todd Kordenbrock
 * Mohan
