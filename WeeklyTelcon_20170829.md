@@ -94,10 +94,15 @@
 * Cisco added a bunch of new mtt platforms, but not sure why the v3.0.x tests didn't run in last 48 hours.
 
 ## Exceptional topics
-* AWS - 1 year renewal coming up.
-   * Thank you Amazon.
-   * Brian will take care of renewal.
-* Ompibot email forwarding setup - Thanks Ralph
+* Container folks contacted Ralph about issues.
+   * Open MPI issues with containers.
+   * Is Open MPI going to consider supporting building with one version and running with another version through major series.
+      * we've always said if you build app with v2.0.0, it will run with all versions of v2.x.x.
+   * some containers are putting orte inside container and some are putting it outside the container.
+   * In Docker people tend to put the orted in the container.
+   * v2.0.x and v2.1.x has the same version of PMIx in it.  ABI stayed the same, but some handshake or something.
+   * Starting with v3.0.0, we should build tests with v3.0.0 and do testing to ensure they run with future v3.x.x for ABI.
+
 
 * Next face-to-face meeting
   * Jan / Feb
