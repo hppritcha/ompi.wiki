@@ -39,16 +39,14 @@
    * Howard noticed that autogen blew up in configure (with .tarball) in Pmix in v2.x.  Opened an Issue 4109.
 
 ### Review v3.0.x [Milestones v3.0](https://github.com/open-mpi/ompi/milestone/17)
-* Last week's RC did NOT go out.  Will put RC5 out today.
+* Will put out RC5 on Thursday Morning.
 * Remove proof of concept f08 module. [PR4070](https://github.com/open-mpi/ompi/pull/4070)
 * Josh Hursey's Patch for Dynamic components linking against their project library.
-
-* How close is Ralph to the next PMIx update.  Ready to go with v2.0.1.  Not a lot of change from what's in there now and v2.0.1
-* Will get PMIx v2.0.1 in today, let MTT run tonight, and do RC4 tomorrow (skipping RC3)
-* What to do with Issue4126?
+* RE: Issue4126
+   * We will integrate the mpi4py tests into our CI tests, and catch things like this.
+   * Brian will close this and file a new ticket
    * Could be fairly easy to fix.  Doesn't translate the lower level error into MPI_ERROR_NO_KEY?
-   * PR3743 was a recent change. 
-* Ralph has 4 PRs for v3.0.x, a few need reviews.  Brian will do when he gets some time.
+   * PR3743 was a recent change.
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * Does appear we have a number of PMI install failures on master.
@@ -57,10 +55,14 @@
           * This test is used to report exported symbols that shouldn't be exported.
           * For some environments this check isn't working.  Will get Mark to look at again.
           * Mark (IBM) will look at.
-   * gds_dstore in PMIx - compile error.  Undefined reference to opal_atomic.
+   * Should have a separate PR that takes it out, and have a separate PR to discuss.
+   * will create a seperate PR to remove it today, and then discuss the correct fix in the existing PR.
+
 * Something is missing in hwloc tarball - missing netloc
 * libpmix failed in linking against libopal.
    * Ralph will look at these.
+   * atomic opal_atomic - 64bit in 32bit?  In PMIX?
+
 
 ---
 ## MTT / Jenkins Testing
@@ -81,6 +83,9 @@
    * make it stand alone script included in tarball.
 
 ### Jenkins CI
+
+### Next Week 
+* Schedule for NEXT v3.x release (Branch and Ship)
 
 ## Master
 * Some things missing out of SHMEM - Issue4098
