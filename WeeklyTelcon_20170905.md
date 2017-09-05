@@ -69,19 +69,8 @@
    * Server tries to reach out to MacOS Jenkins server, but fails and logs that failure.  happening continuously.
       * Will work with Nathan to have his server update jenkins, not jenkins reach out.
 
-
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * 
-
-### MTT Dev status:
-* Added some Spawn tests to MTT in ibm-dynamic.
-   * Can't find executable, due to current working directory.  C works, but Fortran fails.
-* Thanks to Mellanox to renaming MTT tests so they all follow the same naming convention.
-* Amazon started submitting 'intel_mpi' tests to our MTT.
-   * There for the purpose of comparison.
-   * Want to do for MPICH also.
-
-### Jenkins CI
 
 ### Next Week Discussion Points.
 * Schedule for NEXT v3.x release (Branch and Ship)
