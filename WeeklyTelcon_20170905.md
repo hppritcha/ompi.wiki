@@ -43,7 +43,7 @@
 * [Issue3299](https://github.com/open-mpi/ompi/issues/2399)
    * Should fix it for v3.0.x, but don't hold v3.0.0 for it.
 * Schedule
-   * Get a Beta Out tomorrow Morning.
+   * Get a v3.0.0 Beta Out tomorrow Morning.
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * libpmix failed in linking against libopal.
@@ -72,36 +72,27 @@
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * 
 
-### Next Week Discussion Points.
-* Schedule for NEXT v3.x release (Branch and Ship)
+### This week Discussion Points.
+* Schedule for NEXT v3.1 release (Branch and Ship)
+   * Yes there are features in Master that we need to do a fall release.
+   * If we shoot for mid-October.  Branching Now would give 6 weeks.
+   * It might look better if we branch chronologically right after we post v3.0.0.
+   * Go/NoGo on making a branch.
+      * If you need something for v3.1.0 please bring a list of potential white-list items next week.
+      * We'd like to get rid of the concept of white-listing features.
+      * v3.0.0 was exceptional since we needed some PMIx items.
+   * Brian will send email out to devel about this proposal.
 * Like to enable -Werror.  We've gotten sloppy.
    * Could target this for v3.1.0.  (or later, need to discuss).
-
-## Master
-* Some things missing out of SHMEM - Issue4098
-* userlist talking about ROCE issue
-* PR4121 - fixes component linking model to link against project level library.
-   * Couldn't figure out something that would work well with automake.
-   * Only adding one library to each component.
-   * Josh wrote a script to inject these libraries across the whole tree
-
-## Master testing
-* Cisco added a bunch of new mtt platforms, but not sure why the v3.0.x tests didn't run in last 48 hours.
-
-## Exceptional topics
-* Container folks contacted Ralph about issues.
-   * Open MPI issues with containers.
-   * Is Open MPI going to consider supporting building with one version and running with another version through major series.
-      * we've always said if you build app with v2.0.0, it will run with all versions of v2.x.x.
-   * some containers are putting orte inside container and some are putting it outside the container.
-   * In Docker people tend to put the orted in the container.
-   * v2.0.x and v2.1.x has the same version of PMIx in it.  ABI stayed the same, but some handshake or something.
-   * Starting with v3.0.0, we should build tests with v3.0.0 and do testing to ensure they run with future v3.x.x for ABI.
+   * It would be tricky to do this for v3.1 if we're targeting branching next week.
+   * Keep on agenda for next face to face, but that's not until 2018, so might be good to discuss before then.
+* Running Open MPI in a Container Discussion
+   * Brian is going to write up a proposal and send it around to discuss.
 
 
 * Next face-to-face meeting
   * Jan / Feb
-  * San Jose, Portland, Albuquerque, Dallas
+  * Possible locations: San Jose, Portland, Albuquerque, Dallas
 
 ---
 ### Status Updates:
