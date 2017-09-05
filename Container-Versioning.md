@@ -28,7 +28,7 @@ Unlike Singularity, Docker defaults to fairly strict container boundaries, and a
 
 In this mode, the user starts mpirun from a container, which either launches _orte_ into existing containers or causes those containers to be created.  This case is almost exactly like the traditional usage model; it can be expected that all three components (`mpirun`, _orte_, and _libmpi) are from the same release.
 
-## Version testing proposal
+## Version Testing
 
 Any change to our versioning policy will quickly run into the same problem with our current versioning policy: we don't test it.  Amazon has been putting together a plan for testing the library versioning behavior by having an MTT run that builds against the X.0.0 release and saves all the test binaries (likely in S3).  The nightly tests would build Open MPI and run against those pre-build binaries.  If we get MTT to support that behavior, it shouldn't be hard to test the other interactions in additional MTT runs.  We'd need the following sets of interactions:
 
@@ -38,3 +38,7 @@ Any change to our versioning policy will quickly run into the same problem with 
 4. MPI application built against revision A, `mpirun`, _orte_, and _libmpi_ from revision A.
 
 Of course, the last item is how we run all our MTT tests today, so that wouldn't require any special infrastructure.
+
+## Proposed Action
+
+Amazon believes it can implement testing the version combinations above before the 3.1.0 release.  We can likely handle version problems in the 3.0.x release series with code reviews.  Therefore, given the customer benefit of more flexibility in versions, Amazon think it makes sense to guarantee version compatibility between runtime components in the same major release series as part of the 3.x release series (and continue that practice going forward).
