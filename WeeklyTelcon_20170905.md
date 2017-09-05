@@ -35,14 +35,13 @@
    * Allinia still seeing intermittent issues in v2.1.2 release candidate [Issue 3660](https://github.com/open-mpi/ompi/issues/3660)
 
 ### Review v3.0.x [Milestones v3.0](https://github.com/open-mpi/ompi/milestone/17)
-* Will put out RC5 on Thursday Morning.
-* Remove proof of concept f08 module. [PR4070](https://github.com/open-mpi/ompi/pull/4070)
+* Didn't get an RC out.
+* Discussed and agreed to [PR4167](https://github.com/open-mpi/ompi/pull/4167)
 * Josh Hursey's Patch for Dynamic components linking against their project library.
-* RE: Issue4126
-   * We will integrate the mpi4py tests into our CI tests, and catch things like this.
-   * Brian will close this and file a new ticket
-   * Could be fairly easy to fix.  Doesn't translate the lower level error into MPI_ERROR_NO_KEY?
-   * PR3743 was a recent change.
+    * 
+* Someone's saying DBM is still not fully operational in v3.0.x.  Took it out of known issues because we thought it was working.  Adding back to Readme.
+* [Issue3299](https://github.com/open-mpi/ompi/issues/2399)
+   * Should fix it for v3.0.x, but don't hold v3.0.0 for it.
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * Does appear we have a number of PMI install failures on master.
@@ -60,6 +59,15 @@
 
 ---
 ## MTT / Jenkins Testing
+* NFS path testing - Annoying check in opal, and associated test.
+   * Intent to ensure we don't put shared memory filesystem components put into NFS locations.
+   * Failed on Cray.  Fragile test.  Lets fix the test to more portable, and not touch many filesystem things, or remove.
+   * Probably doesn't belong in make check.
+   * A developer might want to look at this, but a user probably doesn't want to do this.
+   * Has performance implications, if shared memory components are put onto NFS.
+   * We have had users who got bit by this, but Make Check might not have been their answer.
+   * Brian will file an issue.
+
 
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * 
