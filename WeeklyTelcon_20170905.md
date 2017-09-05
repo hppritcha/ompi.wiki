@@ -30,17 +30,7 @@
 * v2.1.2
    * Howard put out an RC last week.
    * Wants to put out a new RC that includes some fixes.
-
-   * Big Endian Support Stuff to put in here - 4105 needs review.
-* [PR4059](https://github.com/open-mpi/ompi/pull/4059) - NEWs
-   * Some discussion about -xrc issue.  Is this a regression from v2.x or existed always.
-   * Artem tested:
-      * Still an openib issue, only on the v2.x branch.  v2.0.x and v3.0.x does NOT reproduce.
-      * not reproducible does not mean it's not there.
-   * leave it disabled on v2.x.  Leave it disabled on master.  And leave it disabled on v3.0.x.
-   * If someone fixes it, they can re-enable it.
-* New RC tomorrow.
-   * Howard noticed that autogen blew up in configure (with .tarball) in Pmix in v2.x.  Opened an Issue 4109.
+   * PMIx 1.2 might have added a requirement for a newer version of automake
 
 ### Review v3.0.x [Milestones v3.0](https://github.com/open-mpi/ompi/milestone/17)
 * Will put out RC5 on Thursday Morning.
