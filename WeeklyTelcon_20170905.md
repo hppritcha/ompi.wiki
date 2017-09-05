@@ -42,20 +42,13 @@
 * Someone's saying DBM is still not fully operational in v3.0.x.  Took it out of known issues because we thought it was working.  Adding back to Readme.
 * [Issue3299](https://github.com/open-mpi/ompi/issues/2399)
    * Should fix it for v3.0.x, but don't hold v3.0.0 for it.
+* Schedule
+   * Get a Beta Out tomorrow Morning.
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
-* Does appear we have a number of PMI install failures on master.
-   * Perhaps could have been fixed, since it's dated on the 12th.  Cisco / Absoft.
-      * 'nm_check_prefix' - this test requires an ENV to run.  There is a directive in Makefile.am to run.
-          * This test is used to report exported symbols that shouldn't be exported.
-          * For some environments this check isn't working.  Will get Mark to look at again.
-          * Mark (IBM) will look at.
-   * IBM will file a separate PR that takes it out, and use the existing PR to discuss.
-   * will create a seperate PR to remove it today, and then discuss the correct fix in the existing PR.
 * libpmix failed in linking against libopal.
    * atomic opal_atomic - 64bit in 32bit?  In PMIX?
-   * Need to look at some more.
-
+   * Nathan merged in something on Sept 1st.
 
 ---
 ## MTT / Jenkins Testing
