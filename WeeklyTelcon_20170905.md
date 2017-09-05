@@ -60,6 +60,14 @@
    * Has performance implications, if shared memory components are put onto NFS.
    * We have had users who got bit by this, but Make Check might not have been their answer.
    * Brian will file an issue.
+* Brian is going to add -m32 builds to our test suite.
+   * But not actually IA32 hardware, but close enough.
+* Brian tried some new ways of building the tarball, but it failed... so dealyed until Thanksgiving.
+* Root filesystem on webserver failed, because jenkins failed.
+   * increased the log rotation to prevent this, but last debian update overwrote the log rotation updates...
+   * So it was causing too many logs to be preserved.
+   * Server tries to reach out to MacOS Jenkins server, but fails and logs that failure.  happening continuously.
+      * Will work with Nathan to have his server update jenkins, not jenkins reach out.
 
 
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
