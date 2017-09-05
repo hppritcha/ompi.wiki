@@ -31,6 +31,7 @@
    * Howard put out an RC last week.
    * Wants to put out a new RC that includes some fixes.
    * PMIx 1.2 might have added a requirement for a newer version of automake
+   * README update from Paul Hargrove.
 
 ### Review v3.0.x [Milestones v3.0](https://github.com/open-mpi/ompi/milestone/17)
 * Will put out RC5 on Thursday Morning.
