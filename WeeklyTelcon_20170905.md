@@ -18,7 +18,6 @@
 * Nathan Hjelm
 ---
 
----
 ## Agenda
 
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
@@ -30,6 +29,8 @@
 ### Review v2.x [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestone/28)
 * v2.1.2
    * Howard put out an RC last week.
+   * Wants to put out a new RC that includes some fixes.
+
    * Big Endian Support Stuff to put in here - 4105 needs review.
 * [PR4059](https://github.com/open-mpi/ompi/pull/4059) - NEWs
    * Some discussion about -xrc issue.  Is this a regression from v2.x or existed always.
