@@ -12,12 +12,10 @@
 * Joshua Hursey
 * David Bernholdt (ORNL)
 * Geoffroy Vallee (ORNL)
+* Artem (Mellanox)
 * Mohan
 * Nathan Hjelm
 * Thomas Naughton
----
-* Joshua Ladd
-* Artem (Mellanox)
 
 ---
 
@@ -33,69 +31,55 @@
 
 ### Review v2.x [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestone/28)
 * v2.1.2
-   * Howard put out an RC last week.
-   * Wants to put out a new RC that includes some fixes.
-   * PMIx 1.2 might have added a requirement for a newer version of automake
-   * README update from Paul Hargrove.
+   * Issue 1666 - Nathan might get involved with.  OSC_RDMA (fix is trickier)
+      * Hard for OSC_RDMA since can't touch the padding
+      * Changing milestone to future.
    * Allinia still seeing intermittent issues in v2.1.2 release candidate [Issue 3660](https://github.com/open-mpi/ompi/issues/3660)
+      * Allinia was 
 
 ### Review v3.0.x [Milestones v3.0](https://github.com/open-mpi/ompi/milestone/17)
+* MTT tests looked good on RC put out last week.
+* Any launch blocking issues
 * Didn't get an RC out.
-* Discussed and agreed to [PR4167](https://github.com/open-mpi/ompi/pull/4167)
-* Josh Hursey's Patch for Dynamic components linking against their project library.
-    * 
-* Someone's saying DBM is still not fully operational in v3.0.x.  Took it out of known issues because we thought it was working.  Adding back to Readme.
-* [Issue3299](https://github.com/open-mpi/ompi/issues/2399)
-   * Should fix it for v3.0.x, but don't hold v3.0.0 for it.
-* Schedule
-   * Get a v3.0.0 Beta Out tomorrow Morning.
+* Any objection to releasing v3.0.0 RC5 as v3.0.0! AGREED!  **SHIP**
+* Wait a few days, and then create a v3.0.1
+
+### Review v3.1.x Milestones v3.1](https://github.com/open-mpi/ompi/milestone/27)
+* Plan to branch from Master Spetember 19.
+* gives us 6 weeks to stabilize and release before supercomputing.
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
-* libpmix failed in linking against libopal.
-   * atomic opal_atomic - 64bit in 32bit?  In PMIX?
-   * Nathan merged in something on Sept 1st.
+* Absoft v32bit - very old version of gcc 4.1.
 
 ---
 ## MTT / Jenkins Testing
+* Cisco is doing a lot of testing, and even more failures on master.
+   * procs not able to reach each other.
+   * some failures to launch, etc.
+   * Think it's https://github.com/open-mpi/ompi/issues/4131
 * NFS path testing - Annoying check in opal, and associated test.
-   * Intent to ensure we don't put shared memory filesystem components put into NFS locations.
-   * Failed on Cray.  Fragile test.  Lets fix the test to more portable, and not touch many filesystem things, or remove.
-   * Probably doesn't belong in make check.
-   * A developer might want to look at this, but a user probably doesn't want to do this.
-   * Has performance implications, if shared memory components are put onto NFS.
-   * We have had users who got bit by this, but Make Check might not have been their answer.
-   * Brian will file an issue.
+   * Problem was too many buffers to
 * Brian is going to add -m32 builds to our test suite.
    * But not actually IA32 hardware, but close enough.
 * Brian tried some new ways of building the tarball, but it failed... so dealyed until Thanksgiving.
 * Root filesystem on webserver failed, because jenkins failed.
-   * increased the log rotation to prevent this, but last debian update overwrote the log rotation updates...
-   * So it was causing too many logs to be preserved.
-   * Server tries to reach out to MacOS Jenkins server, but fails and logs that failure.  happening continuously.
-      * Will work with Nathan to have his server update jenkins, not jenkins reach out.
+   * Jenkins reachout plugin is terrible, so having the clients reach out to the server is more stable.
+   * Brain 
 
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * 
 
 ### This week Discussion Points.
 * Schedule for NEXT v3.1 release (Branch and Ship)
-   * Yes there are features in Master that we need to do a fall release.
-   * If we shoot for mid-October.  Branching Now would give 6 weeks.
-   * It might look better if we branch chronologically right after we post v3.0.0.
-   * Go/NoGo on making a branch.
-      * If you need something for v3.1.0 please bring a list of potential white-list items next week.
-      * We'd like to get rid of the concept of white-listing features.
-      * v3.0.0 was exceptional since we needed some PMIx items.
-   * Brian will send email out to devel about this proposal.
-* Like to enable -Werror.  We've gotten sloppy.
-   * Could target this for v3.1.0.  (or later, need to discuss).
-   * It would be tricky to do this for v3.1 if we're targeting branching next week.
-   * Keep on agenda for next face to face, but that's not until 2018, so might be good to discuss before then.
-* Running Open MPI in a Container Discussion
-   * Brian is going to write up a proposal and send it around to discuss.
+   * Would like to have all features into master before we branch for v3.1
+   * Ralph is working on tool connection.
+   * No whitelist for v3.1.  v3.0.0 was transition, and no more whitelists.
+* Ralph proposed to have a bot that could scan issues, and close issues if no action in some time.
+   * A bit of concern about auto-closing (losing visibility of legitimate issues)
+   * Ticket shaming seems to work.
 
 
-* Next face-to-face meeting
+### Next face-to-face meeting
   * Jan / Feb
   * Possible locations: San Jose, Portland, Albuquerque, Dallas
 
