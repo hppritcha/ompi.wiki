@@ -10,14 +10,14 @@
 * Todd Kordenbrock
 * Jeff Squyres (Cisco)
 * Joshua Hursey
-* David Bernholdt
+* David Bernholdt (ORNL)
+* Geoffroy Vallee (ORNL)
 * Mohan
 * Nathan Hjelm
 * Thomas Naughton
 ---
 * Joshua Ladd
 * Artem (Mellanox)
-* Geoffroy Vallee
 
 ---
 
