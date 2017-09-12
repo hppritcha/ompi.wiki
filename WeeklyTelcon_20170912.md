@@ -27,9 +27,9 @@
 * 
 
 ### Review v2.0.x [Milestones v2.0.4](https://github.com/open-mpi/ompi/milestone/29)
-* Going to switch to only Critical fixes only for v2.0.x
+* Going to switch v2.0.x to only Critical fixes only!
    * Only Critical fix we know of now is MAdvise fix.
-* Try to get people to go to v2.1.x or v3.0.0
+* Ask people to move to v2.1.x or v3.0.0
 
 ### Review v2.x [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestone/28)
 * v2.1.2
