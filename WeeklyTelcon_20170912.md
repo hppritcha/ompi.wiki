@@ -77,7 +77,9 @@
 * Ralph proposed to have a bot that could scan issues, and close issues if no action in some time.
    * A bit of concern about auto-closing (losing visibility of legitimate issues)
    * Ticket shaming seems to work.
-
+* Brian wrote a histogram for reporting the number of compiler warnings found in make dist_check:
+   * https://jenkins.open-mpi.org/jenkins/job/open-mpi.build.distcheck/
+   * This brings visibility to this, and we'd like to drive this number down over time.
 
 ### Next face-to-face meeting
   * Jan / Feb
