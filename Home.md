@@ -120,3 +120,9 @@ Generic Git information:
 These wiki pages are probably very out of date, but kept for posterity.
 
 * [[Archived wiki pages|Archived Wiki pages]]
+
+## Archived Pull Requests 
+
+These Pull Requests did not find their way into Open MPI, and might never will, but they are kept for posterity.
+
+* [[Archived PR|Archived PR]]
