@@ -61,6 +61,11 @@
 * New Features in master:
    * mellanox added some stuff
    * Howard added some code for tools.
+* Want to remove Reachable framework in v3.0.0 since it's very broken, and not used, and can't backport v3.1.x
+* Amazon wants to put Reachable Framework back in PR 4225 merged into master before we branch v3.1.x
+   * Some bugs in the TCP btl code, hoping to have it USING Reachable before we branch for v3.1.x.
+   * Not sure if we can fix TCP without Reachable framework.
+* Will turn around and create an RC as soon as we can.
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * Single digit number of fails.
