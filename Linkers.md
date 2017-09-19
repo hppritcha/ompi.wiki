@@ -12,6 +12,10 @@ Per that thread, the problem that we fixed in https://github.com/open-mpi/ompi/c
 
 -----
 
+**UPDATE October 2017:** Starting with Open MPI v3.0.0, we now *do* link all components against their base project libraries, per https://github.com/open-mpi/ompi/issues/3705.
+
+-----
+
 This first table represents what happens in the following scenarios:
 
  * compile an application against Open MPI's libmpi, or
