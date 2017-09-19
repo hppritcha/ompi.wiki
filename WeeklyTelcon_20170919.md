@@ -89,9 +89,13 @@
 * Ralph proposed to have a bot that could scan issues, and close issues if no action in some time.
    * A bit of concern about auto-closing (losing visibility of legitimate issues)
    * Ticket shaming seems to work.
-* Brian wrote a histogram for reporting the number of compiler warnings found in make dist_check:
-   * https://jenkins.open-mpi.org/jenkins/job/open-mpi.build.distcheck/
-   * This brings visibility to this, and we'd like to drive this number down over time.
+
+### Oldest PR
+   * C++ removal - https://github.com/open-mpi/ompi/pull/1389
+       * If we Pull, it would cause a major version bump, but don't want this to drive a major version bump.
+
+### Oldest Issue
+   * [Need to see if Attributes are MT](https://github.com/open-mpi/ompi/issues/4) - IBM will see if we have any tests to audit.
 
 ### Next face-to-face meeting
   * Jan / Feb
