@@ -10,9 +10,7 @@ Add one of these commands to a new comment on the PR. Testing should be retrigge
    - GNU only: `bot:ibm:gnu:retest`
    - PGI only: `bot:ibm:pgi:retest`
    - XL only: `bot:ibm:xl:retest`
- * LANL: `bot:lanl:retest`
  * Mellanox: `bot:mellanox:retest`
- * OS-X only: `bot:osx:retest`
 
 ### Request that a PR be CI tested
 
