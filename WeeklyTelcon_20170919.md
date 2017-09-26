@@ -3,19 +3,17 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* Geoff Paulsen (IBM)
-* Ralph Castain (Intel)
-* Howard
-* Brian Barrett
-* Todd Kordenbrock
 * Jeff Squyres (Cisco)
-* Joshua Hursey
+* Geoff Paulsen (IBM)
 * David Bernholdt (ORNL)
+* Edgar Gabriel
 * Geoffroy Vallee (ORNL)
-* Artem (Mellanox)
-* Mohan
-* Nathan Hjelm
+* Howard
+* Joshua Hursey
+* Todd Kordenbrock
+* Joshua Ladd
 * Thomas Naughton
+
 
 ## Agenda
 
