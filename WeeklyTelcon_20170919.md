@@ -17,8 +17,6 @@
 * Nathan Hjelm
 * Thomas Naughton
 
----
-
 ## Agenda
 
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
