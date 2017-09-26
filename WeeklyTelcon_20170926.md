@@ -74,13 +74,12 @@
 * argv null tests for Fortran spawn.  All failing with executable can't be found.
 
 ---
-## MTT / Jenkins Testing
+## MTT / Jenkins Testing Dev
 * Howard having issues with reaching out and getting ID from MTT.  Josh isn't sure.
-* Brian tried some new ways of building the tarball, but it failed... so delayed until Thanksgiving.
-* Root filesystem on webserver failed, because jenkins failed.
-   * Jenkins reachout plugin is terrible, so having the clients reach out to the server is more stable.
-   * Brian is working with Nathan's MAC.  Not sure if this approach would work for Cray machines.
-   * Howard would like to get this setup.  Brian can send instructions.
+   * Josh had a breakthrough on Python Client.
+* Python 3 users will need this PR to try: https://github.com/open-mpi/mtt/pull/561
+   * Please try out Python Client if you can.
+   * This is the future, just a matter of time before everyone should switch.
 
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * 
@@ -94,6 +93,7 @@
 
 ### Oldest Issue
    * [Need to see if Attributes are MT](https://github.com/open-mpi/ompi/issues/4) - IBM will see if we have any tests to audit.
+       * Asked, need to get answer back from them.
 
 ### Next face-to-face meeting
   * Jan / Feb
