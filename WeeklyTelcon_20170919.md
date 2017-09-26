@@ -60,14 +60,16 @@
 ---
 ## MTT / Jenkins Testing
 * Other than Cisco's new proc_hostname issue, looking pretty good.
+* Artem is seeing an Out of Resource error (filesystem) on AWS.
+   * Boris will try to reproduce this, but if can't reproduce, it would be nice if AWS could check what is leftover there.
+   * Error appears at fallocate(), using it to reserve space for dstore.  Get contents of directory.
+   * Probably not file descriptor.
+
 
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * 
 
 ### This week Discussion Points.
-* Ralph proposed to have a bot that could scan issues, and close issues if no action in some time.
-   * A bit of concern about auto-closing (losing visibility of legitimate issues)
-   * Ticket shaming seems to work.
 
 ### Oldest PR
    * C++ removal - https://github.com/open-mpi/ompi/pull/1389
