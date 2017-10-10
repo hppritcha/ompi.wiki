@@ -27,6 +27,7 @@
    * Issue 4248 - disabling cuda on hwloc
    * On all existing release branches, do -cuda=no for hwloc configury.
 * Issue 2525 - may close since users can't access.
+* Schedule: if we get PRs in today, we should aim to get v2.0.x release DONE this week.
 
 ### Review v2.x [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestone/28)
 * v2.1.3 (unscheduled, but probably jan 19, 2018)
@@ -59,15 +60,30 @@
 * Branched v3.1 last night, but forgot to build nightly tarballs.  
    * Building now.
    * Cisco plans to drop v2.0.x, to pickup v3.1
+* v3.1.x Snapshots are not getting posted.  Has to do with cron failures.
+   * Causing nightly mtts to not be run.
 * PMIx 2.1 should get in in time for v3.1
    * In master, but no PR to OMPI v3.1.x yet, since they haven't released it yet.
+   * Schedule is at Risk:
+      * What hwloc are we shipping.
+      * PMIx on track, but needs PR.
+      * Known issues on master, that need to be associated with v3.1
+
+* Administration
+   * Looking at a way to recognize some supporting organizations to help acknowledge their support.
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
-* Minus TCP btl things, looking good.
-* A lot of hangs going on too, but can't debug until TCP is fixed.
-* proc_hostname code not coded correctly for 3 years.  git bisect from PMIx from 2 weeks ago
-   * Giles posted a fix
-   * IN.
+* MTT  Amazon ARM v8 is failing all CI.
+* Default behavior of show load errors is true  (has been true since 2006)
+   * Been true for at least 8 years.
+   * Don't remember this being a conscious change, maybe by accident.
+   * If you're a packager, you build with all packages, so you can support everyone.
+   * But then their users get a bunch of errors because they don't have everything installed.
+   * Should put a configure option of what do you want the default to be.
+      * https://github.com/open-mpi/ompi/issues/4306
+      * Secondary question is why should the configure option default to?
+   * Jeff Squyres - signed up to do this configury work.  - Thanks.
+
 
 ---
 ## MTT / Jenkins Testing Dev
