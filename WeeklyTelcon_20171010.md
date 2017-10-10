@@ -31,8 +31,6 @@
 ### Review v2.x [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestone/28)
 * v2.1.3 (unscheduled, but probably jan 19, 2018)
    * PR4172 - a mix between feature / bugfix.
-* nothing happening much now.  Some outstanding
-   * 4229 -  Geoff Review.
 * Are we going to do anything for v2.x for hwloc 2?
    * At least put in a configure error if detects hwloc v2.x
 
@@ -55,24 +53,14 @@
 * v3.0.1 - Opened the branch for bugfixes Sep 18th.
    * Still targeting End of October for release of v3.0.1
    * Everything ready to push has been.
-
+   * a few PRs need review.
 
 ### Review v3.1.x Milestones v3.1](https://github.com/open-mpi/ompi/milestone/27)
 * Branched v3.1 last night, but forgot to build nightly tarballs.  
    * Building now.
-   * Still getting a ton of TCP errors.
-      * Mohan and George going back on forth for a solution.
-      * Both master PR 4263
-* Want to *create first RC* soon, but need this PR 4263 in first.
+   * Cisco plans to drop v2.0.x, to pickup v3.1
 * PMIx 2.1 should get in in time for v3.1
-   * On Thursday will talk about this.
-   * At Euro MPI - folks talked about.  A lesser used PMIx feature to help support Sessions.
-   * Minus this change
-   * One new feature is cross version compatibility.
-   
-   * PMIx version 2.x will support one step back, PMIx v1.x  Not sure if it support v1.0 and v1.1 and v1.2
-   * Discuss next week exactly what this supports.
-   * useful for slurm build with older PMIx.
+   * In master, but no PR to OMPI v3.1.x yet, since they haven't released it yet.
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * Minus TCP btl things, looking good.
