@@ -10,6 +10,7 @@
 * Howard
 * Josh Hursey
 * Joshua Ladd
+* George
 * Mohan
 * Nathan Hjelm
 * Ralph
@@ -30,9 +31,25 @@
 ### Review v2.x [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestone/28)
 * v2.1.3 (unscheduled, but probably jan 19, 2018)
    * PR4172 - a mix between feature / bugfix.
-* nothing happening much now.  Some outstanding 
+* nothing happening much now.  Some outstanding
    * 4229 -  Geoff Review.
+* Are we going to do anything for v2.x for hwloc 2?
+   * At least put in a configure error if detects hwloc v2.x
 
+* HWLoc is about to release v2.0
+   * If topology info comes in from outside, what hwloc was that resource manager using?
+   * Is the XML annotated with which version of hwloc generated it?
+   * would be nice to gracefully fail, since fairly opaque.
+   * Seems like we'll need a rosetta stone for
+   * HWLOC is a static framework.
+   * Brice is going to get HWLOC by super computing, but it might be tight.
+   * Are we comfortable releasing with an alpha/beta version of HWLOC imbedded.
+   * OMPI 2.x will not work with HWLOC 2.0, because Changed APIs.
+      * May want some configure errors (not in there yet)
+   * 3.0 only works with older hwloc pre-2.0.  In v3.0.x if it's hwloc 2.0, we error at configure.
+   * in 3.1 branch external hwloc allows either hwloc 2.0 or older hwloc, but must decide at build time.
+   * Still have to run 3.1 everywhere.
+   * Do we want to backport the hwloc 2.0 support to v3.0?
 
 ### Review v3.0.x [Milestones v3.0](https://github.com/open-mpi/ompi/milestone/17)
 * v3.0.1 - Opened the branch for bugfixes Sep 18th.
