@@ -2,9 +2,9 @@
 Open MPI administrative rules
 =====
 
-October 25, 2016.
+October 13, 2017.
 
-Revision 1.6
+Revision 1.7
 
 Open MPI Membership
 =====
@@ -20,13 +20,17 @@ Participation in the Open MPI project is both formal and informal.
   * Allowed to attend all group meetings and representation on the ASC.
   * Public acknowledgement for the entity as being a Member of the Open MPI project.
 
+1. Individuals or organizations can also request **_formal_** association with the Open MPI community as Partners.  Partners generally contribute resources and services to the community, but do not contribute code or participate in community administration. Examples include providing mail server support for Open MPI mailing lists, and hardware platforms for nightly regression tests. Partners must be nominated by a current Member of the Open MPI group and approved by the Administrative Steering Committee (ASC) according to the voting rules described below. Partner contributions are acknowledged on the Open MPI web site.
+
  Membership votes occur on a quarterly basis:
   * 2nd week of January
   * 2nd week of April
   * 2nd week of July
   * 2nd week of October
 
-Each calendar year a review of all current Members will take place.  Any Member of the group not actively participating in the technical and administrative activities of the community can be moved to "inactive" status, or removed from membership due to prolonged inactive status, by vote of the ASC. For purposes of such a vote, Members proposed for "inactive" status will not be counted against the quorum requirement. A move to "inactive" retains membership status, but indicates that the Member will no longer be counted towards quorum in votes. Members can request a move to "inactive" status if they intend to enter into a period of inactivity. Members on inactive status may request a return to active status at any time, subject to approval of the current active Members.
+Each calendar year a review of all current Members and Partners will take place.  Any Member of the group not actively participating in the technical and administrative activities of the community can be moved to "inactive" status, or removed from membership due to inactive status spanning at least two consecutive years, by vote of the ASC. For purposes of such a vote, Members proposed for "inactive" status will not be counted against the quorum requirement. A move to "inactive" retains membership status, but indicates that the Member will no longer be counted towards quorum in votes. Members can request a move to "inactive" status if they intend to enter into a period of inactivity. Members on inactive status or removed from membership due to inactivity may request a return to active status at any time, subject to approval of the current active Members. 
+
+Any Partner of the group who is no longer providing services to the community can be moved to "inactive" status (if the interruption in service is considered temporary), or removed from partnership. Partners on inactive status or removed from partnership due to inactivity may request a return to active status at any time, subject to approval of the current active Members. 
 
 Individual members who subsequently join Member organizations will be absorbed into the larger organization's membership. This likewise applies to individuals who are affiliated with an existing Member organization (e.g., as a contractor), but are not direct employees of that organization. Individuals requesting membership that are affiliated with multiple Open MPI members can be granted individual Member status by vote of the ASC. This is intended to preclude undue influence in voting procedures by an organization with multiple individual members.
 
