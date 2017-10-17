@@ -114,21 +114,9 @@
 * After Bylaws pass, will Nominate for formal membership
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
-* MTT  Amazon ARM v8 is failing all CI.
-* Default behavior of show load errors is true  (has been true since 2006)
-   * Been true for at least 8 years.
-   * Don't remember this being a conscious change, maybe by accident.
-   * If you're a packager, you build with all packages, so you can support everyone.
-   * But then their users get a bunch of errors because they don't have everything installed.
-   * Should put a configure option of what do you want the default to be.
-      * https://github.com/open-mpi/ompi/issues/4306
-      * Secondary question is why should the configure option default to?
-   * Jeff Squyres - signed up to do this configure work.  - Thanks.
 
 ---
 ## MTT / Jenkins Testing Dev
-* Python client doesn't have nightly snapshot integration.
-   * Need this since this is most of the release testing.
 
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * 
