@@ -32,10 +32,11 @@
 ### Review v2.0.x [Milestones v2.0.4](https://github.com/open-mpi/ompi/milestone/29)
 * Two issues left:
    * lets make hwloc fail if compiling external and it's hwloc 2.0.0 or later on OMPI v2.0.x and v2.1.x
-   * Bring PMIX v1.2.4 back to v2.0.x ??  Basicly bugfixes.
+   * Bring PMIX v1.2.4 back to v2.0.x ??  Basically bug fixes.
        * Most value is automate 1.13 patch (helps freeBSD or something?)
-* Issue DDT is broken on v2.x - asking if SMPI resolved already, if could get that back.
-* Schedule: if we get PRs in today, we should aim to get v2.0.x release DONE this week.
+* [Issue DDT](https://github.com/open-mpi/ompi/issues/3660) is broken on v2.x - asking if IBM resolved internally already, if could get that back.
+* Schedule: if we get PRs in today, we should aim to get v2.0.x release NEXT week.
+* 
 
 ### Review v2.x [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestone/28)
 * v2.1.3 (unscheduled, but probably jan 19, 2018)
@@ -72,8 +73,11 @@
 * Branched v3.1 last night, but forgot to build nightly tarballs.  
    * Building now.
    * Cisco plans to drop v2.0.x, to pickup v3.1
-* v3.1.x Snapshots are not getting posted.  Has to do with cron failures.
+* v3.1.x Snapshots are not getting posted.
+   * Has to do with cron failures - went to ompi_team.  cron on gater.  Nightly cronjob sync.py.
+      * Ralph is forwarding to Brian.
    * Causing nightly mtts to not be run.
+   * Brian didn't get cron failure emails.
 * PMIx 2.1 should get in in time for v3.1
    * In master, but no PR to OMPI v3.1.x yet, since they haven't released it yet.
    * Schedule is at Risk:
