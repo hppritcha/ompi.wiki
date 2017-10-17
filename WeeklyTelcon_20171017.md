@@ -5,18 +5,19 @@
 ## Attendees
 
 * Geoff Paulsen (IBM)
-===
 * Jeff Squyres
 * Edgar Gabriel
-* Howard
 * Josh Hursey
 * Joshua Ladd
-* George
 * Mohan
-* Nathan Hjelm
 * Ralph
 * Thomas Naughton
+* Artem Polyakov
 * Todd Kordenbrock
+* Brian
+* David Bernholdt
+* Geoffroy Vallee
+* George
 
 ## Agenda
 * Revised Bylaws
@@ -28,6 +29,12 @@
 * 
 
 ### Review v2.0.x [Milestones v2.0.4](https://github.com/open-mpi/ompi/milestone/29)
+* Two issues left:
+   * lets make hwloc fail if compiling external and it's hwloc 2.0.0 or later on OMPI v2.0.x and v2.1.x
+   * Bring PMIX v1.2.4 back to v2.0.x ??  Basicly bugfixes.
+       * Most value is automate 1.13 patch (helps freeBSD or something?)
+
+
 * Iterating a bit on disabling cuda inside of hwloc 4249 PR on this branch.
    * Issue 4248 - disabling cuda on hwloc
    * On all existing release branches, do -cuda=no for hwloc configury.
