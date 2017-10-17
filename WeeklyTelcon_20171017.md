@@ -51,33 +51,50 @@
    * HWLOC is a static framework.
    * Brice is going to get HWLOC by super computing, but it might be tight.
    * Are we comfortable releasing with an alpha/beta version of HWLOC imbedded.
+      * Jeff: at a minimum, we should get a beta quality version of hwloc to imbed.
    * OMPI 2.x will not work with HWLOC 2.0, because Changed APIs.
       * May want some configure errors (not in there yet)
    * 3.0 only works with older hwloc pre-2.0.  In v3.0.x if it's hwloc 2.0, we error at configure.
    * in 3.1 branch external hwloc allows either hwloc 2.0 or older hwloc, but must decide at build time.
    * Still have to run 3.1 everywhere.
    * Do we want to backport the hwloc 2.0 support to v3.0?
+      * Since we're closing the door to v1.x and v2.x, that might a good support statement 
+ 
 
 ### Review v3.0.x [Milestones v3.0](https://github.com/open-mpi/ompi/milestone/17)
 * v3.0.1 - Opened the branch for bugfixes Sep 18th.
    * Still targeting End of October for release of v3.0.1
    * Everything ready to push has been.
    * a few PRs need review.
+* Schedule:
+   * Originally was scheduling for this week, but 
+   * Edgar has two open Issues, both fairly important:
+      * PR to master - already pending.
+      * NFS problem reported on mailing list. - coded, but not yet tested, and more worried. (4346 4334)
+* Issue 3904 - only milestone for 3.0.x filed by edgar.
+   * Thought this was merged to v3.0.x anyway.
 * Iterating a bit on disabling cuda inside of hwloc 4249 PR on this branch.
    * Issue 4248 - disabling cuda on hwloc
    * On all existing release branches, do -cuda=no for hwloc configury.
    * Been merged into v2.x but not v3.0.x
 
 ### Review v3.1.x Milestones v3.1](https://github.com/open-mpi/ompi/milestone/27)
-* Branched v3.1 last night, but forgot to build nightly tarballs.  
-   * Building now.
-   * Cisco plans to drop v2.0.x, to pickup v3.1
+* v3.1.x - currently has hwloc 2.0 alpha
+   * Could roll-back to hwloc 1.11.7 - has some perf issues on KNL
+   * Could delay v3.1.x to mid-december to release.
+   * Could ship both hwloc 1.11.7 by default, but also ship a hwloc 2.0 alpha component that would have to be explicitly requested at configure time.
+   * Some strong objections to shipping other parties alpha/non-released software.
+   * Could support this with an external component, and a blurb in the README of new feature and how to use use external component.
+      * This would leave the hwloc 2.0 enhancements in OMPI, but back down the hwloc version to v1.11.7
+   * Making a new component in v3.1 and backing down version to v1.11.7 - Brian will own (thanks)
+* Schedule - still do a v3.1 drop before super computing.
 * v3.1.x Snapshots are not getting posted.
    * Has to do with cron failures - went to ompi_team.  cron on gater.  Nightly cronjob sync.py.
       * Ralph is forwarding to Brian.
-      
    * Causing nightly mtts to not be run.
    * Brian didn't get cron failure emails.
+* Add v3.1 to MTT tests
+   * Database is active now to accept v3.1 tests.
 * PMIx 2.1 should get in in time for v3.1
    * In master, but no PR to OMPI v3.1.x yet, since they haven't released it yet.
    * Schedule is at Risk:
