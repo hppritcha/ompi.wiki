@@ -97,10 +97,6 @@
    * Database is active now to accept v3.1 tests.
 * PMIx 2.1 should get in in time for v3.1
    * In master, but no PR to OMPI v3.1.x yet, since they haven't released it yet.
-   * Schedule is at Risk:
-      * What hwloc are we shipping.
-      * PMIx on track, but needs PR.
-      * Known issues on master, that need to be associated with v3.1
 
 * Administration
    * Looking at a way to recognize some supporting organizations to help acknowledge their support.
