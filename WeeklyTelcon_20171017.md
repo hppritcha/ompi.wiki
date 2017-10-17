@@ -25,7 +25,6 @@
 * Nomination for formal membership
 * pool Framework - 4283
 
-
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 * 
 
@@ -76,6 +75,7 @@
 * v3.1.x Snapshots are not getting posted.
    * Has to do with cron failures - went to ompi_team.  cron on gater.  Nightly cronjob sync.py.
       * Ralph is forwarding to Brian.
+      
    * Causing nightly mtts to not be run.
    * Brian didn't get cron failure emails.
 * PMIx 2.1 should get in in time for v3.1
