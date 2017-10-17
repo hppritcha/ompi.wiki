@@ -18,6 +18,7 @@
 * David Bernholdt
 * Geoffroy Vallee
 * George
+* Howard
 
 ## Agenda
 * Revised Bylaws
@@ -33,12 +34,7 @@
    * lets make hwloc fail if compiling external and it's hwloc 2.0.0 or later on OMPI v2.0.x and v2.1.x
    * Bring PMIX v1.2.4 back to v2.0.x ??  Basicly bugfixes.
        * Most value is automate 1.13 patch (helps freeBSD or something?)
-
-
-* Iterating a bit on disabling cuda inside of hwloc 4249 PR on this branch.
-   * Issue 4248 - disabling cuda on hwloc
-   * On all existing release branches, do -cuda=no for hwloc configury.
-* Issue 2525 - may close since users can't access.
+* Issue DDT is broken on v2.x - asking if SMPI resolved already, if could get that back.
 * Schedule: if we get PRs in today, we should aim to get v2.0.x release DONE this week.
 
 ### Review v2.x [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestone/28)
@@ -67,6 +63,10 @@
    * Still targeting End of October for release of v3.0.1
    * Everything ready to push has been.
    * a few PRs need review.
+* Iterating a bit on disabling cuda inside of hwloc 4249 PR on this branch.
+   * Issue 4248 - disabling cuda on hwloc
+   * On all existing release branches, do -cuda=no for hwloc configury.
+   * Been merged into v2.x but not v3.0.x
 
 ### Review v3.1.x Milestones v3.1](https://github.com/open-mpi/ompi/milestone/27)
 * Branched v3.1 last night, but forgot to build nightly tarballs.  
