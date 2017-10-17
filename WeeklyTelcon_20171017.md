@@ -21,9 +21,16 @@
 * Howard
 
 ## Agenda
-* Revised Bylaws
-* Nomination for formal membership
 * pool Framework - 4283
+   * someone freed hostname (wrong)
+   * proposed strduping hostname which is done many times.
+   * proposed a string pool framework to reference count strings.
+   * PMIx already has ability to store strings, and return a pointer to it, others can't free.
+      * PMIx if shared memory, it's provided over shmem, if not shared mem, each process has 1 copy.
+   * We've survived for years without this.  Seems to be just a single issue.
+   * Sounds like it might not be applicable across the rest of the code-base.
+   * PMIx pages could be made read-only pages.
+   * Overengineering?  Perhaps we should add valgrind tests?
 
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 * 
@@ -35,7 +42,6 @@
        * Most value is automate 1.13 patch (helps freeBSD or something?)
 * [Issue DDT](https://github.com/open-mpi/ompi/issues/3660) is broken on v2.x - asking if IBM resolved internally already, if could get that back.
 * Schedule: if we get PRs in today, we should aim to get v2.0.x release NEXT week.
-* 
 
 ### Review v2.x [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestone/28)
 * v2.1.3 (unscheduled, but probably jan 19, 2018)
@@ -95,11 +101,17 @@
    * Brian didn't get cron failure emails.
 * Add v3.1 to MTT tests
    * Database is active now to accept v3.1 tests.
+* Last week MTT disk filled up.
 * PMIx 2.1 should get in in time for v3.1
    * In master, but no PR to OMPI v3.1.x yet, since they haven't released it yet.
+   * Still intending to whip OMPI v3.1.0 with PMIx 2.1, but backup plan is PMIx v2.0 (there now)
 
 * Administration
-   * Looking at a way to recognize some supporting organizations to help acknowledge their support.
+   * Revised Bylaws - 
+      * rewording "group" and "community" to be more explicit to reflect involvement level of developers or contributors in other ways (like providing resources, etc).
+      * Helps support those who support us.
+      * voting yet via reply in email is sufficient.
+* After Bylaws pass, will Nominate for formal membership
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * MTT  Amazon ARM v8 is failing all CI.
@@ -111,8 +123,7 @@
    * Should put a configure option of what do you want the default to be.
       * https://github.com/open-mpi/ompi/issues/4306
       * Secondary question is why should the configure option default to?
-   * Jeff Squyres - signed up to do this configury work.  - Thanks.
-
+   * Jeff Squyres - signed up to do this configure work.  - Thanks.
 
 ---
 ## MTT / Jenkins Testing Dev
