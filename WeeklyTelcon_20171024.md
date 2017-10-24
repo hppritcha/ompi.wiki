@@ -78,7 +78,7 @@
 * Looking reasonablly good, but history is all mucked up.
 * Something is going on with Jenkins (it looks like it's totally turned off right now)
 * Treematch segfault issue - just master?  We think.
-   * IBM has a patch we'll get PRed upstream, should
+   * IBM has a patch we'll get PRed upstream, not sure if it fixes the same root issue others were seeing, but it fixes it in IBM's environment.
 * George accidentally pushed a branch 'v3.x' into upstream.
    * Just delete it.
 * Jenkins - Botny Bay, and Berkly machines - both had issues where Jenkins couldn't ssh into those machines, and logged that it couldn't.
@@ -87,6 +87,9 @@
    * There is a wiki page with instructions also.
    * Brian will also put Jenkins on it's own partition to help isolate us.
    * When Jenkins goes bonkers it consumes all CPU cycles on the machine.
+* Discussed [Issue 4349](https://github.com/open-mpi/ompi/issues/4349)
+   * We seem to remember disabling it due to a real bug.
+   * IBM will dig through notes and reply on Issue.
 
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * 
