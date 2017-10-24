@@ -8,7 +8,7 @@ The public lists are open to all, but every list requires a subscription in orde
  * [Announcements:](http://lists.open-mpi.org/mailman/listinfo/announce) For announcements of new releases of Open MPI
  * [User discussions:](http://lists.open-mpi.org/mailman/listinfo/users) For user-level questions / discussions about Open MPI
  * [Development discussions:](http://lists.open-mpi.org/mailman/listinfo/devel) For developer discussions about Open MPI
- * [Commits:](http://list.open-mpi.org/mailman/listinfo/ompi-commites) Mail is sent to this list for every push to Github in the following repositories:
+ * [Commits:](http://lists.open-mpi.org/mailman/listinfo/ompi-commits) Mail is sent to this list for every push to Github in the following repositories:
     * [ompi](https://github.com/open-mpi/ompi)
     * [ompi-tests](https://github.com/open-mpi/ompi-tests)
     * [ompi-www](https://github.com/open-mpi/ompi-www)
@@ -22,12 +22,12 @@ Sub-projects:
  * [MTT announcements:](http://lists.open-mpi.org/mailman/listinfo/mtt-announce) For announcements of new releases of the MPI Testing Tool (MTT)
  * [MTT users:](http://lists.open-mpi.org/mailman/listinfo/mtt-users) For user-level questions / discussions about MTT
  * [MTT devel:](http://lists.open-mpi.org/mailman/listinfo/mtt-devel) For developer discussions about MTT
- * [MTT commits:](http://lists.open-mpi.org/mailman/listinfo/mtt-svn) Mail is sent to this list for every push to Github.
+ * [MTT commits:](http://lists.open-mpi.org/mailman/listinfo/mtt-commits) Mail is sent to this list for every push to Github.
 
  * [Hwloc announcements:](http://lists.open-mpi.org/mailman/listinfo/hwloc-announce) For announcements of new releases of the Hardware Locality (hwloc)
  * [Hwloc users:](http://lists.open-mpi.org/mailman/listinfo/hwloc-users) For user-level questions / discussions about Hwloc
  * [Hwloc devel:](http://lists.open-mpi.org/mailman/listinfo/hwloc-devel) For developer discussions about Hwloc
- * [Hwloc commits:](http://lists.open-mpi.org/mailman/listinfo/hwloc-svn) Mail is sent to this list for every push to Github.
+ * [Hwloc commits:](http://lists.open-mpi.org/mailman/listinfo/hwloc-commits) Mail is sent to this list for every push to Github.
 
 Private lists
 =====
