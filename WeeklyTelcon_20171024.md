@@ -8,10 +8,12 @@
 * Jeff Squyres
 * Brian
 * Geoffroy Vallee
-* Geroge
+* George
 * Howard
+* Josh Hursey
 * Mathew / SNL
 * Mohan
+* Nathan Hjelm
 * Ralph
 * Todd Kordenbrock
 * Edgar Gabriel
@@ -42,12 +44,18 @@
    * Schedule: Still shooting for End of October.
 
 ### Review v3.1.x Milestones v3.1](https://github.com/open-mpi/ompi/milestone/27)
-* v3.1.x - currently has hwloc 2.0 alpha
-   * Could roll-back to hwloc 1.11.7 - has some perf issues on KNL
-   * Could delay v3.1.x to mid-december to release.
-   * Could ship both hwloc 1.11.7 by default, but also ship a hwloc 2.0 alpha component that would have to be explicitly requested at configure time.
-   * Some strong objections to shipping other parties alpha/non-released software.
-   * Could support this with an external component, and a blurb in the README of new feature and how to use use external component.
+* v3.1.x -
+   * Roll hwloc back to 1.11.7 on v3.1.x branch (Ralph put together, Brian reviews)
+   * Will support an external hwloc v2.0.x, but default will be hwloc 1.11.7.
+   * PMIx - v3.1.0 was supposed to go out with PMIx 2.1.0 with cross version support
+      * Cross version support of PMIx is working fine, as long as not using PMIx shared memory.
+         * Fixing shared memory piece in v2.1 (with cross version support) needs a complete re-write.
+      * Ticket out there, needs review,
+      * Do we want to ship with PMIx v2.0 an no cross-memory support?  Or PMIx v2.1, but don't support shared memory?  (would have a number of build time flags to throw to get this to build).
+   * Could delay...
+   * Could we ship BOTH, and have the default be the PMIx v2.0 with shared memory.
+
+
       * This would leave the hwloc 2.0 enhancements in OMPI, but back down the hwloc version to v1.11.7
    * Making a new component in v3.1 and backing down version to v1.11.7 - Brian will own (thanks)
 * Schedule - still do a v3.1 drop before super computing.
