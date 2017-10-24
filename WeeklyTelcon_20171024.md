@@ -53,35 +53,40 @@
       * Ticket out there, needs review,
       * Do we want to ship with PMIx v2.0 an no cross-memory support?  Or PMIx v2.1, but don't support shared memory?  (would have a number of build time flags to throw to get this to build).
    * Could delay...
-   * Could we ship BOTH, and have the default be the PMIx v2.0 with shared memory.
-
-
-      * This would leave the hwloc 2.0 enhancements in OMPI, but back down the hwloc version to v1.11.7
-   * Making a new component in v3.1 and backing down version to v1.11.7 - Brian will own (thanks)
-* Schedule - still do a v3.1 drop before super computing.
-* v3.1.x Snapshots are not getting posted.
-   * Has to do with cron failures - went to ompi_team.  cron on gater.  Nightly cronjob sync.py.
-      * Ralph is forwarding to Brian.
-   * Causing nightly mtts to not be run.
-   * Brian didn't get cron failure emails.
+   * Could we ship BOTH, and have the default be the PMIx v2.1 without shared memory
+      * provide a configure time flag to build with PMIx v2.0 to allow shared memory for high core-count platforms.
+      * BUT, the backwards compatibile PMIx v2.1 still doesn't work with older PMIx versions if they were built with dstore (which is/was the default), so they have to go back and rebuild their PMIx stuff.
+   * All of our options are BAD, so lets delay a week and discuss next week as to what we can do.
+   * Send out an email to devel-core, and say we're going to delay v3.1 to fix it.
+      * Amazon will scope the amount of changes for dstore this week.
+* Schedule - Unsure, will see about above, and discuss next week.
 * Add v3.1 to MTT tests
    * Database is active now to accept v3.1 tests.
-* Last week MTT disk filled up.
-* PMIx 2.1 should get in in time for v3.1
-   * In master, but no PR to OMPI v3.1.x yet, since they haven't released it yet.
-   * Still intending to whip OMPI v3.1.0 with PMIx 2.1, but backup plan is PMIx v2.0 (there now)
+* MTT disks were getting full - PHP was trying to use /tmp, and local /tmp was full all weekend, so submissions weren't working.   Josh moved what he could, but still thinks PHP is putting something in /tmp.
+* 
 
 * Administration
-   * Revised Bylaws - 
-      * rewording "group" and "community" to be more explicit to reflect involvement level of developers or contributors in other ways (like providing resources, etc).
-      * Helps support those who support us.
-      * voting yet via reply in email is sufficient.
-* After Bylaws pass, will Nominate for formal membership
+   * Restored the Partner desgination.
+   * Voted in Mexico Consortium 
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
+* Master version is currently v4.0, but that's an artifact of the datatype stuff that ended up getting pulled into v3.0, so it can be made to be v3.2
+   - 
 
 ---
 ## MTT / Jenkins Testing Dev
+* Looking reasonablly good, but history is all mucked up.
+* Something is going on with Jenkins (it looks like it's totally turned off right now)
+* Treematch segfault issue - just master?  We think.
+   * IBM has a patch we'll get PRed upstream, should
+* George accidentally pushed a branch 'v3.x' into upstream.
+   * Just delete it.
+* Jenkins - Botny Bay, and Berkly machines - both had issues where Jenkins couldn't ssh into those machines, and logged that it couldn't.
+   * This filled the disk, and ran us out of Web server credits.
+   * Brian will send out config to Nathan on how to setup a daemon for connections so Jenkins won't sit in loop trying to ssh nodes it can't get to.  He already has MAC-OSX config.
+   * There is a wiki page with instructions also.
+   * Brian will also put Jenkins on it's own partition to help isolate us.
+   * When Jenkins goes bonkers it consumes all CPU cycles on the machine.
 
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * 
