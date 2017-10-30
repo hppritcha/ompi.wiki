@@ -2,6 +2,14 @@
 
 The Open MPI community runs a Jenkins build server (and fleet of build workers) to check both pull requests and new commits.  The server runs on [[aws.open-mpi.org|infrastructure/AWS]], with builders running at a number of institutions as well as AWS.  In addition, Mellanox and IBM run their own Jenkins master, as there is some significant level of trust between master and slave.  This page does not document how to use Jenkins, but instead is notes on how Jenkins is currently configured.  Brian and Howard have been doing most of the configuration lately.
 
+If you're interested in hosting a build server on the community Jenkins, there are a couple requirements:
+
+1. If you're providing a new architecture (say, the first MIPS64 machine), you must provide at least two build hosts, preferably with different fault characteristics (at a minimum, avoid rebooting both at the same time for maintenance).  It's really a drag when development stops for a day because one of the build servers went down.
+1. Your build servers must be able to reach jenkins.open-mpi.org and github.com on both http and https connections.  While it's possible to have a non-transparent proxy, Howard can attest that it makes the setup considerably more difficult.
+1. You (or your company, if this is hosted at a company) have to be willing to let the agent run.  Keep in mind that the Jenkins builders run whatever arbitrary commands the Jenkins server gives it.  Those commands can include `rm -rf /` or other things if someone makes a mistake.  Yes, the agent (hopefully) runs as an unprivileged user, but this can still be scary for some organizations.
+
+If that didn't chase you away, you need to set up an [agent](infrastructure-jenkins-agent).
+
 ## EC2 Builders
 
 EC2 Builders run in the Open MPI Production account (same place `aws.open-mpi.org` runs), using the Jenkins EC2 plugin, which does auto scaling and instance stop/terminate when idle.  The configuration is pretty straight forward, configured in the master configuration screen on Jenkins.  `aws.open-mpi.org` has a role that allows all the permissions needed to modify EC2 instance state, meaning that we don't embed AWS creds in Jenkins, but instead use the `Use EC2 instance profile to obtain credentials` option.
