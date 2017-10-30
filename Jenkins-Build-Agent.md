@@ -1,0 +1,55 @@
+These instructions are for setting up a new build agent on the community Jenkins server (jenkins.open-mpi.org).
+
+1. Have Brian or Howard set up a new Builder in Jenkins.  They'll need a node name (usually, the host name), the build root for Jenkins (where you want Jenkins to put all it's stuff), how many builds can occur on the builder at the same time, a general description of the system, and a point-of-contact email address.
+2. Install the Jenkins agent (below)
+3. Verify the agent shows as "online" in the Jenkins Build Executor Status on https://jenkins.open-mpi.org/.
+
+## Linux (systemd)
+
+## Linux (no root access)
+
+Can you add a cron entry as the user you want to use to run Jenkins?  If so, these instructions are for you (and assume that your user is `someuser`).
+
+* Create a the directory you want to use for Jenkins builds.  We'll assume this is `/home/someuser/jenkins/`.
+* Download https://jenkins.open-mpi.org/jenkins/jnlpJars/agent.jar and copy to `/home/someuser/jenkins/agent.jar`.
+* Copy the following script to `/home/someuser/jenkins/agent-keepalive.sh`:
+```
+```
+* Edit your personal crontab to run `/home/someuser/jenkins/agent-keepalive.sh` every 5-15 minutes (`5 * * * * /home/someuser/jenkins/agent-keepalive.sh` should do the trick).
+
+
+## MacOS
+
+* Create a user for the jenkins builder (the rest of these instructions assume it's user `jenkins` with home directory `/Users/jenkins`).
+* Download https://jenkins.open-mpi.org/jenkins/jnlpJars/agent.jar and copy to `/Users/jenkins/agent.jar`.
+* Copy the following startup script into `/Library/LaunchDaemons/org.open-mpi.jenkins.plist`:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+           <!DOCTYPE plist PUBLIC -//Apple Computer//DTD PLIST 1.0//EN
+           http://www.apple.com/DTDs/PropertyList-1.0.dtd >
+<plist version="1.0">
+    <dict>
+        <key>Label</key>
+        <string>org.open-mpi.jenkins</string>
+        <key>ProgramArguments</key>
+        <array>
+            <string>/usr/bin/java</string>
+            <string>-jar</string>
+            <string>/Users/jenkins/agent.jar</string>
+            <string>-jnlpUrl</string>
+            <string>https://jenkins.open-mpi.org/jenkins/computer/MY_AGENT_NAME/slave-agent.jnlp</string>
+            <string>-secret</string>
+            <string>MY_AGENT_SECRET</string>
+            <string>-workDir</string>
+            <string>/Users/jenkins</string>
+        </array>
+        <key>RunAtLoad</key>
+        <true/>
+        <key>KeepAlive</key>
+        <true/>
+        <key>UserName</key>
+        <string>jenkins</string>
+    </dict>
+</plist>
+```
+* run `sudo launchctl load /Library/LaunchDaemons/org.open-mpi.jenkins.plist`
