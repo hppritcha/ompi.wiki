@@ -5,6 +5,29 @@ These instructions are for setting up a new build agent on the community Jenkins
 3. Verify the agent shows as "online" in the Jenkins Build Executor Status on https://jenkins.open-mpi.org/.
 
 ## Linux (systemd)
+* Create the user / home directory you want to use for Jenkins builds.  We'll assume this is user `jenkins` and home directory `/home/jenkins`.
+* Download https://jenkins.open-mpi.org/jenkins/jnlpJars/agent.jar and copy to `/home/jenkins/agent.jar`.
+* Copy the following script into `/etc/systemd/system/org.open-mpi.jenkins.service`:
+```
+[Unit]
+Description=Open MPI Jenkins Build Agent
+After=network.target auditd.service
+
+[Service]
+ExecStart=/usr/bin/java -jar /home/jenkins/agent.jar -jnlpUrl https://jenkins.open-mpi.org/jenkins/computer/MY_AGENT_NAME/slave-agent.jnlp -secret MY_AGENT_SECRET -workDir /home/jenkins
+ExecReload=/bin/kill -HUP $MAINPID
+KillMode=process
+Restart=always
+RestartPreventExitStatus=255
+Type=simple
+User=jenkins
+
+[Install]
+WantedBy=multi-user.target
+```
+* Run `sudo systemctl enable org.open-mpi.jenkins.service`
+* Run `sudo systemctl start org.open-mpi.jenkins.service`
+* Output from the agent should be sent to syslog for debugging
 
 ## Linux (no root access)
 
