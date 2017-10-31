@@ -26,7 +26,11 @@ JCMD="jcmd"
 
 RUN_COMMAND="$JAVA -jar "$JAR_NAME" -jnlpUrl https://jenkins.open-mpi.org/jenkins/computer/$AGENT_NAME/slave-agent.jnlp -secret $AGENT_SECRET -workDir $AGENT_WORK_DIR"
 
+date >> $AGENT_WORK_DIR/agent.out
+
 if ! $JCMD | grep $JAR_NAME > /dev/null ; then
+    echo "Restarting" >> $AGENT_WORK_DIR/agent.out
+    cd $AGENT_WORK_DIR
     nohup $RUN_COMMAND >>$AGENT_WORK_DIR/agent.out 2>&1 &
 fi
 ```
