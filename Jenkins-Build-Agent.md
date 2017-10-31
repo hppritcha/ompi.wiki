@@ -14,6 +14,21 @@ Can you add a cron entry as the user you want to use to run Jenkins?  If so, the
 * Download https://jenkins.open-mpi.org/jenkins/jnlpJars/agent.jar and copy to `/home/someuser/jenkins/agent.jar`.
 * Copy the following script to `/home/someuser/jenkins/agent-keepalive.sh`:
 ```
+#!/bin/bash
+
+JAR_NAME="agent.jar"
+AGENT_NAME="MY_AGENT_NAME"
+AGENT_SECRET="MY_AGENT_SECRET"
+AGENT_WORK_DIR="/home/someuser/jenkins"
+
+JAVA="java"
+JCMD="jcmd"
+
+RUN_COMMAND="$JAVA -jar "$JAR_NAME" -jnlpUrl https://jenkins.open-mpi.org/jenkins/computer/$AGENT_NAME/slave-agent.jnlp -secret $AGENT_SECRET -workDir $AGENT_WORK_DIR"
+
+if ! $JCMD | grep $JAR_NAME > /dev/null ; then
+    nohup $RUN_COMMAND >>$AGENT_WORK_DIR/agent.out 2>&1 &
+fi
 ```
 * Edit your personal crontab to run `/home/someuser/jenkins/agent-keepalive.sh` every 5-15 minutes (`5 * * * * /home/someuser/jenkins/agent-keepalive.sh` should do the trick).
 
