@@ -30,7 +30,7 @@ if ! $JCMD | grep $JAR_NAME > /dev/null ; then
     nohup $RUN_COMMAND >>$AGENT_WORK_DIR/agent.out 2>&1 &
 fi
 ```
-* Edit your personal crontab to run `/home/someuser/jenkins/agent-keepalive.sh` every 5-15 minutes (`5 * * * * /home/someuser/jenkins/agent-keepalive.sh` should do the trick).
+* Edit your personal crontab to run `/home/someuser/jenkins/agent-keepalive.sh` every 5-15 minutes (`*/5 * * * * /home/someuser/jenkins/agent-keepalive.sh` should do the trick).
 
 
 ## MacOS
