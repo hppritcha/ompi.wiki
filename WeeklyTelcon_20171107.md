@@ -3,73 +3,108 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-OLD bellow this line ------------------------------
 * Jeff Squyres
 * Geoff Paulsen (IBM)
 * Brian
 * Edgar Gabriel
+* Geoffroy Vallee
 * Todd Kordenbrock
+* Thomas Naughton
 * Ralph
 * Howard Pritchard
 * Josh Hursey
-* Mohan
 * Nathan Hjelm
+* Mohan
+* George
 
 ## Agenda
+* Set Async Modex options - have them fixed in a branch for PMIx.
+   * have to turn off dstore for this to work.  (3 bugs in dstore)
+   * Brian looking at a solution.
+   * Ucx can use instant on by fence in ucx instead of PMIx
+   * Any interconnect can use instant on approach - if you have an app that's sparcely connected, then these parameters will get you a much faster start.
+      * Most fabrics (other than uginie BTL) need a barrier before communication.
+   * ONLY works if dstore is off, since dstore incorrectly tells folks that the data has arrived.
+   * Decision: If users set params to use Async Modex, it will auto disable dstore.
+* 3 things to fix in dstore.
+   * Runtime option - disable dstore if async is requested.
+   * Fix cross versioning issue
+   * return a pointer to memory where something is stored, but can't today because they're packing data.
 
 ### Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 * 
 
 ### Review v2.0.x [Milestones v2.0.4](https://github.com/open-mpi/ompi/milestone/29)
-* Don't include high sierra fix.
-* Schedule: Get it out this week.
-* Created RC1 over the weekend.  No one has looked at yet.
-* [PR 4427](https://github.com/open-mpi/ompi/pull/4427) - https://github.com/open-mpi/ompi/pull/4427
-* [PR 4400](https://github.com/open-mpi/ompi/pull/4400) - Needs review or won't get in.
-* [PR 2250](https://github.com/open-mpi/ompi/pull/2250) - certainly won't make it in.
+* Decided to merge a few other things yesterday.
+* IBM Jenkins was problematic - just ignore until they can get back online. 
+* Howard can't get to AWS instance anymore.
+   * This is new, Brian can't look at it today.
+* Schedule: At this point, it's looking like a post Supercomputing.
 
 ### Review v2.x [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestone/28)
-* v2.1.3 (unscheduled, but probably jan 19, 2018)
-   * PR4172 - a mix between feature / bugfix.
-* Are we going to do anything for v2.x for hwloc 2?
-   * At least put in a configure error if detects hwloc v2.x
-* Still some PRs going in.
-* Not paying attention here, but will have a callback 
+* Still over the New Year horrizon
 
 ### Review v3.0.x [Milestones v3.0](https://github.com/open-mpi/ompi/milestone/17)
-* v3.0.1 ( Shoot for end of week for an RC.  Want out before Super Computing ).
-* Delayed to end of Next week
+* v3.0.1 - No RC canidate.  Hope to get to this week, but 
+   * No real timeline.
+* Are there any current blockers?
+   * Jenkin's server is off.
+* Edgar how are we on IO?
+   * If 3.0.1 or 3.1 are not getting out this week, we should try to get bugfix from yesterday in.
+   * Edgar just pulled it into master, will create PRs to v3.0.x and v3.1.x soon.
+   * Will hold RC for this.
+   * [Issue 4453](https://github.com/open-mpi/ompi/issues/4453)
+* Performance of IO was a bit scary, but a neccisary hit for correctness.
 
 ### Review v3.1.x Milestones v3.1](https://github.com/open-mpi/ompi/milestone/27)
-* Ralph did some more investigation, and found that dstore backwards compatibility would work with OMPI v3.0, just not OMPI v2.0 stream
-   * This revelation meets Open MPI's backwards compatibility commitments.
-   * Need to start testing v3.1 in MTT.
-* v3.1.x -
-   * DONE - Roll hwloc back to 1.11.7 on v3.1.x branch (Ralph put together, Brian reviews)
-* Schedule - No point in rolling RC until more people turn on v3.1 testing.
+* Schedule -
    * Outlook - Probably will not get out by supercomputing. :(
 * Brian will send out requests to start testing v3.1
+   * Cisco did last week.
 * Add v3.1 to MTT tests
    * Database is active now to accept v3.1 tests.
    * MTT disk full issue has been resolved.
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
-* Master version is currently v4.0, but that's an artifact of the datatype stuff that ended up getting pulled into v3.0, so it can be made to be v3.2
-* Cisco and possibly others will begin testing v3.1 depsite v2.x not quite being out.
-* Many failures at Cisco due to lack of --oversubscribe flag with MPI_Spawn
+* Can't tell how master is doing.
 
 ---
 ## MTT / Jenkins Testing Dev
-* Mellanox Jenkins can't write RPMs.  email sent to Artem
-* Josh will inform George that IBM's fix doesn't fix 
+* What are we testing?
+   * We test builds on a number of platforms, a number of compilers, and a number of configurations
+* The tests a are a bit more limited than we'd like.
+* Makes sure it runs ompi_info, run example programs using shared memory.
+* Adding tests to run single-node is pretty easy.
+* George: Open Sheme is broken in master, and George had to go back to v2.1 to get it to work.
+   * UCX couldn't find remote peer.  He can use UCX as MTL in Open MPI.
+   * Challenge with OSHMEM - we removed support for BTLs, so have to have a transport provider that supports OSHMEM, which is only UCX.
+   * We need to setup a test build with UCX.
+* Howard has some ARM boxes to test multi-box OSHMEM
+* IBM will enable OSHMEM + UCX in coming weeks.
 
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
-* 
+* PR - New Compare-and-swap function will return a new type to use new C11.
+   * Suggested using a configure based switch, and configure figures out how to #define.
+   * Configury can figure out what doesn't work, and enable renaming of types, etc.
+* Configure will detect C11 atomics under the covers if the compiler is C11.
+   * If we use C11 signature, we'll need to use generics.
+   * Those generics will be protected by the same macro.  Compilers in general implemented generics before C11.
+   * It's a mess because there is no standardization around generics.
+   * Nathan: This is why this is the final step.
+   * Any operation on atomic int because atomic.  So need a new OPAL_Atomic that will either be atomic int or C volatile.
+   * But you're right, for generics to work, types have to exactly match.
+   * IF you're using attributes, it's even worse.
+* ONLY need for a subset of types: size_t, int32, int64, pointer, and a couple others.  
+   * If you want to use the OPAL Atomic interface, you MUST use one of the six supported types.
+* Need to ensure all compilers supported, support Generics.
+   * But they didn't standardize the naming of the type.
+   * Open MPI WOULD be standardizing the name of the type internal to our code.
+* Eventually Nathan wants to move to where atomics can be used automaticlly with C11.
+   * But sometimes it's slow (and correct)  
+      * If you know what you're doing, then can cast away atomic for speed.
+* Will not affect external MPI_Ops (they're not atomics).
 
 ### This week Discussion Points.
-* Website - openmpi.org
-   * Brian trying to make things more automated, so can checkout repo, etc.  Repo is TOO large.
-   * Majority of the problem is the Tarballs.  and already storing those in S3.
 
 ### Oldest PR
 * Patcher Overwrite - [PR 2941](https://github.com/open-mpi/ompi/pull/2941)
