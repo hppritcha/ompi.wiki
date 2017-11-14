@@ -1,5 +1,4 @@
-# Cancelled.
-
+# Meeting Cancelled today due to Super Computing.
 ## Howard had an update for 2.0.4 here’s what there is to say:
 * its released
 * its been moved to the “Older versions”
