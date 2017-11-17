@@ -23,3 +23,4 @@ Please add your name to the wiki list below if you are coming to the meeting:
      * Keep the actual pages of all those papers, just in case there are links to them elsewhere
      * Only list BOF slides / OMPI-project-specific pages
    * ...other suggestions?
+1. Memkind mpool component needs a maintainer - the APIs being called in it have been deprecated
