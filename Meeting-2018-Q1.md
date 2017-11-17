@@ -2,7 +2,7 @@
 
 # Logistics:
 
-TBD
+Doodle to select dates: https://doodle.com/poll/w94h496mdakgff8f
 
 # Location:
 
