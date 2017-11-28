@@ -48,6 +48,7 @@
 ---
 ## MTT / Jenkins Testing Dev
 * Seems to be a memory leak in the OMPI Jenkins
+  - Working on a solution
 
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 * 
@@ -63,10 +64,8 @@
 
 ### Next face-to-face meeting
 * See on list email
-
-* Possible locations: San Jose, Portland, Albuquerque, Dallas
-* Discuss What to do for partner's broken CI pieces?
-* Big section of going through old issues and old PRs.
+  - Tentatively: Jan 23-25
+    - Josh to check on dates and location with IBM folks
 
 ---
 ## Status Updates:
