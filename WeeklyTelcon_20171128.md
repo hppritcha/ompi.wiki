@@ -1,6 +1,4 @@
-WeeklyTelcon_20171128
-
-# Open MPI Weekly Telcon
+# Open MPI Weekly Telecon
 ---
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
@@ -26,8 +24,8 @@ WeeklyTelcon_20171128
 ### Review v3.0.x [Milestones v3.0](https://github.com/open-mpi/ompi/milestone/17)
 * 
 
-### Review v3.1.x Milestones v3.1](https://github.com/open-mpi/ompi/milestone/27)
-* 
+### Review v3.1.x [Milestones v3.1](https://github.com/open-mpi/ompi/milestone/27)
+* Target v3.1.0 before the new year. Target about 2 weeks from now
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
 * 
