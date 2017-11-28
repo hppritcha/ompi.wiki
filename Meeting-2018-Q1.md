@@ -2,7 +2,7 @@
 
 # Logistics:
 
-Doodle to select dates: https://doodle.com/poll/w94h496mdakgff8f
+Tentative: Jan 23-25, 2018.
 
 # Location:
 
