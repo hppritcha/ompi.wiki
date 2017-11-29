@@ -24,6 +24,6 @@ Please add your name to the wiki list below if you are coming to the meeting:
      * Only list BOF slides / OMPI-project-specific pages
    * ...other suggestions?
 1. Memkind mpool component needs a maintainer - the APIs being called in it have been deprecated
-1. Deeper utilization of PMIx
+1. Deeper utilization of PMIx  
    Our integration strategy for PMIx so far has been just replacement - i.e., we made no code path or logic changes, but simply replaced RTE-related calls with their PMIx equivalent. Perhaps it is time to step back and take a fresh look at how we can exploit PMIx. For example, we engage in potentially multiple negotiating steps to determine a new communicator ID to ensure it is globally unique - could we instead utilize the PMIx_Connect function (which returns a globally unique nspace identifier)?   
    See https://github.com/open-mpi/ompi/issues/4542 for some initial thoughts.
