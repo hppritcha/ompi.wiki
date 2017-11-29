@@ -12,7 +12,8 @@ TBD
 
 Please add your name to the wiki list below if you are coming to the meeting:
 
-1. 
+1. Ralph Castain (Intel)
+1.
 
 # Topics to discuss
 
