@@ -6,14 +6,16 @@ Tentative: Jan 23-25, 2018.
 
 # Location:
 
-TBD
+Volunteered locations:
+* Cisco, San Jose, CA
+* IBM, Dallas
 
 # Attendees
 
 Please add your name to the wiki list below if you are coming to the meeting:
 
 1. Ralph Castain (Intel)
-1.
+1. Jeff Squyres (Cisco)
 
 # Topics to discuss
 
