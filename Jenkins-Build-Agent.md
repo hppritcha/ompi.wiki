@@ -94,4 +94,11 @@ fi
     </dict>
 </plist>
 ```
+## HTTP Proxy gotchas
+
+If your system is sitting behind a non-transparent proxy, you will need to add some options to Java.  For example:
+```
+java -Dhttps.proxyHost=proxyout.foolab.gov -Dhttps.proxyPort=8080 -jar agent.jar...
+```
+
 * run `sudo launchctl load /Library/LaunchDaemons/org.open-mpi.jenkins.plist`
