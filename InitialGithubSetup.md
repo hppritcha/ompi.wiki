@@ -335,14 +335,6 @@ $ hub pull-request -m "fix examples" \
     -h goodell:topic/fix-examples-v1.8
 ```
 
-or with 'gh' utility:
-
-```sh
-$ gh pull-request -m "fix examples" \
-    -b open-mpi/ompi:v1.8 \
-    -h goodell:topic/fix-examples-v1.8
-```
-
 ***NOTE:*** When creating the pull request, follow the procedures
 listed in [[SubmittingBugs]] -- assign appropriate labels and a
 milestone.  Otherwise, the Release Manager may not see your PR.
