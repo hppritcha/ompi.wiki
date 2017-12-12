@@ -42,57 +42,20 @@ Configuring `git` to Talk to GitHub
 
 Please see [the GitHub article on this topic](https://help.github.com/articles/set-up-git).
 
+Optionally, `hub` is a set of utilities that extend git to add many GitHub workflows (including personal forks, posting pull requests, and interacting with issues) from the command line.  Examples can be found at https://hub.github.com/.
 
-OPTIONAL: Installing `gh` and `hub` on OS X
+OPTIONAL: Installing `hub` on OS X
 -------------------------------------------
 
-*(These packages enable some interactions with GitHub via the command line.)*
+*(This package enables some interactions with GitHub via the command line.)*
 
 Install Homebrew: http://brew.sh/
 
 Then:
 ```sh
-$ brew install npm
-...
-
-$ sudo npm install -g gh
-...
-
 $ brew install hub
 ...
 
-### configure credentials (my account is set up for 2FA)
-### token came from: https://help.github.com/articles/creating-an-access-token-for-command-line-use
-$ cat ~/.gh.json
-{
-    "github_user": "goodell",
-    "github_token": "0123456789abcdef0123456789abcdef01234567"
-}
-```
-
-
-OPTIONAL: Installing `gh` On RHEL
----------------------------------
-
-(Note: the RHEL instructions probably require the [EPEL repository](https://fedoraproject.org/wiki/EPEL))
-
-```sh
-### install the Node Package Manager
-$ sudo yum install npm
-...
-
-### install the "gh" package to get the "gh" command
-$ sudo npm install -g gh
-...
-
-### configure credentials (my account is set up for 2FA)
-### token came from: https://help.github.com/articles/creating-an-access-token-for-command-line-use
-$ cat ~/.gh.json
-{
-    "github_user": "goodell",
-    "github_token": "0123456789abcdef0123456789abcdef01234567"
-}
-```
 
 OPTIONAL: Installing `hub` On RHEL
 ----------------------------------
