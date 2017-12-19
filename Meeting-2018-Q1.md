@@ -8,6 +8,7 @@ Tentative: Jan 23-25, 2018.
 
 Volunteered locations:
 * Cisco, San Jose, CA
+  * Intel guys would like to attend a meeting in 2018 and would need it in the Bay area
 * IBM, Dallas
 
 # Attendees
