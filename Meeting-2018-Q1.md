@@ -31,3 +31,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 1. Deeper utilization of PMIx  
    Our integration strategy for PMIx so far has been just replacement - i.e., we made no code path or logic changes, but simply replaced RTE-related calls with their PMIx equivalent. Perhaps it is time to step back and take a fresh look at how we can exploit PMIx. For example, we engage in potentially multiple negotiating steps to determine a new communicator ID to ensure it is globally unique - could we instead utilize the PMIx_Connect function (which returns a globally unique nspace identifier)?   
    See https://github.com/open-mpi/ompi/issues/4542 for some initial thoughts.
+1. Improve Jenkins reliability
+   * We have regular problems with the Jenkins testers yielding false positives (e.g., full disks). These failures sometimes occur during inconvenient times such as on weekends or USA holidays when people are not available to fix them. This leaves non-USA developers (and others working on their own time) with no recourse.
+   * Could/should we provide a bot to repair identifiable problems?
+   * Other options?
