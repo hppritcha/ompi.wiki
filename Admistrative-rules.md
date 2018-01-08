@@ -12,14 +12,12 @@ Open MPI Membership
 Participation in the Open MPI project is both formal and informal.
 
 1. **_Informal_** participation is encouraged by working with the Open MPI team in an ad hoc manner, such as (but not limited to) engaging in discussions on the mailing lists, reporting testing results, providing feature requests and bug reports, filing pull requests for code contributions, etc. Informal participants are not granted commit privileges to the Open MPI code base repositories, and do not have voting privileges on administrative matters.
-
 1. Individuals or organizations can request **_formal_** participation in the Open MPI Community as Members. All new Members must be nominated by a current Member of the Open MPI community and approved by the Administrative Steering Committee (ASC) according to the voting rules described below. Membership confers the following privileges:
-  * The possibility of having commit privileges to the Open MPI code base repositories.
-  * Directly influence the administrative and technical direction of the project.
-  * Each Member will have access to other Members within the community as well as the resources currently managed by the community and its Members.
-  * Allowed to attend all community meetings and representation on the ASC.
-  * Public acknowledgement for the entity as being a Member of the Open MPI project.
-
+   * The possibility of having commit privileges to the Open MPI code base repositories.
+   * Directly influence the administrative and technical direction of the project.
+   * Each Member will have access to other Members within the community as well as the resources currently managed by the community and its Members.
+   * Allowed to attend all community meetings and representation on the ASC.
+   * Public acknowledgement for the entity as being a Member of the Open MPI project.
 1. Individuals or organizations can also request **_formal_** association with the Open MPI community as Partners.  Partners generally contribute resources and services to the community, but do not contribute code or participate in community administration. Examples include providing mail server support for Open MPI mailing lists, hardware platforms for nightly regression tests, and software licenses. Partners must be nominated by a current Member of the Open MPI community and approved by the Administrative Steering Committee (ASC) according to the voting rules described below. Partner contributions are acknowledged on the Open MPI web site.
 
  Membership votes occur on a quarterly basis:
