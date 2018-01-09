@@ -17,6 +17,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
 
 1. Ralph Castain (Intel)
 1. Jeff Squyres (Cisco)
+1. IBM will fly 1 (Geoff or Josh).  If in Dallas, can fly josh and get others in Dallas (Mark and Dave).
 
 # Topics to discuss
 
@@ -37,3 +38,7 @@ Please add your name to the wiki list below if you are coming to the meeting:
    * Other options?
 1. Now that PMIx is a stable, standalone project, is it time to talk about separating MCA into a separate library again?  (this is a shade different than making OPAL a standalone library)  Yes, there are many challenges with this.  ...but is it time to figure them out?
 1. OSHMEM status.
+1. Webpage updates
+   * What needs updates, what is good enough, lets take on some of the work.
+1. open Issue Round-up
+1. old PR Round-up
