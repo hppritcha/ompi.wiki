@@ -8,7 +8,13 @@
 * Geoff Paulsen
 * Brian
 * Howard Pritchard
+* Artem Polyakov
 * Josh Hursey
+* David Bernholdt
+* Edgar Gabriel
+* Geoffroy Vallee
+* Josh Ladd
+* Mathew
 * Ralph
 * Todd Kordenbrock
 * Nathan Hjelm
@@ -19,31 +25,58 @@
    * Decided last week to push date to late feb or march.
    * Discuss abandoning openib btl.
       * Want Chelcio and nvidia to be part of discussion.
-   * Should next release be v3.2 or v.40
+      * Abandoning might leave some people.
+      * Nathan has a UCX BTL
+      * Nathan would like for general stanity.
+      * What are the situations that openib gives you functionality that you don't get from libfabrics or UCX.
+         * iWarp.
+      * GPU support - UCX is working on this, but it's not ready.
+      * Issue - no one wants to support the code.
+      * Send email to OpenIB is looking at end of life, and request someone to step up and support.
+      * We care until UCX support GPGPU (soon).
+      * People are still using it, probably because they haven't
+      * Idea towards a deprecation path.
+         * turn off for default in non-supported paths,e tc.
+      * *Summary* - leave it in there for now, with some bandaids for now, and 
+   * Should next release be v3.2 or v4.0
       * Discussion in [PR4401](https://github.com/open-mpi/ompi/pull/4401)
+      * History: 
+         * Right after v3.0 branched, an ABI break came into master.
+         * But then we merged ABI break to v3.0, but never downgraded master back to v3.x
+      * Need to go back an audit to see if there are any ABI breaks in master.
+         * Pretty sure no ABI breaks from v3.1 and master.
+      * PROCESS question - Historically when we rev MAJOR numbers, we've also reved ALL of the shared libraries
+      * Decided we'll keep it at v4.0, but not break .so versioning unless audit determine it's needed on a library by library basis.
+      * Fortran change - Function prototypes - These couldn't have possibly worked, so tread it like NO ABI change.
+         * fix and doc, but not
+      * OSHMEM - pull requests against v3.1, and v3.0 as well.
+         * Okay to go into v4.0, don't PR back to v3.x releases.
+      * Process going forward - 
+         * ADD / REMOVE / CHANGED - should make it easier for release managers.
+         * VERY painful for Release Managers to go through logs to determine if shared library changed.
    * Test infrastructure
-      * Some reliability issues for various jenkins and MTT
-      * figure out how to deal with on larger context.
-      * Not sure what to do if someone's jenkins fails your PR.
+      * Mellanox Jenkins is failing on every PR.  What are we going to do about this?  is it real/not?
+         * can reproduce with a multithreaded test.
+         * Looks like it's hanging with openIB, TCP, (not yalla), jenkins says Vader hangs.
+         * sometime infrastructure uses timeout command, othertimes ompi_timeout happens.
+      * One segfault due to vader, rest due to timeout.
+      * Forget that segfault is possibly due to timeout command.
+      * Multithreaded test-11bw ??
+      * looks like an atomic issue (both multi-threaded TCP and Vader).
 
 # Minutes
 ## Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
-### Review v2.0.x [Milestones v2.0.4](https://github.com/open-mpi/ompi/milestone/29)
-* Nothing New, nothing forcing a new release.
-
 ### Review v2.x [Milestones v2.1.2](https://github.com/open-mpi/ompi/milestone/28)
-* A few PRs coming through.
-* Bugfix only mode.
-* Launchmond / Alliena attach mode - Issue 3660.  This mechanism is part of MPIR, 
-   * Ralph fixed in [PR4630](https://github.com/open-mpi/ompi/pull/4630) - fix the debugger problem.
-   * Howard wants Jeff to review this change.
-* Need [PR4399](https://github.com/open-mpi/ompi/pull/4399) only in v2.x branch.
-   * Need to have "nice" commit message, good enough
-   * Now can fix arm tests.
-* Schedule: January release.
+* Shooting for Release on Jan 19th, and RC later this week.
+* Issue4682 - just better error checking enhancement, so shouldn't go into release branch
+* Issue 4336 and 4453 - Edgar to Backport a few PRs:
+   * PR4454 - backport fixes in v3.x branch to v2.x branch.
+   * PR4351 - memory consumption 
 
 ### Review v3.0.x [Milestones v3.0](https://github.com/open-mpi/ompi/milestone/17)
-* Schedule: Get v3.0.1 out by end of the week.
+* Schedule:  RC2
+   * On 3.x series trying to cut RCs on nightly tarballs.
+   * Will 
 * Duped issue: Mpool init hang AND Current blocker: Hang on ARM in v3.0.x
    * Only hangs in debug.  Bad, but not ship-stopper.
    * Doesn't happen in optimized mode
@@ -65,46 +98,22 @@
 
 ### Review v3.1.x [Milestones v3.1](https://github.com/open-mpi/ompi/milestone/27)
 * SCHEDULE: Like to get out in late January
-* For v3.1.x blockers, please insure they have both "target_x" label, and "blocker" label.
-* v3.1.0 still has Blocker [Issue 4509](https://github.com/open-mpi/ompi/issues/4509)
-   * Hope it was fixed in [PR 4576](https://github.com/open-mpi/ompi/pull/4576) in master tonight, to merge in later.
-   * Assuming this was fixed (customer didn't reproduce yet)
-* Dist Graph Create / Tree Create is still segfaulting - but others can't reproduce.
-   * happens spurradically.
-   * [Issue 4303](https://github.com/open-mpi/ompi/issues/4303)
-   * maybe turn it off by default? 
-   * Component in topo, creates graphs when you create a communicator.
-   * If you get a reproducer, then update ticket and hand to George.
-      * Ralph will try to see if he can give George access.
+* *BLOCKER*: 
+   * 4605 - update PMIx to v2.1.0 - Just a refresh of that directory.
+   * 4523 - OSC monitoring component when portals is configured.
+* Issue 2168 -  hasn't that been resolved?  2168. - Brian will link and close.
+* Brian will [Issue 4303](https://github.com/open-mpi/ompi/issues/4303)
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20base%3Amaster)
-* rcache GRDM is hitting an assert in Finalize (refcount on object).
-   * Nathan will look at.
+
+# Process
+* When your PR has been accepted into a release branch, please go to the issue, and remove the target of the release branch that it was just merged into.  Attempting to automate this in the future.
 
 ---
 ## MTT / Jenkins Testing Dev
-* Seems to be a memory leak in the OMPI Jenkins
-  - Working on a solution
-  - Workaround by turnning off pipeline builds.
 
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 *
-
----
-*
-
----
-## This week Discussion Points.
-* Brian sent an email earlier this week about News file
-   * Either we make merging painful for developers, or we create a rather large amount of work for release managers.
-   * Can automate via Pull Request that ends up in the merge.
-   * block NEWS: whatever you want NEWS to be.
-   * With metadata, using Pull Requests, then can change that NEWS block after the fact.
-   * Would happen at make dist time.  Public API calls.
-* WebEx Schedule: WebEx Next Tuesday Dec19 (unless 0% chance of getting v3.0.1 out)
-   * Cancel Dec 26,
-   * Cancel Jan 2nd
-* Jeff will create new WebEx URL for 2018.
 
 ### Oldest PR
 *
@@ -113,8 +122,7 @@
 *
 
 ### Next face-to-face meeting
-* See on list email
-  * Decided last week to push date to late feb or march.
+* pushed date to late feb or march.
 
 ---
 ## Status Updates:
