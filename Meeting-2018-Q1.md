@@ -5,11 +5,13 @@
 TBD
 
 # Location:
+   * Geoff sent out Doodle (https://doodle.com/poll/55spf3vh5qd2uhm8) Jan 19, 2018 to determine which week in Feb or March to try to have a meeting.
 
 Volunteered locations:
 * Cisco, San Jose, CA
   * Intel guys would like to attend a meeting in 2018 and would need it in the Bay area
 * IBM, Dallas
+  * Some preference for Dallas to piggy-back a PMIx face to face as well.
 
 # Attendees
 
