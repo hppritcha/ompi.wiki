@@ -97,9 +97,13 @@ fi
 
 * run `sudo launchctl load /Library/LaunchDaemons/org.open-mpi.jenkins.plist`
 
-## HTTP Proxy gotchas
+## HTTP Proxy (esp. non-transparent) gotchas
 
-If your system is sitting behind a non-transparent proxy, you will need to add some options to Java.  For example:
+If your system is sitting behind a non-transparent proxy, you may need to add some options to Java.  For example:
 ```
 java -Dhttps.proxyHost=proxyout.foolab.gov -Dhttps.proxyPort=8080 -jar agent.jar...
+```
+In cases where one is using the cron job approach outlined above to keep the agent alive, it may also be necessary to initialize the default login environment in the crontab entry, e.g.
+```
+*/5 * * * * . $HOME/.profile /home/someuser/jenkins/agent-keepalive.sh
 ```
