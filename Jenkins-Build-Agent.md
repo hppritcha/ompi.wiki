@@ -107,3 +107,7 @@ In cases where one is using the cron job approach outlined above to keep the age
 ```
 */5 * * * * . $HOME/.profile /home/someuser/jenkins/agent-keepalive.sh
 ```
+
+## Various Gotchas and workarounds
+
+At least on one system, it has been observed that the across a reboot of the system, the cron job can try to restart the slave agent before the system's external network connectivity has been fully established.  This can result in problems with the slave agent getting stuck in a loop trying to connect to the AWS jenkins server.  Because the slave agent appears to be running correctly, the cron job doesn't kill the instance of the slave agent and try to restart.  One workaround for this issue is to add the ```-noReconnect``` argument to the slave-agent command line.  This will result in the slave agent not trying to reconnect but to exit with error.
