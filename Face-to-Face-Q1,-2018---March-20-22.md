@@ -14,6 +14,7 @@
 1. Josh Hursey (IBM)
 1. Mark Allen (IBM)
 1. George Bosilca (UTK)
+1. Brice Goglin (Inria)
 
 # Topics to discuss
 
@@ -35,6 +36,7 @@
 1. Dealing with long standing Issues
    * Create a new testcase?
    * Add a severity tag?  - So many unassigned issues, adding a severity tag for issues community wants help with (even for core developers) would help new developers prioritize where to start.
+     https://help.github.com/articles/helping-new-contributors-find-your-project-with-labels/
 1. Now that PMIx is a stable, standalone project, is it time to talk about separating MCA into a separate library again?  (this is a shade different than making OPAL a standalone library)  Yes, there are many challenges with this.  ...but is it time to figure them out?
 1. OSHMEM status.
 1. Webpage updates
