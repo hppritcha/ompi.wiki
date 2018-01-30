@@ -1,25 +1,18 @@
-# Q1 2018 Open MPI Developer's Meeting
+# Open MPI Developer's Face-to-Face Meeting
+* Q1, 2018 - March 20-22
 
 # Logistics:
-
-TBD
-
 # Location:
-   * Geoff sent out Doodle (https://doodle.com/poll/55spf3vh5qd2uhm8) Jan 19, 2018 to determine which week in Feb or March to try to have a meeting.
-
-Volunteered locations:
-* Cisco, San Jose, CA
-  * Intel guys would like to attend a meeting in 2018 and would need it in the Bay area
+* In order to co-locate with PMIx meeting and minimize overall travel, we decided on Dallas, 
 * IBM, Dallas
   * Some preference for Dallas to piggy-back a PMIx face to face as well.
 
-# Attendees
-
-Please add your name to the wiki list below if you are coming to the meeting:
 
 1. Ralph Castain (Intel)
 1. Jeff Squyres (Cisco)
-1. IBM will fly 1 (Geoff or Josh).  If in Dallas, can fly josh and get others in Dallas (Mark and Dave).
+1. Geoff  Paulsen (IBM)
+1. Josh Hursey (IBM)
+1. Mark Allen (IBM)
 
 # Topics to discuss
 
@@ -38,6 +31,9 @@ Please add your name to the wiki list below if you are coming to the meeting:
    * We have regular problems with the Jenkins testers yielding false positives (e.g., full disks). These failures sometimes occur during inconvenient times such as on weekends or USA holidays when people are not available to fix them. This leaves non-USA developers (and others working on their own time) with no recourse.
    * Could/should we provide a bot to repair identifiable problems?
    * Other options?
+1. Dealing with long standing Issues
+   * Create a new testcase?
+   * Add a severity tag?  - So many unassigned issues, adding a severity tag for issues community wants help with (even for core developers) would help new developers prioritize where to start.
 1. Now that PMIx is a stable, standalone project, is it time to talk about separating MCA into a separate library again?  (this is a shade different than making OPAL a standalone library)  Yes, there are many challenges with this.  ...but is it time to figure them out?
 1. OSHMEM status.
 1. Webpage updates
