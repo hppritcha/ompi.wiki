@@ -13,6 +13,7 @@
 1. Geoff  Paulsen (IBM)
 1. Josh Hursey (IBM)
 1. Mark Allen (IBM)
+1. George Bosilca (UTK)
 
 # Topics to discuss
 
