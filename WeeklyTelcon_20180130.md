@@ -3,49 +3,45 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-
---- Will fill out as meeting starts
 * Geoff Paulsen
-* Jeff Squyres
-* akvenkatesh
-* Artem
 * Brian
 * Edgar Gabriel
 * Geoffroy Vallee
 * Howard
-* Josh Ladd
-* Josh Hursey
 * Matthew Dosanjh
+* Josh Ladd
 * Mohan
+--- A number of usuals no here today:
+* Jeff Squyres
+* akvenkatesh
+* Artem
+* Josh Hursey
 * Todd Kordenbrock
 * Nathan
 
 ## Agenda/New Business
 * News:  Ralph will not be able to work on Open MPI anymore.  He will continue
   to work on PMIx, but not even the Open MPI PMIx merge.
-* Mellanox will step up and help with PMIx and ORTE integration issues.
-* IBM can help with bugfixing, but can not own orte.
-* Need a v3.1 release engineer to help Brian will send email to devel-core
-* Ralph offered to have a brain dump day.  Email Brian if interested.
+* We Need a v3.1 release engineer to help Brian will send email to devel-core
 * MPI forum is in Portland in over a month.
+   * Nothing for OMPI Community at this time.
 * Face2Face - 
-  * Brian will email to see about co-locating Open MPI with PMIx with ORTE.
-  * if it's not an issue, then resolve next week.
+   * Ralph offered to have a brain dump day.  Email Brian if interested.
+   * Current thought is to co-locate PMIx and MPI meeting in Dallas.
+   * Consensus for Week of March 20-22 
+   * Face to Face - if we set it for the week of March 20-22 we can co-locate PMIx and OMPI
+      * Assuming about half day of orte.  
 
 # Minutes
 ## Review [All Open Blockers](https://github.com/open-mpi/ompi/labels/blocker)
 ### Review v2.x [Milestones v2.1.3](https://github.com/open-mpi/ompi/milestone/31)
 * No chance to look at.
-* Pretty quiet, ready to go
+* Lack of schedule and interest, this is Pushed back to March 1st.
 
 ### Review v3.0.x [Milestones v3.0.1](https://github.com/open-mpi/ompi/milestone/30)
-* Schedule:  RC2 is actively building now.  [50%]
-   * On 3.x series trying to cut RCs on nightly tarballs.
-   * Didn't get RC last week
-   * Will get RC today.
-* Blocker on v3.1.x
-   * [PR4516](https://github.com/open-mpi/ompi/issues/4516)
-   * May not be a blocker.
+* Schedule:  RC2 posted.
+   * Looking for feedback, thumbs up or down.
+   * Will have an RC3 after a few more PRs are pulled in.
 * Target v3.0.x in [PR4715](https://github.com/open-mpi/ompi/pull/4715) 
    * Review required.
 * Will Pull in [PR4716](https://github.com/open-mpi/ompi/pull/4716) 
@@ -57,13 +53,18 @@
 * Issue - hwloc can't handle cuda from a different location 
    * On Master specifically disabling hwloc cuda.
    * External component does NOT disable build, since 
-* 4677 - hwloc2 WIP Cant get to until the Weekend.
+* 4677 - hwloc2 WIP, may need help with.
 
 ### Review v3.1.x [Milestones v3.1.0](https://github.com/open-mpi/ompi/milestone/27)
 * SCHEDULE: 
-   * RC2 Early next week.
-      * Would like https://github.com/open-mpi/ompi/issue/4605 in there.
-* *BLOCKER*: 
+   * RC2 posted last week.
+   * PMIx v2.1.0 - merge in rc2 or wait for final?  
+      * Ralph says PMIx v2.1.0 final is this week.
+   * Please download and test OMPI v3.1.x RC2.
+* Blocker on v3.1.x
+   * Waiting on PMIx v2.1.0 final to pull in:
+      * [PR4605](https://github.com/open-mpi/ompi/issue/4605) in there.
+   * [PR4516](https://github.com/open-mpi/ompi/issues/4516)
    * OSC monitoring fix (doesn't build with Portals 4)
       * [PR4523](https://github.com/open-mpi/ompi/pull/4523)
       * waiting review.
@@ -77,11 +78,8 @@
 
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aopen+base%3Amaster)
 * Issue [Issue4686](https://github.com/open-mpi/ompi/issues/4686) 
-   * Jeff Tried to reproduce and failed.
-   * Thought HCOLL was an issue, Artem took out, and put back.
    * Something going on in there.  Possibly atomic related.
    * Might need Nathan's attention.
-   * Someone could try reverting the one change to atomics to see if that caused it.
    * Mellanox will try to reproduce after reverting atomic change.  Timing issue.
 * Dynamic operations, a TON of sigfaults.  All in opal_progress, during ompi_sync_wait multi-credit.
    * Something is wrong with atomics.  Intercomm_create or Spawn.
@@ -91,7 +89,7 @@
       * Opal Progress change looks good for most interconnects.
       * TCP performance regression was resolved and merged to master.
       * Going to PR this into v3.1.x
-      * George is unhappy with this
+      * George has some thoughts with this
       * Don't have any non-OS wrappers for TLS
       * Master now checks for Cx11 Can we make it default?
          * Mac Sierra may/maynot even with _Thread_local
@@ -108,7 +106,7 @@
 * Change behavior of opal_check_package
    * Brian will send email to devel
    * Make it more explicit when it finds issues
-   * Issue [Issue4423](https://github.com/open-mpi/ompi/issues/4686) 
+* Issue [Issue4423](https://github.com/open-mpi/ompi/issues/4686) 
 * When your PR has been accepted into a release branch, please go to the issue, and remove the target of the release branch that it was just merged into.  Attempting to automate this in the future.
 
 ## MTT / Jenkins Testing Dev
@@ -123,11 +121,6 @@
 ### Review [Master MTT testing](https://mtt.open-mpi.org/)
 *
 
-# Other Discussion
-## Next Face-to-face
-* Probably looking at March or early April
-   * San Jose or Dallas
-      * Geoff will send out two Doodles for date and time.
 ## Abandoning OpenIB BTL
 * Discuss abandoning openib btl.
    * LNLL - is no longer paying anyone to maintain openib btl.
