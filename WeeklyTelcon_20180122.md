@@ -3,8 +3,6 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-
---- Will fill out as meeting starts
 * Geoff Paulsen
 * Jeff Squyres
 * akvenkatesh
