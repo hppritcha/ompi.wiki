@@ -8,6 +8,7 @@ Weekly Telcons in 2018
 
 Weekly Telcon Meeting Minutes (2018)
 ====================================
+* [[WeeklyTelcon_20180130]]
 * [[WeeklyTelcon_20180122]]
 * [[WeeklyTelcon_20180116]]
 * [[WeeklyTelcon_20180109]]
