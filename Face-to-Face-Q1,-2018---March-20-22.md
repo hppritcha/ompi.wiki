@@ -1,10 +1,9 @@
 # Open MPI Developer's Face-to-Face Meeting
 * Q1, 2018 - March 20-22
 
-# Logistics:
 # Location:
 * In order to co-locate with PMIx meeting and minimize overall travel, we decided on Dallas, 
-* IBM, Dallas
+* IBM, Dallas (IBM in Coppell, TX Room A1010).
   * Some preference for Dallas to piggy-back a PMIx face to face as well.
 
 
