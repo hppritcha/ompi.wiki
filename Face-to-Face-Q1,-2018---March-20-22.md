@@ -15,6 +15,7 @@
 1. Mark Allen (IBM)
 1. George Bosilca (UTK)
 1. Brice Goglin (Inria)
+1. Howard Pritchard (LANL)
 
 # Topics to discuss
 
