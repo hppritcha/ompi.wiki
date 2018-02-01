@@ -16,6 +16,7 @@
 1. Brice Goglin (Inria)
 1. Howard Pritchard (LANL)
 1. Shinji Sumimoto (Fujitsu)
+1. Takahiro Kawashima (Fujitsu)
 
 # Topics to discuss
 
