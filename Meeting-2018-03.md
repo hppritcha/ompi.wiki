@@ -15,6 +15,7 @@
 1. George Bosilca (UTK)
 1. Brice Goglin (Inria)
 1. Howard Pritchard (LANL)
+1. Shinji Sumimoto (Fujitsu)
 
 # Topics to discuss
 
