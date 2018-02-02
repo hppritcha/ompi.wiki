@@ -67,6 +67,7 @@ Add your name below if you plan to attend:
 1. OSHMEM status.
 1. Webpage updates
    * What needs updates, what is good enough, lets take on some of the work.
+1. MTT update - status of the Python based client, server, viewer.
 1. open Issue Round-up
 1. old PR Round-up
 1. Encourage people to use "unset" MCA params (vs. sentinel values).
