@@ -2,7 +2,7 @@
 
 Also piggybacking a PMIx meeting in order to reduce travel for people.
 
-Overall dates: March 20-22, 2018 (**see below)
+Overall dates: March 20-22, 2018 (**see below**)
 
 * Open MPI
     * Tue, Mar 20: 9am-6pm
