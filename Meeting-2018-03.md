@@ -10,6 +10,7 @@ Overall dates: March 20-22, 2018 (**see below**)
     * Thu, Mar 22: 9am-noon
 * PMIx
     * Thu, Mar 22: noon-6pm
+    * Fri, Mar 23: 9am-noon
 * ORTE
     * ...?... (still negotiating)
     * MAY add Monday or Friday for ORTE meeting.
