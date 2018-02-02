@@ -1,5 +1,7 @@
 # Open MPI Developer's Face-to-Face Meeting
 
+Also piggybacking a PMIx meeting in order to reduce travel for people.
+
 * March 20-22, 2018
     * Open MPI: Tue, Mar 20: 9am-6pm
     * Open MPI: Wed, Mar 21: 9am-6pm
@@ -9,7 +11,6 @@
 
 # Location:
 
-* In order to co-locate with a PMIx meeting and minimize overall travel, we decided on Dallas.
 * [[IBM Dallas Innovation Center web site|https://www-304.ibm.com/partnerworld/wps/servlet/ContentHandler/isv_inv_tsp_iic_dallas_overview]]
     * Same facility as previous Open MPI face-to-face IBM/Dallas meetings
     * [Google Maps](https://www.google.com/maps/place/1177+S+Belt+Line+Rd,+Coppell,+TX+75019/@32.9287846,-97.002822,13.42z/data=!4m2!3m1!1s0x864c296f709543e3:0x966c0fc04fc6fb79)
