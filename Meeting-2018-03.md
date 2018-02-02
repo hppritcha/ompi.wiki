@@ -1,11 +1,16 @@
 # Open MPI Developer's Face-to-Face Meeting
-* Q1, 2018 - March 20-22
+
+* March 20-22, 2018
 
 # Location:
-* In order to co-locate with PMIx meeting and minimize overall travel, we decided on Dallas, 
+
+* In order to co-locate with a PMIx meeting and minimize overall travel, we decided on Dallas.
 * IBM, Dallas (IBM in Coppell, TX Room A1010).
   * Some preference for Dallas to piggy-back a PMIx face to face as well.
 
+# Attendees
+
+Add your name below if you plan to attend:
 
 1. Ralph Castain (Intel)
 1. Jeff Squyres (Cisco)
