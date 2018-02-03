@@ -25,6 +25,13 @@ Overall dates: March 20-22, 2018 (**see below**)
         * Room A1010
         * Receptionist should have nametags for everyone.
         * Foreign Nationals welcome.
+* Surrounding Hotels with Shuttle Service (re verified Feb, 2018):
+   * These 3 hotels offer shuttles both to/from IBM site AND the DFW International Airport:
+      * Sheraton Grand Hotel (972-929-8400) (5 mile shuttle) - 4440 West John W Carpenter Freeway, Irving, TX 75063, USA
+      * Holiday Inn Express (972-929-4499) (3 mile shuttle) - 4550 West John W Carpenter Freeway, Irving, TX 75063, USA
+      * Hampton Inn (972-471-5000) (3 mile shuttle) - 1750 TX-121, Grapevine, TX 76051, USA
+   * https://www.mapcustomizer.com/map/IBM%20IIC%20and%20Hotels%20-%20Map2?utm_source=share&utm_medium=email
+   * NOTE: We stopped calling after we found 3 hotels that offered shuttles BOTH to the IBM site, and to the airport.
 
 # Attendees
 
