@@ -58,16 +58,17 @@ Add your name below if you plan to attend:
 1. Improve Jenkins reliability
    * We have regular problems with the Jenkins testers yielding false positives (e.g., full disks). These failures sometimes occur during inconvenient times such as on weekends or USA holidays when people are not available to fix them. This leaves non-USA developers (and others working on their own time) with no recourse.
    * Could/should we provide a bot to repair identifiable problems?
+   * training / documentation could help bring more to help.
    * Other options?
-1. Dealing with long standing Issues
-   * Create a new testcase?
-   * Add a severity tag?  - So many unassigned issues, adding a severity tag for issues community wants help with (even for core developers) would help new developers prioritize where to start.
-     https://help.github.com/articles/helping-new-contributors-find-your-project-with-labels/
 1. Now that PMIx is a stable, standalone project, is it time to talk about separating MCA into a separate library again?  (this is a shade different than making OPAL a standalone library)  Yes, there are many challenges with this.  ...but is it time to figure them out?
 1. OSHMEM status.
 1. Webpage updates
    * What needs updates, what is good enough, lets take on some of the work.
 1. MTT update - status of the Python based client, server, viewer.
+1. Dealing with long standing Issues
+   * Create a new testcase?
+   * Add a severity tag? - So many unassigned issues, adding a severity tag for issues community wants help with (even for core developers) would help new developers prioritize where to start.
+     https://help.github.com/articles/helping-new-contributors-find-your-project-with-labels/
 1. open Issue Round-up
 1. old PR Round-up
 1. Encourage people to use "unset" MCA params (vs. sentinel values).
