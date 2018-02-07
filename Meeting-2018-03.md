@@ -48,6 +48,7 @@ Add your name below if you plan to attend:
 1. Shinji Sumimoto (Fujitsu)
 1. Takahiro Kawashima (Fujitsu)
 1. Matthew Dosanjh (Sandia National Laboratories)
+1. Edgar Gabriel (UH)
 
 # Topics to discuss
 
