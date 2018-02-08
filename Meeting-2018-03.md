@@ -80,4 +80,4 @@ Add your name below if you plan to attend:
 1. open Issue Round-up
 1. old PR Round-up
 1. Encourage people to use "unset" MCA params (vs. sentinel values).
-1. Default binding policy considering https://github.com/open-mpi/ompi/issues/4799.
+1. Default binding policy considering [#4799](https://github.com/open-mpi/ompi/issues/4799).
