@@ -81,3 +81,4 @@ Add your name below if you plan to attend:
 1. old PR Round-up
 1. Encourage people to use "unset" MCA params (vs. sentinel values).
 1. Default binding policy considering [#4799](https://github.com/open-mpi/ompi/issues/4799).
+1. [Backward compatibility concerns](https://www.mail-archive.com/devel@lists.open-mpi.org//msg20496.html)
