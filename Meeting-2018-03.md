@@ -85,3 +85,6 @@ Add your name below if you plan to attend:
 1. MPIR deprecation warning
    * Add to NEWS?
    * Output when attached?
+1. What to do about unsupported platforms (e.g., in the context of POWER 7/BE)
+   * Alastair Mc. made some good points about just letting "unsupported" platforms build and let people know **THIS IS UNSUPPORTED!**: https://github.com/open-mpi/ompi/issues/4349#issuecomment-364382688
+   * E.g., should we re-enable POWER BE under this nomenclature?  We don't *know* that it's broken -- we just know that we disabled it in v2.0.x and v2.1.x... for some reason.
