@@ -22,7 +22,7 @@ To do this search, we need two pieces of information: the current branch name an
 
 # LICENSE file updates
 
-To date, RMs have been making sure that the LICENSE file is up to date.  Does this make sense and what are they doing (the v3.1.x RMs have only been bugging people about updating the LICENSE for their companies).
+To date, RMs have been making sure that the LICENSE file is up to date.  Does this make sense and what are they doing (the v3.1.x RMs have only been bugging people about updating the LICENSE for their companies)?
 
 # Release Building
 
