@@ -49,6 +49,8 @@ Add your name below if you plan to attend:
 1. Takahiro Kawashima (Fujitsu)
 1. Matthew Dosanjh (Sandia National Laboratories)
 1. Edgar Gabriel (UH)
+1. Arm Patinyasakdikul (UTK)
+1. Dong Zhong (UTK)
 
 # Topics to discuss
 
