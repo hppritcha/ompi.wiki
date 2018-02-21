@@ -24,7 +24,10 @@ JEFF SUGGESTED REPLACEMENT PICTURE:
 
 ![](https://github.com/open-mpi/ompi/wiki/ompi-git.png)
 
-To do this search, we need two pieces of information: the current branch name and the previous branch name.  The current branch name should, in theory, be obvious, but in practice can be hard to pin down for a given hash in Git (particularly if we've just created the branch and so HEAD is the same on master and the release branch).  There is no reasonable convention for finding the next previous branch.  So, to avoid any surprises, we propose to add two new fields to the VERSION file: `current_branch` and `previous_branch`.  `current_branch` is the current git branch, which may be set to `master`.  `previous_branch` is the previous branch from master, which tooling should use when the release version on the `current_branch` is still `0`, to trace history back since last release.  When a release branch is created from master, a commit on master should `increase previous_branch` to the recently made release branch and a commit on the release branch should change `current_branch` from `master` to the new branch name.
+To do this search, we need two pieces of information: the current branch name and the previous branch name.  The current branch name should, in theory, be obvious, but in practice can be hard to pin down for a given hash in Git (particularly if we've just created the branch and so HEAD is the same on master and the release branch).  There is no reasonable convention for finding the next previous branch.  So, to avoid any surprises, we propose to add two new fields to the VERSION file: `current_branch` and `previous_branch`.  `current_branch` is the current git branch, which may be set to `master`.  `previous_branch` is the previous branch from master, which tooling should use when the release version on the `current_branch` is still `0`, to trace history back since last release.  When a release branch is created from master:
+
+1. A commit on master should "increase" `previous_branch` to the recently-made release branch, and
+1. A commit on the release branch should change `current_branch` from `master` to the new branch name.
 
 # LICENSE file updates
 
