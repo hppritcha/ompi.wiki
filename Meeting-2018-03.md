@@ -6,14 +6,13 @@ Overall dates: March 20-22, 2018 (**see below**)
 
 * Open MPI
     * Tue, Mar 20: 9am-6pm
-    * Wed, Mar 21: 9am-6pm
+    * Wed, Mar 21: 9am-noon
     * Thu, Mar 22: 9am-noon
 * PMIx
     * Thu, Mar 22: noon-6pm
     * Fri, Mar 23: 9am-noon
 * ORTE
-    * ...?... (still negotiating)
-    * MAY add Monday or Friday for ORTE meeting.
+    * Wed, Mar 21: noon-6pm
 
 # Location:
 
