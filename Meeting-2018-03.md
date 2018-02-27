@@ -91,3 +91,5 @@ Add your name below if you plan to attend:
    * E.g., should we re-enable POWER BE under this nomenclature?  We don't *know* that it's broken -- we just know that we disabled it in v2.0.x and v2.1.x... for some reason.
 1. How do we expose MCA params in component packages such as PMIx?
    * Do we need some kind of "registration" API that ompi_info can call to harvest them?
+1. Ralph will give a presentation about all the new PMIx functionality (E.g., PMIx debuggers, etc.)
+   * From https://github.com/open-mpi/ompi/pull/4854
