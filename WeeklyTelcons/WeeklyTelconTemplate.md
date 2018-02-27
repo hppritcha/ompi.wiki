@@ -9,7 +9,7 @@
 * Brian Barrett
 * George
 * Howard
-* josh Hursey
+* Josh Hursey
 * Josh Ladd
 * Ralph
 * Ryan Grant (SNL)
