@@ -3,6 +3,7 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
+
 * Josh Hursey
 * Edgar Gabriel
 * Ralph
@@ -10,19 +11,6 @@
 * Jeff Squyres
 * Mohan
 * Josh Ladd
-
-
-* David Bernholdt
-* Geoffroy Vallee
-* George
-* Artem
-* Matthew Dosanjh (Sandia)
-* Nathan Hjelm
-* Todd Kordenbrock
-* Thomas Naughton
-* Howard
-* Edgar Gabriel
-* akvenkatesh
 
 ## Agenda/New Business
 
