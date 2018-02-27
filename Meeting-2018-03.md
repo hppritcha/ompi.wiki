@@ -51,6 +51,7 @@ Add your name below if you plan to attend:
 1. Arm Patinyasakdikul (UTK)
 1. Dong Zhong (UTK)
 1. Josh Ladd (Mellanox)
+1. Brian Barrett (AWS)
 
 # Topics to discuss
 
