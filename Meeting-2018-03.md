@@ -97,7 +97,7 @@ Add your name below if you plan to attend:
 1. Ralph will give a presentation about all the new PMIx functionality (E.g., PMIx debuggers, etc.)
    * From https://github.com/open-mpi/ompi/pull/4854
 1. When using multiple MPI_COMM_DUPs simultaneously in multiple threads, we barf.
-   * Is this why we had the old/slow CID allocation algorithm?
    * Can we call opal_progress() inside opal_progress?
-   * https://github.com/open-mpi/ompi/issues/2025
+   * See discussion on https://github.com/open-mpi/ompi/issues/2025, e.g., https://github.com/open-mpi/ompi/issues/2025#issuecomment-368938563.
 1. Envar version of allow-run-as-root for container folks who keep complaining about it?
+   * See https://github.com/open-mpi/ompi/issues/4451
