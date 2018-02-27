@@ -100,4 +100,4 @@ Add your name below if you plan to attend:
    * Is this why we had the old/slow CID allocation algorithm?
    * Can we call opal_progress() inside opal_progress?
    * https://github.com/open-mpi/ompi/issues/2025
-1. 
+1. Envar version of allow-run-as-root for container folks who keep complaining about it?
