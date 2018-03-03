@@ -101,3 +101,5 @@ Add your name below if you plan to attend:
    * See discussion on https://github.com/open-mpi/ompi/issues/2025, e.g., https://github.com/open-mpi/ompi/issues/2025#issuecomment-368938563.
 1. Envar version of allow-run-as-root for container folks who keep complaining about it?
    * See https://github.com/open-mpi/ompi/issues/4451
+1. MPI_Init Connectivity Map (IBM)
+   * See https://github.com/open-mpi/ompi/issues/30
