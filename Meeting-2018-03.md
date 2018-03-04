@@ -103,3 +103,4 @@ Add your name below if you plan to attend:
    * See https://github.com/open-mpi/ompi/issues/4451
 1. MPI_Init Connectivity Map (IBM)
    * See https://github.com/open-mpi/ompi/issues/30
+1. If desirable, Ralph can do whiteboard presentation on new PMIx fabric support features
