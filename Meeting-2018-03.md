@@ -96,6 +96,7 @@ Add your name below if you plan to attend:
    * Do we need some kind of "registration" API that ompi_info can call to harvest them?
 1. Ralph will give a presentation about all the new PMIx functionality (E.g., PMIx debuggers, etc.)
    * From https://github.com/open-mpi/ompi/pull/4854
+   * new PMIx fabric support features
 1. When using multiple MPI_COMM_DUPs simultaneously in multiple threads, we barf.
    * Can we call opal_progress() inside opal_progress?
    * See discussion on https://github.com/open-mpi/ompi/issues/2025, e.g., https://github.com/open-mpi/ompi/issues/2025#issuecomment-368938563.
@@ -103,4 +104,3 @@ Add your name below if you plan to attend:
    * See https://github.com/open-mpi/ompi/issues/4451
 1. MPI_Init Connectivity Map (IBM)
    * See https://github.com/open-mpi/ompi/issues/30
-1. If desirable, Ralph can do whiteboard presentation on new PMIx fabric support features
