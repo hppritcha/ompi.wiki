@@ -52,6 +52,7 @@ Add your name below if you plan to attend:
 1. Dong Zhong (UTK)
 1. Josh Ladd (Mellanox)
 1. Brian Barrett (AWS)
+1. Geoffroy Vallee (ORNL)
 
 # Topics to discuss
 
