@@ -72,6 +72,9 @@ Add your name below if you plan to attend:
    * Could/should we provide a bot to repair identifiable problems?
    * training / documentation could help bring more to help.
    * Other options?
+1. More Jenkins testing:
+   * Absoft running in EC2
+   * ??NAG running in EC2??
 1. Now that PMIx is a stable, standalone project, is it time to talk about separating MCA into a separate library again?  (this is a shade different than making OPAL a standalone library)  Yes, there are many challenges with this.  ...but is it time to figure them out?
 1. OSHMEM status.
 1. Webpage updates
@@ -105,3 +108,5 @@ Add your name below if you plan to attend:
    * See https://github.com/open-mpi/ompi/issues/4451
 1. MPI_Init Connectivity Map (IBM)
    * See https://github.com/open-mpi/ompi/issues/30
+1. Software-based performance counters (touches a lot of code)
+   * https://github.com/open-mpi/ompi/pull/4885
