@@ -110,3 +110,7 @@ Add your name below if you plan to attend:
    * See https://github.com/open-mpi/ompi/issues/30
 1. Software-based performance counters (touches a lot of code)
    * https://github.com/open-mpi/ompi/pull/4885
+1. Fujitsu's status
+   * Persistent collective operations
+   * MTT run on SPARC
+   * Other development status
