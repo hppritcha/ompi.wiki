@@ -114,3 +114,8 @@ Add your name below if you plan to attend:
    * Persistent collective operations
    * MTT run on SPARC
    * Other development status
+1. HWLOC
+   * inventory collection - get GIDs etc?
+   * upgrade to v2.0 planning
+   * maintain internal?
+1. libevent replacement
