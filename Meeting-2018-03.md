@@ -80,6 +80,7 @@ Add your name below if you plan to attend:
 1. Webpage updates
    * What needs updates, what is good enough, lets take on some of the work.
 1. MTT update - status of the Python based client, server, viewer.
+   * Walkthrough of how to move from the Perl to Python client for Open MPI testing. (Howard?)
 1. Dealing with long standing Issues
    * Create a new testcase?
    * Add a severity tag? - So many unassigned issues, adding a severity tag for issues community wants help with (even for core developers) would help new developers prioritize where to start.
