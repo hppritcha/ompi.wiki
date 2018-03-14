@@ -119,3 +119,6 @@ Add your name below if you plan to attend:
    * upgrade to v2.0 planning
    * maintain internal?
 1. libevent replacement
+1. Spark-MPI-TensorFlow
+   * Ralph will provide presentation describing what has been done, if interest
+   * Initiate discussion on possible MPI Sessions role
