@@ -54,6 +54,10 @@ Add your name below if you plan to attend:
 1. Brian Barrett (AWS)
 1. Geoffroy Vallee (ORNL)
 
+# Remote attendance
+
+Webex for joining remotely will be posted on the day of the meetings.
+
 # Topics to discuss
 
 1. https://www.open-mpi.org/papers/ page:
