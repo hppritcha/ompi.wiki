@@ -125,6 +125,11 @@ Webex for joining remotely will be posted on the day of the meetings.
    * upgrade to v2.0 planning
    * maintain internal?
 1. libevent replacement
+   * remove embedded?
+1. PMIx integration
+   * remove embedded?
+   * forward-version compatibility in components to support packagers
+       * https://github.com/open-mpi/ompi/issues/4072#issuecomment-373746869
 1. Spark-MPI-TensorFlow
    * Ralph will provide presentation describing what has been done, if interest
    * Initiate discussion on possible MPI Sessions role
