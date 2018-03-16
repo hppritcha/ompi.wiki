@@ -114,7 +114,7 @@ Webex for joining remotely will be posted on the day of the meetings.
    * See https://github.com/open-mpi/ompi/issues/4451
 1. MPI_Init Connectivity Map (IBM)
    * See https://github.com/open-mpi/ompi/issues/30
-1. Software-based performance counters (touches a lot of code)
+1. Software-based performance counters (touches a lot of code) (not Tuesday if possible)
    * https://github.com/open-mpi/ompi/pull/4885
 1. Fujitsu's status
    * Persistent collective operations
@@ -130,7 +130,7 @@ Webex for joining remotely will be posted on the day of the meetings.
    * remove embedded?
    * forward-version compatibility in components to support packagers
        * https://github.com/open-mpi/ompi/issues/4072#issuecomment-373746869
-1. Spark-MPI-TensorFlow
+1. Spark-MPI-TensorFlow (not Tuesday if possible)
    * Ralph will provide presentation describing what has been done, if interest
    * Initiate discussion on possible MPI Sessions role
 1. One sided / osc_rdma updates
