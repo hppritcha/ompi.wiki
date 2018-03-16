@@ -137,7 +137,7 @@ Webex for joining remotely will be posted on the day of the meetings.
    * https://github.com/open-mpi/ompi/pull/4918
    * https://github.com/open-mpi/ompi/pull/4919
    * Nathan will unexpectedly *not* be at the meeting.  He requests a 30 minute heads-up before we discuss this so that he can join remotely.
-1. Endpoint management (Jeff, Howard)
+1. Endpoint management (Ralph, Jeff, Howard)
    * How to handle multiple libraries/plugins creating libfabric endpoints when "instant on" provides single endpoint?
    * Can we define a single rendezvous connection point for each proc, and then exchange endpoint-specific info via that?
    * Does that require an endpoint manager plugin for OFI?
