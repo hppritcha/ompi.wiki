@@ -130,6 +130,11 @@ Webex for joining remotely will be posted on the day of the meetings.
    * remove embedded?
    * forward-version compatibility in components to support packagers
        * https://github.com/open-mpi/ompi/issues/4072#issuecomment-373746869
+       * Steps reqd:
+          * Consolidate to one external component
+          * Remove check for version in external component's configure.m4
+          * Use #if to exclude APIs that are not supported by given PMIx version
+          * Further use #if to handle API break in v1.1 series, if desired
 1. Spark-MPI-TensorFlow (not Tuesday if possible)
    * Ralph will provide presentation describing what has been done, if interest
    * Initiate discussion on possible MPI Sessions role
