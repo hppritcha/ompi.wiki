@@ -67,7 +67,9 @@ Webex for joining remotely will be posted on the day of the meetings.
      * Keep the actual pages of all those papers, just in case there are links to them elsewhere
      * Only list BOF slides / OMPI-project-specific pages
    * ...other suggestions?
-1. Memkind mpool component needs a maintainer - the APIs being called in it have been deprecated.  LANL will maintain this.  Howard's currently working on a simplified variant.  
+1. Memkind mpool component needs a maintainer - the APIs being called in it have been deprecated.  
+   * LANL will maintain this.  Howard's currently working on a simplified variant.  
+   * Is it really deprecated?  There's a Jan 2018 release listed in http://memkind.github.io/memkind/
 1. Deeper utilization of PMIx  
    Our integration strategy for PMIx so far has been just replacement - i.e., we made no code path or logic changes, but simply replaced RTE-related calls with their PMIx equivalent. Perhaps it is time to step back and take a fresh look at how we can exploit PMIx. For example, we engage in potentially multiple negotiating steps to determine a new communicator ID to ensure it is globally unique - could we instead utilize the PMIx_Connect function (which returns a globally unique nspace identifier)?   
    See https://github.com/open-mpi/ompi/issues/4542 for some initial thoughts.
