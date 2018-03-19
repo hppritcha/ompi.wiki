@@ -136,6 +136,7 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * See https://github.com/open-mpi/ompi/issues/30
 1. Software-based performance counters (touches a lot of code) (not Tuesday if possible)
    * https://github.com/open-mpi/ompi/pull/4885
+   * IBM: What's the compiler segv?
 1. Fujitsu's status
    * Persistent collective operations
    * MTT run on SPARC
