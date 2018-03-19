@@ -60,6 +60,29 @@ Webex for joining remotely will be posted on the day of the meetings.
 
 # Topics to discuss
 
+## PMIx things
+
+1. Deeper utilization of PMIx  
+   Our integration strategy for PMIx so far has been just replacement - i.e., we made no code path or logic changes, but simply replaced RTE-related calls with their PMIx equivalent. Perhaps it is time to step back and take a fresh look at how we can exploit PMIx. For example, we engage in potentially multiple negotiating steps to determine a new communicator ID to ensure it is globally unique - could we instead utilize the PMIx_Connect function (which returns a globally unique nspace identifier)?   
+   See https://github.com/open-mpi/ompi/issues/4542 for some initial thoughts.
+1. Now that PMIx is a stable, standalone project, is it time to talk about separating MCA into a separate library again?  (this is a shade different than making OPAL a standalone library)  Yes, there are many challenges with this.  ...but is it time to figure them out?
+1. [Backward compatibility concerns](https://www.mail-archive.com/devel@lists.open-mpi.org//msg20496.html)
+   * Need to start testing cross-version support in both PMIx and OMPI
+1. Ralph will give a presentation about all the new PMIx functionality (E.g., PMIx debuggers, etc.)
+   * From https://github.com/open-mpi/ompi/pull/4854
+   * new PMIx fabric support features
+1. PMIx integration
+   * remove embedded?
+   * forward-version compatibility in components to support packagers
+       * https://github.com/open-mpi/ompi/issues/4072#issuecomment-373746869
+       * Steps reqd:
+          * Consolidate to one external component
+          * Remove check for version in external component's configure.m4
+          * Use #if to exclude APIs that are not supported by given PMIx version
+          * Further use #if to handle API break in v1.1 series, if desired
+
+## Everything else
+
 1. https://www.open-mpi.org/papers/ page:
    * Listing of academic papers gets sparse after 2007.
    * One possibility:
@@ -70,9 +93,6 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. Memkind mpool component needs a maintainer - the APIs being called in it have been deprecated.  
    * LANL will maintain this.  Howard's currently working on a simplified variant.  
    * Is it really deprecated?  There's a Jan 2018 release listed in http://memkind.github.io/memkind/
-1. Deeper utilization of PMIx  
-   Our integration strategy for PMIx so far has been just replacement - i.e., we made no code path or logic changes, but simply replaced RTE-related calls with their PMIx equivalent. Perhaps it is time to step back and take a fresh look at how we can exploit PMIx. For example, we engage in potentially multiple negotiating steps to determine a new communicator ID to ensure it is globally unique - could we instead utilize the PMIx_Connect function (which returns a globally unique nspace identifier)?   
-   See https://github.com/open-mpi/ompi/issues/4542 for some initial thoughts.
 1. Improve Jenkins reliability
    * We have regular problems with the Jenkins testers yielding false positives (e.g., full disks). These failures sometimes occur during inconvenient times such as on weekends or USA holidays when people are not available to fix them. This leaves non-USA developers (and others working on their own time) with no recourse.
    * Could/should we provide a bot to repair identifiable problems?
@@ -83,7 +103,6 @@ Webex for joining remotely will be posted on the day of the meetings.
        * Have license -- will install when possible.
    * ??NAG running in EC2??
        * No reply since March 5; NAG probably not interested.
-1. Now that PMIx is a stable, standalone project, is it time to talk about separating MCA into a separate library again?  (this is a shade different than making OPAL a standalone library)  Yes, there are many challenges with this.  ...but is it time to figure them out?
 1. OSHMEM status.
 1. Webpage updates
    * What needs updates, what is good enough, lets take on some of the work.
@@ -97,8 +116,6 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. old PR Round-up
 1. Encourage people to use "unset" MCA params (vs. sentinel values).
 1. Default binding policy considering [#4799](https://github.com/open-mpi/ompi/issues/4799).
-1. [Backward compatibility concerns](https://www.mail-archive.com/devel@lists.open-mpi.org//msg20496.html)
-   * Need to start testing cross-version support in both PMIx and OMPI
 1. MPIR deprecation warning
    * Add to NEWS?
    * Output when attached?
@@ -108,9 +125,6 @@ Webex for joining remotely will be posted on the day of the meetings.
    * E.g., should we re-enable POWER BE under this nomenclature?  We don't *know* that it's broken -- we just know that we disabled it in v2.0.x and v2.1.x... for some reason.
 1. How do we expose MCA params in component packages such as PMIx?
    * Do we need some kind of "registration" API that ompi_info can call to harvest them?
-1. Ralph will give a presentation about all the new PMIx functionality (E.g., PMIx debuggers, etc.)
-   * From https://github.com/open-mpi/ompi/pull/4854
-   * new PMIx fabric support features
 1. When using multiple MPI_COMM_DUPs simultaneously in multiple threads, we barf.
    * Can we call opal_progress() inside opal_progress?
    * See discussion on https://github.com/open-mpi/ompi/issues/2025, e.g., https://github.com/open-mpi/ompi/issues/2025#issuecomment-368938563.
@@ -130,15 +144,6 @@ Webex for joining remotely will be posted on the day of the meetings.
    * maintain internal?
 1. libevent replacement
    * remove embedded?
-1. PMIx integration
-   * remove embedded?
-   * forward-version compatibility in components to support packagers
-       * https://github.com/open-mpi/ompi/issues/4072#issuecomment-373746869
-       * Steps reqd:
-          * Consolidate to one external component
-          * Remove check for version in external component's configure.m4
-          * Use #if to exclude APIs that are not supported by given PMIx version
-          * Further use #if to handle API break in v1.1 series, if desired
 1. Spark-MPI-TensorFlow (not Tuesday if possible)
    * Ralph will provide presentation describing what has been done, if interest
    * Initiate discussion on possible MPI Sessions role
