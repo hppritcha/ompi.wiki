@@ -91,11 +91,6 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * Could/should we provide a bot to repair identifiable problems?
    * training / documentation could help bring more to help.
    * Other options?
-1. More Jenkins testing:
-   * Absoft running in EC2
-       * Have license -- will install when possible.
-   * ??NAG running in EC2??
-       * No reply since March 5; NAG probably not interested.
 1. OSHMEM status.
    * Cost / benefit analysis of both sides: keeping OSHMEM in Open MPI distribution vs. separating it out to its own project.
 1. Webpage updates
@@ -168,3 +163,8 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * https://github.com/open-mpi/ompi/pull/4918
    * https://github.com/open-mpi/ompi/pull/4919
    * Nathan will unexpectedly *not* be at the meeting.  He requests a 30 minute heads-up before we discuss this so that he can join remotely.
+1. More Jenkins testing:
+   * Absoft running in EC2
+       * Have license -- will install when possible.
+   * ??NAG running in EC2??
+       * No reply since March 5; NAG probably not interested.
