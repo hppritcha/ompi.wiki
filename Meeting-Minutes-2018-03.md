@@ -70,18 +70,45 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 
 ## Everything else
 
-1. Trivial: add github contributor guidelines
+1. github contributor guidelines - Contribution Guidelines.  If anyone cares, comment.
    * https://github.com/open-mpi/ompi/pull/4931
-1. https://www.open-mpi.org/papers/ page:
-   * Listing of academic papers gets sparse after 2007.
-   * One possibility:
-     * Remove listing of all academic papers from the main page (except the one seminal paper that we ask everyone to cite)
-     * Keep the actual pages of all those papers, just in case there are links to them elsewhere
-     * Only list BOF slides / OMPI-project-specific pages
-   * ...other suggestions?
+   * Action: please review and comment.
 1. Memkind mpool component needs a maintainer - the APIs being called in it have been deprecated.  
    * LANL will maintain this.  Howard's currently working on a simplified variant.  
    * Is it really deprecated?  There's a Jan 2018 release listed in http://memkind.github.io/memkind/
+   * Not correct, what changed is in memkind was using a partition thing, and instead we need to work with kind API.
+      * This made memkind deprecated.  The idea of using something that was depricated isn't smart. 
+   * Action: Need to move away from deprecated API usage.
+   * Howard agreed to maintain memkind.
+1. https://www.open-mpi.org/papers/ page:
+   * Listing of academic papers gets sparse after 2007.
+     * Agreed to Keep the actual pages of all those papers, just in case there are links to them elsewhere
+     * Only list BOF slides / OMPI-project-specific pages
+   * project specific pages.
+   * ACTION rename papers to presentations
+   * Some of these can not be blind, such as 
+   * Jeff will take action
+1. One sided / osc_rdma updates
+   * https://github.com/open-mpi/ompi/pull/4918 
+      * already updated and in master.  Dealing with some issues with OSC + MT.
+      * Large accumulates were having problems.  Sometimes single threaded would get hit also.
+      * IBM OSC + MT now runs clean 
+      * Large patch, release managers needs to see if they're okay with that.
+      * Severaly tested over last 3 months.
+      * Nathan should file PRs to v3.1.x and v3.0.x  - Similar enough to master, should apply cleanly.
+   * https://github.com/open-mpi/ompi/pull/4919 - BTL_UCT
+      * UCX + OSC - UCX (used UCT which is UCX lower level BTL like) (UCP is higher level) 
+      * Problem, to get good performance, have to create multiple low level UCT compoents, but those get bound to resources.
+      * When One sided operations come in, it will farm those out.
+      * binds threads to devices using C11.
+      * This is a new BTL, ONLY for OSC - if BTL_Send is not set, it totally ignores it for 2sided.
+      * LLNL will be owner of this OSC BTL - Want to check with Mellanox.
+      * Mellanox would like to see multithreading benchmark to further optimize UCX further.
+      * Arm (UTK) - Should get built in automatically, but didn't see it in ompi_info.
+      * Is it better to have seperate 1sided and 2sided BTLs?   Better to keep them together.
+
+   * Nathan will unexpectedly *not* be at the meeting.  He requests a 30 minute heads-up before we discuss this so that he can join remotely.
+
 1. Improve Jenkins reliability
    * We have regular problems with the Jenkins testers yielding false positives (e.g., full disks). These failures sometimes occur during inconvenient times such as on weekends or USA holidays when people are not available to fix them. This leaves non-USA developers (and others working on their own time) with no recourse.
    * Could/should we provide a bot to repair identifiable problems?
@@ -137,10 +164,6 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 1. Spark-MPI-TensorFlow (not Tuesday if possible)
    * Ralph will provide presentation describing what has been done, if interest
    * Initiate discussion on possible MPI Sessions role
-1. One sided / osc_rdma updates
-   * https://github.com/open-mpi/ompi/pull/4918
-   * https://github.com/open-mpi/ompi/pull/4919
-   * Nathan will unexpectedly *not* be at the meeting.  He requests a 30 minute heads-up before we discuss this so that he can join remotely.
 1. Endpoint management (Ralph, Jeff, Howard)
    * How to handle multiple libraries/plugins creating libfabric endpoints when "instant on" provides single endpoint?
    * Can we define a single rendezvous connection point for each proc, and then exchange endpoint-specific info via that?
