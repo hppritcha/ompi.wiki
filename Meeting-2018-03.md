@@ -75,15 +75,6 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. Ralph will give a presentation about all the new PMIx functionality (E.g., PMIx debuggers, etc.)
    * From https://github.com/open-mpi/ompi/pull/4854
    * new PMIx fabric support features
-1. PMIx integration
-   * remove embedded?
-   * forward-version compatibility in components to support packagers
-       * https://github.com/open-mpi/ompi/issues/4072#issuecomment-373746869
-       * Steps reqd:
-          * Consolidate to one external component
-          * Remove check for version in external component's configure.m4
-          * Use #if to exclude APIs that are not supported by given PMIx version
-          * Further use #if to handle API break in v1.1 series, if desired
 
 ## Everything else
 
@@ -169,3 +160,11 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. Software-based performance counters (touches a lot of code) (not Tuesday if possible)
    * https://github.com/open-mpi/ompi/pull/4885
    * IBM: What's the compiler segv?
+1. PMIx integration
+   * leave the embedded version and the version-specific external components
+   * two options for build
+      * build all external components against a single external libpmix, with each component configure checking for minimal level
+      * build each external component against an external libpmix of corresponding version
+   * each component runtime checks for version
+      * prioritize components so that component for highest supported version gets selected
+      * if internal matches best external, take external
