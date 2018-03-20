@@ -93,7 +93,6 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. open Issue Round-up
 1. old PR Round-up
 1. Encourage people to use "unset" MCA params (vs. sentinel values).
-1. Default binding policy considering [#4799](https://github.com/open-mpi/ompi/issues/4799).
 1. How do we expose MCA params in component packages such as PMIx?
    * Do we need some kind of "registration" API that ompi_info can call to harvest them?
 1. When using multiple MPI_COMM_DUPs simultaneously in multiple threads, we barf.
@@ -172,3 +171,5 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. Envar version of allow-run-as-root for container folks who keep complaining about it?
    * See https://github.com/open-mpi/ompi/issues/4451
    * NO - please run as non-root
+1. Default binding policy considering [#4799](https://github.com/open-mpi/ompi/issues/4799).
+   * Answered on ticket and closed - concluded that current default bindings are the correct ones for OMPI
