@@ -50,9 +50,10 @@ Add your name below if you plan to attend:
 1. Edgar Gabriel (UH)
 1. Arm Patinyasakdikul (UTK)
 1. Dong Zhong (UTK)
-1. Josh Ladd (Mellanox)
+1. Josh Ladd (Mellanox) [Phone]
 1. Brian Barrett (AWS)
 1. Geoffroy Vallee (ORNL)
+1. Xin Zhao (Mellanox)
 
 # Remote attendance
 
