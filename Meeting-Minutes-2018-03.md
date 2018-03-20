@@ -109,14 +109,15 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
       * Arm (UTK) - Should get built in automatically, but didn't see it in ompi_info.
       * Is it better to have seperate 1sided and 2sided BTLs?   Better to keep them together.
 1. When should we branch v4.0?
-   * Better Multithreading (UTK) - what's the scope?
+   * New Features coming in for v4.0:
+      1. Better Multithreading (UTK) - what's the scope?
       1. In OB1 PML, normal OMP parallel Sections.  Improved for injection and extraction rates.
       1. Implications for other PMLs.  Very OB1 specific.  Maybe a little bit in progress.
-      1. Not doing thread binding.
       1. still working on (Half ready)
+      1. PMIx debugger-support (PMIx v3.0 this summer?)
    * ULFM (UTK) own new MPIX functions.  Most is in MPIX, but some in PML.
    * George has test suite they could add to MTT.
-   * reday now, no PR yet.
+   * ready now, but no PR yet.
    * SPC - Software Performance Counters (looks good)
    * Where are we on next MPI Forum?
       1. Some hope for an MPI v3.2  Don't wait for this.
@@ -125,7 +126,9 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * -prot and -entry (maybe?)
    * OSHMEM 1.4 - Mellanox
    * Discussing mid-july branch
-* Push the branch date BACK so that once we branch, NO more features.
+   * Push the branch date BACK so that once we branch, NO more features.
+   * Nice to have firm branch date so feature writers can plan.
+
 
 1. Improve Jenkins reliability
    * We have regular problems with the Jenkins testers yielding false positives (e.g., full disks). These failures sometimes occur during inconvenient times such as on weekends or USA holidays when people are not available to fix them. This leaves non-USA developers (and others working on their own time) with no recourse.
