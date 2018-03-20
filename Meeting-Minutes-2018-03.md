@@ -67,6 +67,8 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
           * Remove check for version in external component's configure.m4
           * Use #if to exclude APIs that are not supported by given PMIx version
           * Further use #if to handle API break in v1.1 series, if desired
+       * May need a static framework / libtool magic to prevent orte linking directly to extrnal PMIx.
+       * very late in v2.x lifecycle.
 
 ## Everything else
 
@@ -106,8 +108,24 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
       * Mellanox would like to see multithreading benchmark to further optimize UCX further.
       * Arm (UTK) - Should get built in automatically, but didn't see it in ompi_info.
       * Is it better to have seperate 1sided and 2sided BTLs?   Better to keep them together.
-
-   * Nathan will unexpectedly *not* be at the meeting.  He requests a 30 minute heads-up before we discuss this so that he can join remotely.
+1. When should we branch v4.0?
+   * Better Multithreading (UTK) - what's the scope?
+      1. In OB1 PML, normal OMP parallel Sections.  Improved for injection and extraction rates.
+      1. Implications for other PMLs.  Very OB1 specific.  Maybe a little bit in progress.
+      1. Not doing thread binding.
+      1. still working on (Half ready)
+   * ULFM (UTK) own new MPIX functions.  Most is in MPIX, but some in PML.
+   * George has test suite they could add to MTT.
+   * reday now, no PR yet.
+   * SPC - Software Performance Counters (looks good)
+   * Where are we on next MPI Forum?
+      1. Some hope for an MPI v3.2  Don't wait for this.
+   * Understand PMIx implications before branch for v4.0
+   * Decide if we're going to continue to embed hwloc and libevent?
+   * -prot and -entry (maybe?)
+   * OSHMEM 1.4 - Mellanox
+   * Discussing mid-july branch
+* Push the branch date BACK so that once we branch, NO more features.
 
 1. Improve Jenkins reliability
    * We have regular problems with the Jenkins testers yielding false positives (e.g., full disks). These failures sometimes occur during inconvenient times such as on weekends or USA holidays when people are not available to fix them. This leaves non-USA developers (and others working on their own time) with no recourse.
@@ -120,6 +138,30 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * ??NAG running in EC2??
        * No reply since March 5; NAG probably not interested.
 1. OSHMEM status.
+   * If there are major rev in one OSHMEM API or MPI API.  Problem we're fighting with.is confusing users about major revs that are only major for one API and not the other.
+   * Does OSHMEM still need to be piggybacking on Open MPI?
+   * There are libraries that run OSHMEM and other libraries that run on top of MPI, and both are used in the same application.
+   * We as a community has decided that we have that (but only have that for UCX).
+   * Challange is that users are conservative, and don't want to upgrate to next major release.
+   * We could choose to NOT drive the Open MPI version number based on OSHMEM, only base it on MPI version number.
+   * You can mix OSHMEM and MPI and have totally different implementation.
+   * If you don't share the same opal it won't work.
+   * These would both depend on opal.
+   * Can easly rename symbols with one line change in configure.ac
+   * Has alwasy been weird that Open MPI contains OSHMEM.
+   * Because of OSHMEM we get installed onto machines 
+   * Frustrating for release managers to manage the OSHMEM stuff, especially when we are Open MPI.
+   * Various community members 
+   * What's common:
+      * Orte and direct launch (ess)
+      * OPAL
+      * PMIx has MPI-RTE to replace ess (better for OSHMEM).
+      * Ah... A lot of Fortran stuff, OMPI datatypes, a lot of MPI stuff.
+   * Ralph's proposing an easy way to do this would be to have OSHMEM be a fork of Open MPI that has OSHMEM  and then have OSHMEM fork can pull when they're ready.
+   * Lets make a cost/benifit analysis.
+   * Like to see this move forward.  Tomorrow March 21st Morning we'll talk tomorrow morning.
+   * One idea would be to put a deadline of July (v4.0 branch) to conclude, if we don't conclude this by then we could remove OSHMEM from Open MPI.   Decided to NOT yet do this, but just discuss further tomorrow when josh Ladd is online.
+
 1. Webpage updates
    * What needs updates, what is good enough, lets take on some of the work.
 1. MTT update - status of the Python based client, server, viewer.
