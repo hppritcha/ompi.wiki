@@ -104,13 +104,6 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. old PR Round-up
 1. Encourage people to use "unset" MCA params (vs. sentinel values).
 1. Default binding policy considering [#4799](https://github.com/open-mpi/ompi/issues/4799).
-1. MPIR deprecation warning
-   * Add to NEWS?
-   * Output when attached?
-   * Replaced 
-1. What to do about unsupported platforms (e.g., in the context of POWER 7/BE)
-   * Alastair Mc. made some good points about just letting "unsupported" platforms build and let people know **THIS IS UNSUPPORTED!**: https://github.com/open-mpi/ompi/issues/4349#issuecomment-364382688
-   * E.g., should we re-enable POWER BE under this nomenclature?  We don't *know* that it's broken -- we just know that we disabled it in v2.0.x and v2.1.x... for some reason.
 1. How do we expose MCA params in component packages such as PMIx?
    * Do we need some kind of "registration" API that ompi_info can call to harvest them?
 1. When using multiple MPI_COMM_DUPs simultaneously in multiple threads, we barf.
@@ -169,3 +162,10 @@ Webex for joining remotely will be posted on the day of the meetings.
        * No reply since March 5; NAG probably not interested.
 1. Webpage updates
    * What needs updates, what is good enough, lets take on some of the work.
+1. MPIR deprecation warning
+   * Add to NEWS?
+   * Output when attached?
+   * Replaced 
+1. What to do about unsupported platforms (e.g., in the context of POWER 7/BE)
+   * Alastair Mc. made some good points about just letting "unsupported" platforms build and let people know **THIS IS UNSUPPORTED!**: https://github.com/open-mpi/ompi/issues/4349#issuecomment-364382688
+   * E.g., should we re-enable POWER BE under this nomenclature?  We don't *know* that it's broken -- we just know that we disabled it in v2.0.x and v2.1.x... for some reason.
