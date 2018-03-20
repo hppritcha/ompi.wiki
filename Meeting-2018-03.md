@@ -69,7 +69,6 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. Deeper utilization of PMIx  
    Our integration strategy for PMIx so far has been just replacement - i.e., we made no code path or logic changes, but simply replaced RTE-related calls with their PMIx equivalent. Perhaps it is time to step back and take a fresh look at how we can exploit PMIx. For example, we engage in potentially multiple negotiating steps to determine a new communicator ID to ensure it is globally unique - could we instead utilize the PMIx_Connect function (which returns a globally unique nspace identifier)?   
    See https://github.com/open-mpi/ompi/issues/4542 for some initial thoughts.
-1. Now that PMIx is a stable, standalone project, is it time to talk about separating MCA into a separate library again?  (this is a shade different than making OPAL a standalone library)  Yes, there are many challenges with this.  ...but is it time to figure them out?
 1. [Backward compatibility concerns](https://www.mail-archive.com/devel@lists.open-mpi.org//msg20496.html)
    * Need to start testing cross-version support in both PMIx and OMPI
 1. Ralph will give a presentation about all the new PMIx functionality (E.g., PMIx debuggers, etc.)
@@ -168,3 +167,6 @@ Webex for joining remotely will be posted on the day of the meetings.
    * each component runtime checks for version
       * prioritize components so that component for highest supported version gets selected
       * if internal matches best external, take external
+1. Now that PMIx is a stable, standalone project, is it time to talk about separating MCA into a separate library again?  (this is a shade different than making OPAL a standalone library)  Yes, there are many challenges with this.  ...but is it time to figure them out?
+   * The MCA base code is tightly coupled to the rest of OPAL - it uses lists, atomics, etc.
+   * PMIx cannot link against OPAL for political reasons, so this is a non-starter
