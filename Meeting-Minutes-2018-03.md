@@ -72,6 +72,20 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 
 ## Everything else
 
+1. HWLOC
+   * inventory collection - get GIDs etc?
+   * upgrade to v2.0 planning
+      * Probably need to skip hwloc v2.0 support until Open MPI v4.0
+      * Dont want to change default from internal to external for v3.1.x or change internal component, but would be open to a new external hwloc component that supports the v2.0.x hwloc.
+   * ACTION:
+      * Ralph and Brice will meet to discuss issues of getting v3.1.x and master to work with hwloc external. 
+      * Jeff will add configury for v2.x to disable hwloc v2.0.0 and Brice will do configury to prevent v3.0.x from working with hwloc v2.0.x
+      * IBM and Intel interested in testing hwloc v2.0.x with open mpi v3.1.x and v4.0
+   * ACTION:  For components that have internal components (hwloc, libevent, etc)... 
+      * If search and FIND an external component, we will compare versions with the internal.
+      * If the external that was found (again without --with-foo specified) was OLDER than the
+        internal, we'll die in configure with a message saying they should specify if they want that older external or the internal explicitly.
+   * ACTION: Ralph and Brice will talk to get Open MPI master (pre v4.0) to work with hwloc v2.0.x
 1. github contributor guidelines - Contribution Guidelines.  If anyone cares, comment.
    * https://github.com/open-mpi/ompi/pull/4931
    * Action: please review and comment.
@@ -115,6 +129,8 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
       1. Implications for other PMLs.  Very OB1 specific.  Maybe a little bit in progress.
       1. still working on (Half ready)
       1. PMIx debugger-support (PMIx v3.0 this summer?)
+      1. hwloc v2.0.x
+          * We need a small amount of configure work in v3.x to print that Open MPI v3.x and earlier won't work with hwloc v2.0.x and newer.
    * ULFM (UTK) own new MPIX functions.  Most is in MPIX, but some in PML.
    * George has test suite they could add to MTT.
    * ready now, but no PR yet.
@@ -164,9 +180,26 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * Lets make a cost/benifit analysis.
    * Like to see this move forward.  Tomorrow March 21st Morning we'll talk tomorrow morning.
    * One idea would be to put a deadline of July (v4.0 branch) to conclude, if we don't conclude this by then we could remove OSHMEM from Open MPI.   Decided to NOT yet do this, but just discuss further tomorrow when josh Ladd is online.
-
 1. Webpage updates
-   * What needs updates, what is good enough, lets take on some of the work.
+   * Jeff will work on ompi-www Issue 28 and 35.
+   * What needs updates on the FAQ?  Home grown HTML.  It'd be nice if the FAQ engine did something better.  Replacing it with better FAQ system.  A better system to "show me the FAQ for version X.Y" would be awesome.
+   * Geoff Paulsen signs up to create issue describing what's out of date, etc.
+1. What to do about unsupported platforms (e.g., in the context of POWER 7/BE)
+   * Alastair Mc. made some good points about just letting "unsupported" platforms build and let people know **THIS IS UNSUPPORTED!**: https://github.com/open-mpi/ompi/issues/4349
+   * E.g., should we re-enable POWER BE under this nomenclature?  We don't *know* that it's broken -- we just know that we disabled it in v2.0.x and v2.1.x... for some reason.
+   * We are STRONG about not wanting silent data corruption, and issues with atomics can lend toward silent data corruption.
+   * We did a bad job of commit message saying why we disabled a platform.
+   * We didn't communicate to users and maintainers well.  We need to do better job talking to maintainers.
+   * We'll create a new communication channel to allow for some discussion about changing the packaging
+      * possibly disabling platform, imbedding libraries, switching to external packaging by default.
+      * encourage redistributors to subscribe and comment.
+   * Second part of the question:
+      * Can you NOT disable, Unsupported platforms.
+      * We list the platforms we test, and say support.
+      * Brian will add to issue something to the NEWS
+   * Issue 4563 - Jeff will list this in the FAQ of places for redistributors to join.
+      * developers should join this list too.
+====
 1. MTT update - status of the Python based client, server, viewer.
    * Walkthrough of how to move from the Perl to Python client for Open MPI testing. (Howard?)
 1. Dealing with long standing Issues
@@ -200,10 +233,6 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * Persistent collective operations
    * MTT run on SPARC
    * Other development status
-1. HWLOC
-   * inventory collection - get GIDs etc?
-   * upgrade to v2.0 planning
-   * maintain internal?
 1. libevent replacement
    * remove embedded?
 1. Spark-MPI-TensorFlow (not Tuesday if possible)
