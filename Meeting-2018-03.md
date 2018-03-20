@@ -14,6 +14,11 @@ Overall dates: March 20-22, 2018 (**see below**)
 * ORTE
     * Wed, Mar 21: noon-6pm
 
+# Dinner
+
+* Tuesday:
+  - 54th Street Restaurant & Drafthouse - https://goo.gl/maps/3wUBUfX5WVK2
+
 # Location:
 
 * [[IBM Dallas Innovation Center web site|https://www-304.ibm.com/partnerworld/wps/servlet/ContentHandler/isv_inv_tsp_iic_dallas_overview]]
