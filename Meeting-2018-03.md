@@ -120,8 +120,6 @@ Webex for joining remotely will be posted on the day of the meetings.
    * Persistent collective operations
    * MTT run on SPARC
    * Other development status
-1. libevent replacement
-   * remove embedded?
 1. Spark-MPI-TensorFlow (not Tuesday if possible)
    * Ralph will provide presentation describing what has been done, if interest
    * Initiate discussion on possible MPI Sessions role
@@ -169,3 +167,5 @@ Webex for joining remotely will be posted on the day of the meetings.
    * inventory collection - get GIDs etc?
    * upgrade to v2.0 planning
    * maintain internal?
+1. libevent replacement
+   * remove embedded?
