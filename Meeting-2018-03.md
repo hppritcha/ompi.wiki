@@ -170,3 +170,4 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. Now that PMIx is a stable, standalone project, is it time to talk about separating MCA into a separate library again?  (this is a shade different than making OPAL a standalone library)  Yes, there are many challenges with this.  ...but is it time to figure them out?
    * The MCA base code is tightly coupled to the rest of OPAL - it uses lists, atomics, etc.
    * PMIx cannot link against OPAL for political reasons, so this is a non-starter
+1. Check padding on MPI predefined objects to ensure adequate room for lifetime of 4.0
