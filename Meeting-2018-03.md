@@ -86,18 +86,6 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 
 ## Everything else
 
-1. Trivial: add github contributor guidelines
-   * https://github.com/open-mpi/ompi/pull/4931
-1. https://www.open-mpi.org/papers/ page:
-   * Listing of academic papers gets sparse after 2007.
-   * One possibility:
-     * Remove listing of all academic papers from the main page (except the one seminal paper that we ask everyone to cite)
-     * Keep the actual pages of all those papers, just in case there are links to them elsewhere
-     * Only list BOF slides / OMPI-project-specific pages
-   * ...other suggestions?
-1. Memkind mpool component needs a maintainer - the APIs being called in it have been deprecated.  
-   * LANL will maintain this.  Howard's currently working on a simplified variant.  
-   * Is it really deprecated?  There's a Jan 2018 release listed in http://memkind.github.io/memkind/
 1. Improve Jenkins reliability
    * We have regular problems with the Jenkins testers yielding false positives (e.g., full disks). These failures sometimes occur during inconvenient times such as on weekends or USA holidays when people are not available to fix them. This leaves non-USA developers (and others working on their own time) with no recourse.
    * Could/should we provide a bot to repair identifiable problems?
@@ -164,3 +152,18 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 1. ORTE discussion
    * ThomasN wants to participate remotely via Webex (wed afternoon before 6pm ET works for me, but will follow crowd for other times) 
 1. Re-evaluate compiler support for Open MPI v4.0.0 (drop older than gcc 5 support, etc)
+
+## Done
+
+1. Trivial: add github contributor guidelines
+   * https://github.com/open-mpi/ompi/pull/4931
+1. https://www.open-mpi.org/papers/ page:
+   * Listing of academic papers gets sparse after 2007.
+   * One possibility:
+     * Remove listing of all academic papers from the main page (except the one seminal paper that we ask everyone to cite)
+     * Keep the actual pages of all those papers, just in case there are links to them elsewhere
+     * Only list BOF slides / OMPI-project-specific pages
+   * ...other suggestions?
+1. Memkind mpool component needs a maintainer - the APIs being called in it have been deprecated.  
+   * LANL will maintain this.  Howard's currently working on a simplified variant.  
+   * Is it really deprecated?  There's a Jan 2018 release listed in http://memkind.github.io/memkind/
