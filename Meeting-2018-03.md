@@ -97,6 +97,7 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * ??NAG running in EC2??
        * No reply since March 5; NAG probably not interested.
 1. OSHMEM status.
+   * Cost / benefit analysis of both sides: keeping OSHMEM in Open MPI distribution vs. separating it out to its own project.
 1. Webpage updates
    * What needs updates, what is good enough, lets take on some of the work.
 1. MTT update - status of the Python based client, server, viewer.
