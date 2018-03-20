@@ -85,6 +85,8 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 
 ## Everything else
 
+1. Trivial: add github contributor guidelines
+   * https://github.com/open-mpi/ompi/pull/4931
 1. https://www.open-mpi.org/papers/ page:
    * Listing of academic papers gets sparse after 2007.
    * One possibility:
