@@ -69,11 +69,14 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
           * Further use #if to handle API break in v1.1 series, if desired
        * May need a static framework / libtool magic to prevent orte linking directly to extrnal PMIx.
        * very late in v2.x lifecycle.
+   * Either go with the approach where we supply multiple external components, and then try them in version order from highest to lowest... and the higher version external components will just fail.
+      * may need show-load-warning mca parame to prevent lots of runtime warnings when running with older components. 
+      * Need to see if we can compile all 3 libevent external components against 1 libpmix, or if we need 3 different libpmixs to compile all 3 libpmixs.
+      * Can specify which version of pmix external component to use by setting an mca parameter.
 
 ## Everything else
 
 1. HWLOC
-   * inventory collection - get GIDs etc?
    * upgrade to v2.0 planning
       * Probably need to skip hwloc v2.0 support until Open MPI v4.0
       * Dont want to change default from internal to external for v3.1.x or change internal component, but would be open to a new external hwloc component that supports the v2.0.x hwloc.
@@ -207,6 +210,12 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
       * Brian will add to issue something to the NEWS
    * Issue 4563 - Jeff will list this in the FAQ of places for redistributors to join.
       * developers should join this list too.
+1. Software-based performance counters
+   * Expose some of the iternal perforance issues to Tools.  Either go the way that MPI T is going, or go the way PAPI is going (SDC - software definced counters).
+      * A whole list of counters.  A number of things (out of sequences, time matching, etc).
+      * high water mark, how long is the queue at certain points, how many out of sequence messages.
+   * https://github.com/open-mpi/ompi/pull/4885
+   * IBM: What's the compiler segv?
 ====
 1. Improve Jenkins reliability
    * We have regular problems with the Jenkins testers yielding false positives (e.g., full disks). These failures sometimes occur during inconvenient times such as on weekends or USA holidays when people are not available to fix them. This leaves non-USA developers (and others working on their own time) with no recourse.
@@ -244,9 +253,6 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * See https://github.com/open-mpi/ompi/issues/4451
 1. MPI_Init Connectivity Map (IBM)
    * See https://github.com/open-mpi/ompi/issues/30
-1. Software-based performance counters (touches a lot of code) (not Tuesday if possible)
-   * https://github.com/open-mpi/ompi/pull/4885
-   * IBM: What's the compiler segv?
 1. Fujitsu's status
    * Persistent collective operations
    * MTT run on SPARC
