@@ -85,6 +85,7 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
       * If search and FIND an external component, we will compare versions with the internal.
       * If the external that was found (again without --with-foo specified) was OLDER than the
         internal, we'll die in configure with a message saying they should specify if they want that older external or the internal explicitly.
+      * If the external and internal are THE SAME, then prefer external.
    * ACTION: Ralph and Brice will talk to get Open MPI master (pre v4.0) to work with hwloc v2.0.x
 1. github contributor guidelines - Contribution Guidelines.  If anyone cares, comment.
    * https://github.com/open-mpi/ompi/pull/4931
@@ -144,18 +145,25 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * Discussing mid-july branch
    * Push the branch date BACK so that once we branch, NO more features.
    * Nice to have firm branch date so feature writers can plan.
+1. libevent replacement
+   * remove embedded?
+   * What needs to happen to upgrade to latest libeven?
+      * Open MPI requires a thread safe libevent, and if you read docs, then you see it's only thread safe if you used different contexts (useless for us).
+      * Nathan did work to make the APIs we care about thread event.
+      * But to upgrate to latest libevent, someone needs to redo this work and repackage for Open MPI.
+   * libev is long term approach because it's much simpler and only includes about what we need.
+      * If we go libev route, we may need to fork and embed a version of it.
+      * performance of libev seems advantagous only at many many file descriptors, but we dont care about that case.
+   * Cent-OS doesn't have latest libevent.
+   * RHEL 7.4 is 2.0.24
+   * CONCLUSION - going same route as hwloc is the Answer.  
+   * But who would do the work to upgrate to latest libevent.  possibly backporting to Open MPI v3.1.1
+   * Some runtime issues with OMPI v1.8.6 and 1.8.8 using libevent 2.1.8, actually issue in PMIx I/O forwarding on master and not an issue.
+      * talking about backporting to OMPI v2.0 series.
+      * Should be good in v3.x series.
+   * ACTION: Jeff will build external libevent v2.1.8
+   * If testing goes well, ONLY update configury to require libeven v2.1.8 or internal (which we won't rev).
 
-
-1. Improve Jenkins reliability
-   * We have regular problems with the Jenkins testers yielding false positives (e.g., full disks). These failures sometimes occur during inconvenient times such as on weekends or USA holidays when people are not available to fix them. This leaves non-USA developers (and others working on their own time) with no recourse.
-   * Could/should we provide a bot to repair identifiable problems?
-   * training / documentation could help bring more to help.
-   * Other options?
-1. More Jenkins testing:
-   * Absoft running in EC2
-       * Have license -- will install when possible.
-   * ??NAG running in EC2??
-       * No reply since March 5; NAG probably not interested.
 1. OSHMEM status.
    * If there are major rev in one OSHMEM API or MPI API.  Problem we're fighting with.is confusing users about major revs that are only major for one API and not the other.
    * Does OSHMEM still need to be piggybacking on Open MPI?
@@ -200,6 +208,16 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * Issue 4563 - Jeff will list this in the FAQ of places for redistributors to join.
       * developers should join this list too.
 ====
+1. Improve Jenkins reliability
+   * We have regular problems with the Jenkins testers yielding false positives (e.g., full disks). These failures sometimes occur during inconvenient times such as on weekends or USA holidays when people are not available to fix them. This leaves non-USA developers (and others working on their own time) with no recourse.
+   * Could/should we provide a bot to repair identifiable problems?
+   * training / documentation could help bring more to help.
+   * Other options?
+1. More Jenkins testing:
+   * Absoft running in EC2
+       * Have license -- will install when possible.
+   * ??NAG running in EC2??
+       * No reply since March 5; NAG probably not interested.
 1. MTT update - status of the Python based client, server, viewer.
    * Walkthrough of how to move from the Perl to Python client for Open MPI testing. (Howard?)
 1. Dealing with long standing Issues
@@ -233,8 +251,6 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * Persistent collective operations
    * MTT run on SPARC
    * Other development status
-1. libevent replacement
-   * remove embedded?
 1. Spark-MPI-TensorFlow (not Tuesday if possible)
    * Ralph will provide presentation describing what has been done, if interest
    * Initiate discussion on possible MPI Sessions role
