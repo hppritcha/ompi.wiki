@@ -26,9 +26,8 @@ Add your name below if you plan to attend:
 1. Xin Zhao (Mellanox)
 1. Ralph Castain (Intel)
 1. Jeff Squyres (Cisco)
----
-
 1. Mark Allen (IBM)
+---
 1. George Bosilca (UTK)
 1. Matthew Dosanjh (Sandia National Laboratories)
 1. Edgar Gabriel (UH)
