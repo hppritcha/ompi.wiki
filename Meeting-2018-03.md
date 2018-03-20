@@ -142,10 +142,6 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 1. Spark-MPI-TensorFlow (not Tuesday if possible)
    * Ralph will provide presentation describing what has been done, if interest
    * Initiate discussion on possible MPI Sessions role
-1. One sided / osc_rdma updates
-   * https://github.com/open-mpi/ompi/pull/4918
-   * https://github.com/open-mpi/ompi/pull/4919
-   * Nathan will unexpectedly *not* be at the meeting.  He requests a 30 minute heads-up before we discuss this so that he can join remotely.
 1. Endpoint management (Ralph, Jeff, Howard)
    * How to handle multiple libraries/plugins creating libfabric endpoints when "instant on" provides single endpoint?
    * Can we define a single rendezvous connection point for each proc, and then exchange endpoint-specific info via that?
@@ -168,3 +164,7 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 1. Memkind mpool component needs a maintainer - the APIs being called in it have been deprecated.  
    * LANL will maintain this.  Howard's currently working on a simplified variant.  
    * Is it really deprecated?  There's a Jan 2018 release listed in http://memkind.github.io/memkind/
+1. One sided / osc_rdma updates
+   * https://github.com/open-mpi/ompi/pull/4918
+   * https://github.com/open-mpi/ompi/pull/4919
+   * Nathan will unexpectedly *not* be at the meeting.  He requests a 30 minute heads-up before we discuss this so that he can join remotely.
