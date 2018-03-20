@@ -99,8 +99,6 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. When using multiple MPI_COMM_DUPs simultaneously in multiple threads, we barf.
    * Can we call opal_progress() inside opal_progress?
    * See discussion on https://github.com/open-mpi/ompi/issues/2025, e.g., https://github.com/open-mpi/ompi/issues/2025#issuecomment-368938563.
-1. Envar version of allow-run-as-root for container folks who keep complaining about it?
-   * See https://github.com/open-mpi/ompi/issues/4451
 1. MPI_Init Connectivity Map (IBM)
    * See https://github.com/open-mpi/ompi/issues/30
 1. Fujitsu's status
@@ -171,3 +169,6 @@ Webex for joining remotely will be posted on the day of the meetings.
    * The MCA base code is tightly coupled to the rest of OPAL - it uses lists, atomics, etc.
    * PMIx cannot link against OPAL for political reasons, so this is a non-starter
 1. Check padding on MPI predefined objects to ensure adequate room for lifetime of 4.0
+1. Envar version of allow-run-as-root for container folks who keep complaining about it?
+   * See https://github.com/open-mpi/ompi/issues/4451
+   * NO - please run as non-root
