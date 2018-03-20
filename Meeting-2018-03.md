@@ -163,3 +163,4 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * Does that require an endpoint manager plugin for OFI?
 1. ORTE discussion
    * ThomasN wants to participate remotely via Webex (wed afternoon before 6pm ET works for me, but will follow crowd for other times) 
+1. Re-evaluate compiler support for Open MPI v4.0.0 (drop older than gcc 5 support, etc)
