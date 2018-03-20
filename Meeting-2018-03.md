@@ -113,9 +113,6 @@ Webex for joining remotely will be posted on the day of the meetings.
    * See https://github.com/open-mpi/ompi/issues/4451
 1. MPI_Init Connectivity Map (IBM)
    * See https://github.com/open-mpi/ompi/issues/30
-1. Software-based performance counters (touches a lot of code) (not Tuesday if possible)
-   * https://github.com/open-mpi/ompi/pull/4885
-   * IBM: What's the compiler segv?
 1. Fujitsu's status
    * Persistent collective operations
    * MTT run on SPARC
@@ -169,3 +166,6 @@ Webex for joining remotely will be posted on the day of the meetings.
    * maintain internal?
 1. libevent replacement
    * remove embedded?
+1. Software-based performance counters (touches a lot of code) (not Tuesday if possible)
+   * https://github.com/open-mpi/ompi/pull/4885
+   * IBM: What's the compiler segv?
