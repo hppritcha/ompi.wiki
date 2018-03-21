@@ -53,6 +53,8 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    Our integration strategy for PMIx so far has been just replacement - i.e., we made no code path or logic changes, but simply replaced RTE-related calls with their PMIx equivalent. Perhaps it is time to step back and take a fresh look at how we can exploit PMIx. For example, we engage in potentially multiple negotiating steps to determine a new communicator ID to ensure it is globally unique - could we instead utilize the PMIx_Connect function (which returns a globally unique nspace identifier)?   
    See https://github.com/open-mpi/ompi/issues/4542 for some initial thoughts.
 1. Now that PMIx is a stable, standalone project, is it time to talk about separating MCA into a separate library again?  (this is a shade different than making OPAL a standalone library)  Yes, there are many challenges with this.  ...but is it time to figure them out?
+   * The MCA base code is tightly coupled to the rest of OPAL - it uses lists, atomics, etc.
+   * PMIx cannot link against OPAL for political reasons, so this is a non-starter
 1. [Backward compatibility concerns](https://www.mail-archive.com/devel@lists.open-mpi.org//msg20496.html)
    * Need to start testing cross-version support in both PMIx and OMPI
 1. Ralph will give a presentation about all the new PMIx functionality (E.g., PMIx debuggers, etc.)
@@ -237,6 +239,7 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 1. old PR Round-up
 1. Encourage people to use "unset" MCA params (vs. sentinel values).
 1. Default binding policy considering [#4799](https://github.com/open-mpi/ompi/issues/4799).
+   * Answered on ticket and closed - concluded that current default bindings are the correct ones for OMPI
 1. MPIR deprecation warning
    * Add to NEWS?
    * Output when attached?
@@ -251,6 +254,7 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * See discussion on https://github.com/open-mpi/ompi/issues/2025, e.g., https://github.com/open-mpi/ompi/issues/2025#issuecomment-368938563.
 1. Envar version of allow-run-as-root for container folks who keep complaining about it?
    * See https://github.com/open-mpi/ompi/issues/4451
+   * NO - please run as non-root
 1. MPI_Init Connectivity Map (IBM)
    * See https://github.com/open-mpi/ompi/issues/30
 1. Fujitsu's status
@@ -266,3 +270,4 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * Does that require an endpoint manager plugin for OFI?
 1. ORTE discussion
    * ThomasN wants to participate remotely via Webex (wed afternoon before 6pm ET works for me, but will follow crowd for other times) 
+1. Check padding on MPI predefined objects to ensure adequate room for lifetime of 4.0
