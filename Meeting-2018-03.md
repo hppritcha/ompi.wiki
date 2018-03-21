@@ -96,15 +96,10 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. Encourage people to use "unset" MCA params (vs. sentinel values).
 1. How do we expose MCA params in component packages such as PMIx?
    * Do we need some kind of "registration" API that ompi_info can call to harvest them?
-1. MPI_Init Connectivity Map (IBM)
-   * See https://github.com/open-mpi/ompi/issues/30
 1. Fujitsu's status
    * Persistent collective operations
    * MTT run on SPARC
    * Other development status
-1. Spark-MPI-TensorFlow (not Tuesday if possible)
-   * Ralph will provide presentation describing what has been done, if interest
-   * Initiate discussion on possible MPI Sessions role
 1. Endpoint management (Ralph, Jeff, Howard)
    * How to handle multiple libraries/plugins creating libfabric endpoints when "instant on" provides single endpoint?
    * Can we define a single rendezvous connection point for each proc, and then exchange endpoint-specific info via that?
@@ -181,3 +176,8 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. When using multiple MPI_COMM_DUPs simultaneously in multiple threads, we barf.
    * Can we call opal_progress() inside opal_progress?
    * See discussion on https://github.com/open-mpi/ompi/issues/2025, e.g., https://github.com/open-mpi/ompi/issues/2025#issuecomment-368938563.
+1. MPI_Init Connectivity Map (IBM)
+   * See https://github.com/open-mpi/ompi/issues/30
+1. Spark-MPI-TensorFlow (not Tuesday if possible)
+   * Ralph will provide presentation describing what has been done, if interest
+   * Initiate discussion on possible MPI Sessions role
