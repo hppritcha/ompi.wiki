@@ -285,3 +285,6 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * We don't know how to balance: I have something to merge, but someone can't fix CI for days
    * Should we add a "Failed CI" tag?  It would *help*, but it doesn't necessarily make anything fundamentally better.
    * We don't really have better answers here.  😦 
+1. Status of coll/sm component
+   * George indicates that this component *might* be working, but it remains relatively untested and probably shouldn't be used
+   * If the folks asking about it do test it, we would like them to let us know if it works and/or any patches it required
