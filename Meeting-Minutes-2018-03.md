@@ -27,15 +27,11 @@ Add your name below if you plan to attend:
 1. Ralph Castain (Intel)
 1. Jeff Squyres (Cisco)
 1. Mark Allen (IBM)
----
 1. George Bosilca (UTK)
 1. Matthew Dosanjh (Sandia National Laboratories)
 1. Edgar Gabriel (UH)
 1. Arm Patinyasakdikul (UTK)
 1. Dong Zhong (UTK)
----
-1. Josh Ladd (Mellanox) [Phone]
-
 1. Geoffroy Vallee (ORNL)
 
 
@@ -76,6 +72,149 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
       * may need show-load-warning mca parame to prevent lots of runtime warnings when running with older components. 
       * Need to see if we can compile all 3 libevent external components against 1 libpmix, or if we need 3 different libpmixs to compile all 3 libpmixs.
       * Can specify which version of pmix external component to use by setting an mca parameter.
+
+## ORTE discussion
+* Wednesday 2pm central
+* Now that ORTE is a PMIx server and we imbed PMIx with Open MPI, why do we still need ORTE?
+   * We don't.  We just need Orte for ssh launch. We'd just need an mpi_boot and PMIx reference server.
+   * Long Term, we could ditch ORTE 
+   * Reference server includes:
+      1. PRSVR - equivalent to lamboot
+      1. prun does the same as mpirun, parses command lines and calls PMIx_Spawn()
+* Torge has TM interface, but no PMIx interface.  Would we still need a PLM like thing to start the daemons?  - Yes.
+* Changes in last year or so:
+   * Event driven state machine - gives us flexability to add progress threads.
+   * Thread-safe operations based on events (Progress thread owns some data)
+   * Heavy reliance on PMIx.
+   * Distributed mapping (Now just start DBM up, and send out app-context, and everyone creates data in sync)
+* State machine
+   * Every operation executes in an event
+   * App/proc lifecycle broekn into "states"
+      * Dynamic mapping of state to operation - mapping of this state calls this function.
+      * There is an API to override the default.
+   * All implemented in libevent event functions.   The void ptr returned each time is a state function.
+   * Can override, add, delete, reorder states.
+   * State activation macros MUST be used.
+      * Provides "trace" capability for debugging.  Because this is asyncronous event engine, tells you WHERE it's being called from.
+* Thread-Safety
+   * Access to data based on progress thread.
+   * Main ORTE progress thread
+      * ALL ORTE globals, most framework globals.
+   * Framework progress threads
+      * Most only have one, but some have multiple: odls, oob
+      * These framework threads don't progress the main orte state, but they "do work" for a single state.
+         * in some cases, like odls, the main orte thread can return early and continue other orte state info, but when the other threads are done, the final one updates the state info.
+* PMIx reliance
+   * Apps no longer use OOB at all.
+      * All app-to-daemon interactions over PMIx
+      * show_help flows over PMIx_Log
+   * ORTE Ddaemons (PMIx reference server)
+      * Support all PMIx calls except for PMIx_Alloc
+      * It's very complete, even though Open MPI isnt using all of this, but because ORTE is a development environment / reference server.
+   * MPIR tools deprecated
+      * Shift to PMIx-based tools
+      * Greatly extends capabilities
+      * PMIx more featureful i.e. Nice to query on fabric what the traffic report is on a switch
+* Distributed Mapping
+* mpirun does a pass through application descriptions after daemons have been launched and it knows the topology
+   * says 3 procs on this node, and 4 on that node.
+   * slot info is required for RR by slot, node and ppr for node, but DONT have to have topology.
+   * If you use non-VM mode where you do mapping first, and THEN launch daemons to gather topology.  then you only can use mapping above.
+      * Unless you tell topology info or specify homogenous then it infers remote topology info.
+   * Does not assign location within node, rank.
+   * Sends node (includes nodename, daemon vpid, #slots), ppn regex to all daemons.
+   * Also sends whatever else PMIx sends as a payload (such as environment and application context)
+   * Each Daemon calls rmaps.assign_locations computes rank, local rank, node rank (across ALL ranks in all JOBS)
+* Frameworks: Infrastructure.
+   * RTE Messaging Layer (RML)
+   * Out of Band (OOB)
+   * Routed (routed) defines fanout 
+      * Radix tree / Binomial tree.
+   * IO Forwarding (iof)
+      * Daemons forward to mpirun
+      * mpirun outputs and forwards to tools (PMIx interface at mpirun node).
+* State (state)
+   * Correlates state activation to function
+   * Determines ordering of launch operations, where errors get handled.
+   * Can customize - add/set/delete state if you're in the main orte thread (only one allowed to change state)
+* Environment Setup Subsystem (ess)
+   * Initialize ORTE for given proc type.
+   * Components for daemons when launched by different RMs.
+   * PMI component for apps.
+   * ess components are parsing RM specific arguments to get their identity.
+* Error Manager (errmgr)
+   * What are you going to do if you get an error.
+   * No APIs in this framework.  Strictly done by states.
+   * First searches for specific error types, and if none, then move to errmgr state.
+* Framework: Launch
+   * Resource Allocation subsystem (ras)
+   * Discover allocations from RMs
+   * Process hostfile, -host specifications
+   * Simulator component
+      * Specify number of nodes, topology file
+      * Create arbitrary collections to test mapping
+      * Automatically sets do-not-launch.
+   * Regular Expressions (regx)
+      * Generate/parse nodes, ppn.
+      * Strictly for COMPRESSING list of ALL HOSTs into a reg-ex that should be shorter for sending out to ALL nodes to figure out where everyone else is.
+* Framekwork: rmaps
+   * components on how to distrubute procs across hosts.
+* Process Launch and Monitoring (plm)
+   * No longer launching procs, only launching daemons.
+   * Uses RM native launcher if available, else 'ssh'
+   * No longer does any monitoring.
+* ORTE Daemon Launch Subsystem (odls)
+   * For/exec launch of local procs.
+* Schizoid (schizo)
+   * Customize/tailor cmd line
+   * Personality-based operations.
+   * non-mpi cmd line parsing.
+* Runtime controls (RTC)
+   * hwloc - bind, topology shared memory
+   * Freq - power control
+      * took it out because it needed root access.
+* Group Communications (grpcomm)
+   * OOB bcase, allgather support.
+* Distributed File System (dfs)
+   * Access remote files (read/write)
+   * If you want to open a file remotely, and read/write data... orte will carry bits, and do file ops.  just a file descripto
+* File Mover (filem)
+   * Move directories/files across nodes.
+   * If you're running on system without shared filesystem, you can ask filem to move files to remote node, and then give filenames back to ORTE
+* Notifier (notifier)
+   * basicly PMIx_Log.
+* App Lifecycle.
+   * See Slides... useful and detailed.
+   * There are a lot of states defined, because always want to do stuff between tasks, for various hooking purposes.
+* ORTE DVM
+   * Identical to PMIx Reference Server
+   * Launches daemons, reads allocation, etc. exactly like mpirun
+   * If you start PMIx reference server to setup as system server (non-default), will accept jobs from any user... by default, only same user.
+   * Difference
+      * Does not terminate at end of job
+          * Must be manually terminated (prun --terminate)
+      * Use prun to launch apps (same options as mpirun)
+      * If you want mpirun to find dvm, you have to specify context info with --hnp <opt>, prun does this automatically.
+* What is left to do with ORTE?
+   * move to PMIx reference Server.   Here to discuss this.
+   * Intel intends to continue to invest in PMIx in Open Source.
+   * Would you split out orte without PMIx?  Probably not.  With PMIx, maybe.
+* orterun, is options parse, some glue code, and go button.
+   * Some glue code might go away, but open mpi would want to keep the options parser.
+   * In the long term, ssh would so something similar to lamboot (possibly via mpirun)
+   * many customers dont WANT to use a resource sheduler and want to use ssh.
+* ORTE is now a 'fork' of PMIx reference server.
+* Ralph plans to get feature requests and getting that done in summer and stabalize in next year and a half.
+* There is debugging and stress testing of PMIx reference server that doesn't make it back into ORTE today.
+* Do you do releases of reference server?
+   * Not to date, but need to.
+   * If we adopt PMIx reference server we'd have to sync up the release schedules abit
+* PMIx reference serer depends on opal, but PMIx server would use prefixing of opal symbols and would be in the daemon server, not the application.
+* If you use prun, you need to psrvr (like lamboot) first to start the serves.
+   * psrvr understands the -host and hostfile type options.
+   * prun also understands those options because you can launch WITHIN those options.
+* Still discussing...
+
 
 ## Everything else
 
@@ -269,8 +408,6 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * How to handle multiple libraries/plugins creating libfabric endpoints when "instant on" provides single endpoint?
    * Can we define a single rendezvous connection point for each proc, and then exchange endpoint-specific info via that?
    * Does that require an endpoint manager plugin for OFI?
-1. ORTE discussion
-   * ThomasN wants to participate remotely via Webex (wed afternoon before 6pm ET works for me, but will follow crowd for other times) 
 1. Check padding on MPI predefined objects to ensure adequate room for lifetime of 4.0
 
 1. Jenkins reliability:
