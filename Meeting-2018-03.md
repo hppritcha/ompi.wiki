@@ -94,7 +94,6 @@ Webex for joining remotely will be posted on the day of the meetings.
    * Add a severity tag? - So many unassigned issues, adding a severity tag for issues community wants help with (even for core developers) would help new developers prioritize where to start.
      https://help.github.com/articles/helping-new-contributors-find-your-project-with-labels/
 1. open Issue Round-up
-1. old PR Round-up
 1. Encourage people to use "unset" MCA params (vs. sentinel values).
 1. How do we expose MCA params in component packages such as PMIx?
    * Do we need some kind of "registration" API that ompi_info can call to harvest them?
@@ -181,3 +180,4 @@ Webex for joining remotely will be posted on the day of the meetings.
    * training / documentation could help bring more to help.
    * Other options?
 1. Status of coll/sm component
+1. old PR Round-up
