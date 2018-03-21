@@ -82,6 +82,8 @@ Webex for joining remotely will be posted on the day of the meetings.
 
 ## Everything else
 
+1. Open MPI papers page: converted to "slides and presentations"
+   * https://github.com/open-mpi/ompi-www/pull/52
 1. Improve Jenkins reliability
    * We have regular problems with the Jenkins testers yielding false positives (e.g., full disks). These failures sometimes occur during inconvenient times such as on weekends or USA holidays when people are not available to fix them. This leaves non-USA developers (and others working on their own time) with no recourse.
    * Could/should we provide a bot to repair identifiable problems?
