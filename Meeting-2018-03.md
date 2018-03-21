@@ -64,7 +64,6 @@ Add your name below if you plan to attend:
 
 Webex for joining remotely will be posted on the day of the meetings.
 
-* Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8c12ca52038f3e1, password SvHBAwEX 
 * Wednesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=m5e1310acaa1187556032b17d55052243, password 8qqyFa39 
 
 # Topics to discuss
