@@ -93,7 +93,6 @@ Webex for joining remotely will be posted on the day of the meetings.
    * Create a new testcase?
    * Add a severity tag? - So many unassigned issues, adding a severity tag for issues community wants help with (even for core developers) would help new developers prioritize where to start.
      https://help.github.com/articles/helping-new-contributors-find-your-project-with-labels/
-1. open Issue Round-up
 1. Encourage people to use "unset" MCA params (vs. sentinel values).
 1. How do we expose MCA params in component packages such as PMIx?
    * Do we need some kind of "registration" API that ompi_info can call to harvest them?
@@ -113,8 +112,6 @@ Webex for joining remotely will be posted on the day of the meetings.
    * How to handle multiple libraries/plugins creating libfabric endpoints when "instant on" provides single endpoint?
    * Can we define a single rendezvous connection point for each proc, and then exchange endpoint-specific info via that?
    * Does that require an endpoint manager plugin for OFI?
-1. ORTE discussion
-   * ThomasN wants to participate remotely via Webex (wed afternoon before 6pm ET works for me, but will follow crowd for other times) 
 1. Re-evaluate compiler support for Open MPI v4.0.0 (drop older than gcc 5 support, etc)
 
 ## Done
@@ -181,3 +178,6 @@ Webex for joining remotely will be posted on the day of the meetings.
    * Other options?
 1. Status of coll/sm component
 1. old PR Round-up
+1. open Issue Round-up
+1. ORTE discussion
+   * ThomasN wants to participate remotely via Webex (wed afternoon before 6pm ET works for me, but will follow crowd for other times) 
