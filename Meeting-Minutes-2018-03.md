@@ -60,6 +60,7 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 1. Ralph will give a presentation about all the new PMIx functionality (E.g., PMIx debuggers, etc.)
    * From https://github.com/open-mpi/ompi/pull/4854
    * new PMIx fabric support features
+   * Presentation is here: https://pmix.org/wp-content/uploads/2018/03/PMIxF2F.pptx
 1. PMIx integration
    * remove embedded?
    * forward-version compatibility in components to support packagers
