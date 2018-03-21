@@ -117,7 +117,6 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. ORTE discussion
    * ThomasN wants to participate remotely via Webex (wed afternoon before 6pm ET works for me, but will follow crowd for other times) 
 1. Re-evaluate compiler support for Open MPI v4.0.0 (drop older than gcc 5 support, etc)
-1. Status of coll/sm component
 
 ## Done
 
@@ -181,3 +180,4 @@ Webex for joining remotely will be posted on the day of the meetings.
    * Could/should we provide a bot to repair identifiable problems?
    * training / documentation could help bring more to help.
    * Other options?
+1. Status of coll/sm component
