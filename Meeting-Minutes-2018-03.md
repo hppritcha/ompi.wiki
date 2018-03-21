@@ -271,3 +271,17 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 1. ORTE discussion
    * ThomasN wants to participate remotely via Webex (wed afternoon before 6pm ET works for me, but will follow crowd for other times) 
 1. Check padding on MPI predefined objects to ensure adequate room for lifetime of 4.0
+
+1. Jenkins reliability:
+   * AWS instances get re-created all the time.  Disk full and what not are not much of an issue there.
+   * Mellanox has random failures (disk full, UCX problems, etc.).
+   * IBM drops offline sometimes -- they get no warnings when this will happen.
+   * Jenkins can't easily handle "error" cases (e.g., IBM offline).  Don't know how to make that better.
+   * Have seen some github failures recently:
+     * On the required email checks, PHP is claiming it didn't get a full JSON blob.
+     * We should start logging what is missing and sending some kind of alert (e.g., email).
+     * These two CI tests need to be made more reliable, since they are required checks.
+   * What about the weekend / holiday scenarios (i.e., something went wrong and someone can't look at it for days)
+   * We don't know how to balance: I have something to merge, but someone can't fix CI for days
+   * Should we add a "Failed CI" tag?  It would *help*, but it doesn't necessarily make anything fundamentally better.
+   * We don't really have better answers here.  😦 
