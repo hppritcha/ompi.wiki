@@ -88,7 +88,6 @@ Webex for joining remotely will be posted on the day of the meetings.
    * training / documentation could help bring more to help.
    * Other options?
 1. OSHMEM status.
-   * Cost / benefit analysis of both sides: keeping OSHMEM in Open MPI distribution vs. separating it out to its own project.
 1. MTT update - status of the Python based client, server, viewer.
    * Walkthrough of how to move from the Perl to Python client for Open MPI testing. (Howard?)
 1. Dealing with long standing Issues
@@ -162,19 +161,16 @@ Webex for joining remotely will be posted on the day of the meetings.
    * https://github.com/open-mpi/ompi/pull/4885
    * IBM: What's the compiler segv?
 1. PMIx integration
-   * leave the embedded version and the version-specific external components
-   * two options for build
-      * build all external components against a single external libpmix, with each component configure checking for minimal level
-      * build each external component against an external libpmix of corresponding version
-   * each component runtime checks for version
-      * prioritize components so that component for highest supported version gets selected
-      * if internal matches best external, take external
+   * remove embedded?
+   * forward-version compatibility in components to support packagers
+       * https://github.com/open-mpi/ompi/issues/4072#issuecomment-373746869
+       * Steps reqd:
+          * Consolidate to one external component
+          * Remove check for version in external component's configure.m4
+          * Use #if to exclude APIs that are not supported by given PMIx version
+          * Further use #if to handle API break in v1.1 series, if desired
 1. Now that PMIx is a stable, standalone project, is it time to talk about separating MCA into a separate library again?  (this is a shade different than making OPAL a standalone library)  Yes, there are many challenges with this.  ...but is it time to figure them out?
-   * The MCA base code is tightly coupled to the rest of OPAL - it uses lists, atomics, etc.
-   * PMIx cannot link against OPAL for political reasons, so this is a non-starter
 1. Check padding on MPI predefined objects to ensure adequate room for lifetime of 4.0
 1. Envar version of allow-run-as-root for container folks who keep complaining about it?
    * See https://github.com/open-mpi/ompi/issues/4451
-   * NO - please run as non-root
 1. Default binding policy considering [#4799](https://github.com/open-mpi/ompi/issues/4799).
-   * Answered on ticket and closed - concluded that current default bindings are the correct ones for OMPI
