@@ -78,6 +78,9 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. Ralph will give a presentation about all the new PMIx functionality (E.g., PMIx debuggers, etc.)
    * From https://github.com/open-mpi/ompi/pull/4854
    * new PMIx fabric support features
+1. **Multiple ext component build against common external installation**
+   * looks feasible
+   * Ralph,Jeff must look at libtool c,r,a issue
 
 ## Everything else
 
