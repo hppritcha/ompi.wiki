@@ -213,7 +213,19 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 * If you use prun, you need to psrvr (like lamboot) first to start the serves.
    * psrvr understands the -host and hostfile type options.
    * prun also understands those options because you can launch WITHIN those options.
-* Still discussing...
+* Average customer shouldn't care that we switched the runtime.
+* We'd still control mpirun as a "template" parameters
+* We need to try to run with the reference server.
+* Today we only test 10% of ORTE.
+* Amazon will take the MTT action item.  
+* This should get written up and emailed as an RFC.  Do this on a tuesday call.
+   * deadline send out tomorrow.  Josh and Jeff will work on slides at dinner.
+* Software Fragmentation
+   * Heavily relies on opal and critical internals.
+* Intel is still interested in PMIx but not Open MPI
+* We need more resources for whatever runtime.
+* Another way to think about this is how to maintain a runtime with minimial man-power.
+
 
 
 ## Everything else
