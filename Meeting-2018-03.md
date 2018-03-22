@@ -181,3 +181,7 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. Spark-MPI-TensorFlow (not Tuesday if possible)
    * Ralph will provide presentation describing what has been done, if interest
    * Initiate discussion on possible MPI Sessions role
+
+# Presentation Material
+
+* [Fujitsu's Status](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/20180320_Fujitsu-OMPI-Dev-Meeting.pdf)
