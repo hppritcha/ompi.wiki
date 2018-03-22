@@ -283,6 +283,7 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 * Thread parallel tests under development and  will contribute in a year.
 
 ## ORTE discussion continues.
+* [OMPI_PMIx_RTE_Proposal.pdf]]
 * We need ORTE help
    * Open MPI ORTE has drifted from PMIx reference library ORTE fork.
 * Open MPI Runtime Support
