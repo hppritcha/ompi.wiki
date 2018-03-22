@@ -18,6 +18,8 @@ Overall dates: March 20-22, 2018 (**see below**)
 
 * Tuesday:
   - 54th Street Restaurant & Drafthouse - https://goo.gl/maps/3wUBUfX5WVK2
+* Wednesday
+  - BJ's Restaurant & Brewhouse - https://goo.gl/maps/BgjYxiTLWRH2
 
 # Location:
 
@@ -96,18 +98,10 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. Encourage people to use "unset" MCA params (vs. sentinel values).
 1. How do we expose MCA params in component packages such as PMIx?
    * Do we need some kind of "registration" API that ompi_info can call to harvest them?
-1. When using multiple MPI_COMM_DUPs simultaneously in multiple threads, we barf.
-   * Can we call opal_progress() inside opal_progress?
-   * See discussion on https://github.com/open-mpi/ompi/issues/2025, e.g., https://github.com/open-mpi/ompi/issues/2025#issuecomment-368938563.
-1. MPI_Init Connectivity Map (IBM)
-   * See https://github.com/open-mpi/ompi/issues/30
-1. Fujitsu's status
+1. Fujitsu's status [[Slides](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/20180320_Fujitsu-OMPI-Dev-Meeting.pdf)]
    * Persistent collective operations
    * MTT run on SPARC
    * Other development status
-1. Spark-MPI-TensorFlow (not Tuesday if possible)
-   * Ralph will provide presentation describing what has been done, if interest
-   * Initiate discussion on possible MPI Sessions role
 1. Endpoint management (Ralph, Jeff, Howard)
    * How to handle multiple libraries/plugins creating libfabric endpoints when "instant on" provides single endpoint?
    * Can we define a single rendezvous connection point for each proc, and then exchange endpoint-specific info via that?
@@ -181,3 +175,15 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. ORTE discussion
    * ThomasN wants to participate remotely via Webex (wed afternoon before 6pm ET works for me, but will follow crowd for other times) 
 1. Re-evaluate compiler support for Open MPI v4.0.0 (drop older than gcc 5 support, etc)
+1. When using multiple MPI_COMM_DUPs simultaneously in multiple threads, we barf.
+   * Can we call opal_progress() inside opal_progress?
+   * See discussion on https://github.com/open-mpi/ompi/issues/2025, e.g., https://github.com/open-mpi/ompi/issues/2025#issuecomment-368938563.
+1. MPI_Init Connectivity Map (IBM)
+   * See https://github.com/open-mpi/ompi/issues/30
+1. Spark-MPI-TensorFlow (not Tuesday if possible)
+   * Ralph will provide presentation describing what has been done, if interest
+   * Initiate discussion on possible MPI Sessions role
+
+# Presentation Material
+
+* [Fujitsu's Status](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/20180320_Fujitsu-OMPI-Dev-Meeting.pdf)
