@@ -96,7 +96,7 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. Encourage people to use "unset" MCA params (vs. sentinel values).
 1. How do we expose MCA params in component packages such as PMIx?
    * Do we need some kind of "registration" API that ompi_info can call to harvest them?
-1. Fujitsu's status
+1. Fujitsu's status [[Slides](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/20180320_Fujitsu-OMPI-Dev-Meeting.pdf)]
    * Persistent collective operations
    * MTT run on SPARC
    * Other development status
