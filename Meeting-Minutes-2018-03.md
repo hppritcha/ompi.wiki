@@ -308,7 +308,7 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * start running tests and start fixing bugs, and pushing to this.
 * If we treat this like hwloc, we'd have an internal and external component, and Open MPI could just pull in "released" versions of ORTE2/PMIx reference library. (whatever it's named)
 * PMIx team needs to go and decide what the minimal functions / keys would be required to be considered PMIx compliant.  PMIx team is meeting tomorrow on this.
-* 
+
 
 ## Everything else
 
@@ -465,6 +465,35 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
        * No reply since March 5; NAG probably not interested.
 1. MTT update - status of the Python based client, server, viewer.
    * Walkthrough of how to move from the Perl to Python client for Open MPI testing. (Howard?)
+   * Howard discuss status of server.  Initial Intel implementation is more general purpose framework, so howard added some open mpi specifics.
+   * Shows some specific minro picky things.
+   * .ini is NOT a python script, perl HAD functlets, but that's NOT in this, plugins gets you much of that though.
+   * Yapsi - plugin manager to load other stuff
+   * python 2 and 3 (supposed to be both)
+   * https://github.com/open-mpi/mtt/wiki/How-to-Set-up-Python-Virtual-Environments
+      * Don't ahve to use this virtual env, but it's nice. Howard was going to have someone check to see if it works with Anaconda (DOE), he's only run as root or make virtual env.
+      * Does Pip use anaconda?  Don't know.  Pip is more general way... PIP install <python package>
+      * Brian, It would be awesome to just 'pip install MTT'.  Howard agrees.
+   * Question - we're at the point of giving some trials and discuss, not yet ready for everyone to switch.
+      * python client doesn't do chksums, but Brain says they should and do it like they figured out.
+   * Mtt-modern - idea is wrap the interfaces in REST interfaces, and get someone to write a new reporter/viewer based on cherry-py.
+   * Jeff, can I get a sample file, a run and a submission.
+   * Intel documented a README on how to create Dox documents.  It's just not pushed to the web.  Sample ini file?
+   * Directory under samples with inis.
+   * Getting started?  (maybe, certainly in doxegen docs but not uploaded to web).
+      * closest thing is that make virtual env.
+   * How to setup cherry py server - https://github.com/open-mpi/mtt/wiki/MTT-Cherrypy-Server (not needed if submitting to Open MPI cerry py ) 
+   * Cherry Py submission API has been beatted on pretty well.
+   * Cant incrementally upload to database, everything has to run until finished until anything shows up.
+   * Intel discussed possibly moving from Cherry py REST to something more robust like Jingo.
+   * Think about partial updates. - Ralph has a plugin to do this, he will talk to about uploading that. 
+   * Background, Ralph was tasked with a hardware bring up test/database.
+      * If you look at it, you'll see alot of stuff beyond MTT tests.
+      * For example there are harassers which will load the machine down.
+   * Stuff to shoot the hardware from under you, to see how you handle.
+   * Intel has a bunch of plugins to do various things.
+      * Noel and RIcky have been doing much of the work.
+
 1. Dealing with long standing Issues
    * Create a new testcase?
    * Add a severity tag? - So many unassigned issues, adding a severity tag for issues community wants help with (even for core developers) would help new developers prioritize where to start.
