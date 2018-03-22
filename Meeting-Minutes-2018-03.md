@@ -226,6 +226,34 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 * We need more resources for whatever runtime.
 * Another way to think about this is how to maintain a runtime with minimial man-power.
 
+## Open SHMEM discussion Thur 9:15am
+* Status for Open SHMEM for v1.4 spec released Dec 2017
+   * Contains many new features
+   * Has a new Context Object - allows users to overlap communication / computation in each thread.
+   * Default is multithreaded, tho users could specify serialized, private or nostore (can't gaurantee ordering) 
+   * If user doesn't create a context, there is a default.
+* Strategy: Map to UCX worker, and what should be in context.
+* Thread Safety 
+   * two new APIs:  shmeme_init_thread (same as MPI thread level requests), and shmem_query_thread to query.
+   * SHMMEM_THREAD_SINGLE - only 1 thread in whole app.
+* Schedule
+   * By end of March - Finalize plan and design details
+   * By mid of May - Implementation and debugging 
+   * By end of June - add test units, achieve phase 1.
+* IBM is testing OSHMEM + UCX
+   * Who should we work with Mellanox?
+   * Report them through same mechansism as HCOLL.
+* Testing between IBM and Mellanox.
+   * Open MPI would like issues for major issues that might hold up a release for their tracking.
+* Maintaining OpenSHMEM code in Open MPI
+   * Issues - On platforms where there is no transport for OSHMEM, it's still built by default, but no transport.
+      * Could we ONLY build OSHMEM on platforms where there are transports by default?
+      * If you don't have a viable UCX SPML on that platform, don't build OSHMEM
+      * Yes, reasonable.
+      * Brian will have this ACTION for 4.0
+      * UCX is in new distros now.
+   * Issue - some concern about Major and minor release versioning for Open MPI versioning and OSHMEM versioning.
+      * Mellanox is harmonizing with Open MPI major releases, and doing major OSHMEM stuff in major open mpi versions, and minor in minor versions.
 
 
 ## Everything else
