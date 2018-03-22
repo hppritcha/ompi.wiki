@@ -78,7 +78,6 @@ Webex for joining remotely will be posted on the day of the meetings.
 
 ## Everything else
 
-1. OSHMEM status.
 1. MTT update - status of the Python based client, server, viewer.
    * Walkthrough of how to move from the Perl to Python client for Open MPI testing. (Howard?)
 1. Dealing with long standing Issues
@@ -88,10 +87,6 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. Encourage people to use "unset" MCA params (vs. sentinel values).
 1. How do we expose MCA params in component packages such as PMIx?
    * Do we need some kind of "registration" API that ompi_info can call to harvest them?
-1. Fujitsu's status [[Slides](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/20180320_Fujitsu-OMPI-Dev-Meeting.pdf)]
-   * Persistent collective operations
-   * MTT run on SPARC
-   * Other development status
 1. Endpoint management (Ralph, Jeff, Howard)
    * How to handle multiple libraries/plugins creating libfabric endpoints when "instant on" provides single endpoint?
    * Can we define a single rendezvous connection point for each proc, and then exchange endpoint-specific info via that?
@@ -182,6 +177,11 @@ Webex for joining remotely will be posted on the day of the meetings.
       * ??,Jeff must look at libtool c,r,a issue
    * **reCaptcha webex meeting info**
       * Ralph, Jeff
+1. OSHMEM status.
+1. Fujitsu's status [[Slides](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/20180320_Fujitsu-OMPI-Dev-Meeting.pdf)]
+   * Persistent collective operations
+   * MTT run on SPARC
+   * Other development status
 
 # Presentation Material
 
