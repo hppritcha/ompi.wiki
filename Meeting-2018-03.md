@@ -16,10 +16,8 @@ Overall dates: March 20-22, 2018 (**see below**)
 
 # Dinner
 
-* Tuesday:
-  - 54th Street Restaurant & Drafthouse - https://goo.gl/maps/3wUBUfX5WVK2
-* Wednesday
-  - BJ's Restaurant & Brewhouse - https://goo.gl/maps/BgjYxiTLWRH2
+* Thursday:
+  * TBD
 
 # Location:
 
@@ -66,7 +64,7 @@ Add your name below if you plan to attend:
 
 Webex for joining remotely will be posted on the day of the meetings.
 
-* Wednesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=m5e1310acaa1187556032b17d55052243, password 8qqyFa39 
+* Thursday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=m2fbb6bba6254dee53f8db71ff59810f9, password 3Ymit2qt 
 
 # Topics to discuss
 
