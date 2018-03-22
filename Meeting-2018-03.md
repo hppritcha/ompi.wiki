@@ -75,14 +75,6 @@ Webex for joining remotely will be posted on the day of the meetings.
    See https://github.com/open-mpi/ompi/issues/4542 for some initial thoughts.
 1. [Backward compatibility concerns](https://www.mail-archive.com/devel@lists.open-mpi.org//msg20496.html)
    * Need to start testing cross-version support in both PMIx and OMPI
-1. Ralph will give a presentation about all the new PMIx functionality (E.g., PMIx debuggers, etc.)
-   * From https://github.com/open-mpi/ompi/pull/4854
-   * new PMIx fabric support features
-1. **Multiple ext component build against common external installation**
-   * looks feasible
-   * Ralph,Jeff must look at libtool c,r,a issue
-1. **reCaptcha webex meeting info**
-   * Ralph, Jeff
 
 ## Everything else
 
@@ -181,6 +173,14 @@ Webex for joining remotely will be posted on the day of the meetings.
 1. Spark-MPI-TensorFlow (not Tuesday if possible)
    * Ralph will provide presentation describing what has been done, if interest
    * Initiate discussion on possible MPI Sessions role
+1. Ralph will give a presentation about all the new PMIx functionality (E.g., PMIx debuggers, etc.)
+   * From https://github.com/open-mpi/ompi/pull/4854
+   * new PMIx fabric support features
+1. **Multiple ext component build against common external installation**
+   * looks feasible
+   * Ralph,Jeff must look at libtool c,r,a issue
+1. **reCaptcha webex meeting info**
+   * Ralph, Jeff
 
 # Presentation Material
 
