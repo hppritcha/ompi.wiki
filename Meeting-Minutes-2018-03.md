@@ -254,6 +254,7 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
       * UCX is in new distros now.
    * Issue - some concern about Major and minor release versioning for Open MPI versioning and OSHMEM versioning.
       * Mellanox is harmonizing with Open MPI major releases, and doing major OSHMEM stuff in major open mpi versions, and minor in minor versions.
+
 ## Fujitsu MPI for Post-K computer
 * currently based on Open MPI v2.0.4, planning to rebase onto v3.1.x
 * Optimized for new Tofu interconnect
@@ -280,6 +281,34 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 * Open MPI Java Binding
    * Missing methods and some test programs are contributed last year.
 * Thread parallel tests under development and  will contribute in a year.
+
+## ORTE discussion continues.
+* We need ORTE help
+   * Open MPI ORTE has drifted from PMIx reference library ORTE fork.
+* Open MPI Runtime Support
+   * Should we fork ORTE from Open MPI? - It already has forked.  Ralph is doing ORTE work in PMIx reference server.
+   * ORTE and Reference server 
+* Clarification
+   * There is the PMIx Reference Library - client, and dependant on for years, different than.
+   * PMIx Reference Server - RM implements these (SLURM v1.2, IBM JSM, others)
+* Direct Launch today (on master)
+   * Rank0 uses: ompi/mca/rte orte and pmix
+   * OPAL layer uses orte/mca/ess/pmix - Requires orte errmgr and state frameworks.
+* Launching with reference server Orte2
+   * prun -> psrvr -> psrvd Compute node - 
+* Does PMIXRTE actually work? Why is it disabled by default?
+   * A few bugs still.
+   * We need it for MPIR interface, because that's not in PMIx
+* mpirun launch today:
+   * same, but mpirun launches the orted on remote nodes diectly (no mpiboot / psrvr start type step)
+   * WOuld just need to remove ORTE and push functionality into mca pmix component.
+* Howard noticed some issueso
+* Next steps: 
+   * Do nothing to ORTE, but run with external ORTE2 server.
+   * start running tests and start fixing bugs, and pushing to this.
+* If we treat this like hwloc, we'd have an internal and external component, and Open MPI could just pull in "released" versions of ORTE2/PMIx reference library. (whatever it's named)
+* PMIx team needs to go and decide what the minimal functions / keys would be required to be considered PMIx compliant.  PMIx team is meeting tomorrow on this.
+* 
 
 ## Everything else
 
