@@ -254,7 +254,32 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
       * UCX is in new distros now.
    * Issue - some concern about Major and minor release versioning for Open MPI versioning and OSHMEM versioning.
       * Mellanox is harmonizing with Open MPI major releases, and doing major OSHMEM stuff in major open mpi versions, and minor in minor versions.
+## Fujitsu MPI for Post-K computer
+* currently based on Open MPI v2.0.4, planning to rebase onto v3.1.x
+* Optimized for new Tofu interconnect
+* Use PMIx v2.0 with Fujitsu RM.
+* Supported features:
+   * Persistent collective operations (depends on standardization early next year.
+   *  Open MPI Java Binding
+   * MPI-IO on heirarchical
+* Two Pull Requests:
+   * PR2758
+   * PR4515, combinded into PR4618.
+* ACTION - don't want these in MPI_, keep them as MPIX_ prefix until the MPI Fourm decides what to do.
+   * Need to figure out the versioning.
+   * Need documentation that says that MPIX routines might complete change in a minor version.
+* No man pages yet, maybe one man page for all of them for now.
+   * Easiest way might be to go through the existing collective manpages, and add them there.
 
+* Another topic is MTT Run on SPARC
+   * Fujitsu resumed work of running MTT on our machines.
+   * Current plan, Linux/SPARC64
+   * master branch and one or two release branch (v3.1 and v3.0?)
+   * Weekly run.
+* When enough armv8 machines become available, we'll add.
+* Open MPI Java Binding
+   * Missing methods and some test programs are contributed last year.
+* Thread parallel tests under development and  will contribute in a year.
 
 ## Everything else
 
