@@ -18,6 +18,8 @@ Overall dates: March 20-22, 2018 (**see below**)
 
 * Tuesday:
   - 54th Street Restaurant & Drafthouse - https://goo.gl/maps/3wUBUfX5WVK2
+* Wednesday
+  - BJ's Restaurant & Brewhouse - https://goo.gl/maps/BgjYxiTLWRH2
 
 # Location:
 
