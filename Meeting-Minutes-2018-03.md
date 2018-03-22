@@ -298,7 +298,7 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * Understand PMIx implications before branch for v4.0
    * Decide if we're going to continue to embed hwloc and libevent?
    * -prot and -entry (maybe?)
-   * OSHMEM 1.4 - Mellanox
+   * OSHMEM 1.4 - Mellanox [Planning for 9:15am Thursday]
    * Discussing mid-july branch
    * Push the branch date BACK so that once we branch, NO more features.
    * Nice to have firm branch date so feature writers can plan.
@@ -409,13 +409,28 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * NO - please run as non-root
 1. MPI_Init Connectivity Map (IBM)
    * See https://github.com/open-mpi/ompi/issues/30
+   * Print a 2D table to STDOUT to see how rank X is communicating with Y.
+   * Right now we just walk a bunch of function pointers to see what BTL, MTL, PMLs are loaded. but it's a hack.
+   * Dont go to the level of if using UCX / libfabric, just get the top level.
+   * If EACH MCA gave a short string, and a LONG string.
+   * If we add this at the PML function, then the various PMLs can report what they're using.
+      * PML can then walk MTL or BTL.  (extending BTL will be a bit challenging)
+   * We're assuming there is one way to get from X to Y.
+   * Current IBM implementation assumes only one way to get form here to there, and today only print host to host connectivity.
+   * PML for now is good, keep OSC and COLL for future (less useful, harder, etc:
+   * Consensus it's great, come up with an interface, and Jeff will help prototype on usnic.
+      * need by mid-july v4.0
+   * Would be nice for XML / JSON, etc.  Admins love this.
 1. Fujitsu's status
    * Persistent collective operations
    * MTT run on SPARC
    * Other development status
-1. Spark-MPI-TensorFlow (not Tuesday if possible)
+1. Spark-MPI-TensorFlow
    * Ralph will provide presentation describing what has been done, if interest
    * Initiate discussion on possible MPI Sessions role
+      * Sessions isn't quite the same, not about dynamic process management.
+   * End up with lots of idel time, unless you can have dynamic resource allocation to return resources back to system (for better efficency)
+   * George saw a paper on using UFLM and had some success with that approach.
 1. Endpoint management (Ralph, Jeff, Howard)
    * How to handle multiple libraries/plugins creating libfabric endpoints when "instant on" provides single endpoint?
    * Can we define a single rendezvous connection point for each proc, and then exchange endpoint-specific info via that?
@@ -438,3 +453,8 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 1. Status of coll/sm component
    * George indicates that this component *might* be working, but it remains relatively untested and probably shouldn't be used
    * If the folks asking about it do test it, we would like them to let us know if it works and/or any patches it required
+1. Re-evaluate compiler support for Open MPI v4.0.0 (drop older than gcc 5 support, etc)
+   * Amazon, IBM, Cisco are still interested in older compilers
+   * but some, like IBM is okay with requiring new compilers for configure/build, but want older compilers for customer apps.
+   * gcc 4.8.5 is default on RHEL7
+
