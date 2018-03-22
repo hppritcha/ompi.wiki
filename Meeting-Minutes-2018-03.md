@@ -56,7 +56,7 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 1. Ralph will give a presentation about all the new PMIx functionality (E.g., PMIx debuggers, etc.)
    * From https://github.com/open-mpi/ompi/pull/4854
    * new PMIx fabric support features
-   * Presentation is here: https://pmix.org/wp-content/uploads/2018/03/PMIxF2F.pptx
+   * [PMIx Presentation](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/PMIxF2F.pptx)
 1. PMIx integration
    * remove embedded?
    * forward-version compatibility in components to support packagers
@@ -74,6 +74,7 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
       * Can specify which version of pmix external component to use by setting an mca parameter.
 
 ## ORTE discussion
+* [ORTE Presentation](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/ORTEF2F.pptx)
 * Wednesday 2pm central
 * Now that ORTE is a PMIx server and we imbed PMIx with Open MPI, why do we still need ORTE?
    * We don't.  We just need Orte for ssh launch. We'd just need an mpi_boot and PMIx reference server.
@@ -256,6 +257,7 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
       * Mellanox is harmonizing with Open MPI major releases, and doing major OSHMEM stuff in major open mpi versions, and minor in minor versions.
 
 ## Fujitsu MPI for Post-K computer
+* [20180320_Fujitsu-OMPI-Dev-Meeting.pdf](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/20180320_Fujitsu-OMPI-Dev-Meeting.pdf)
 * currently based on Open MPI v2.0.4, planning to rebase onto v3.1.x
 * Optimized for new Tofu interconnect
 * Use PMIx v2.0 with Fujitsu RM.
@@ -579,5 +581,4 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * OPAL_C_HAS_THREAD_LOCAL is another good canidate for macro to search for.
    * gccv5 is first line, like to cross
    * Next line is intel2018 is when they first added C11 atomics.
-
 
