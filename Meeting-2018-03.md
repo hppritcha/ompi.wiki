@@ -188,3 +188,4 @@ Webex for joining remotely will be posted on the day of the meetings.
 * [Fujitsu's Status](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/20180320_Fujitsu-OMPI-Dev-Meeting.pdf)
 * [PMIx Presentation](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/PMIxF2F.pptx)
 * [ORTE Presentation](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/ORTEF2F.pptx)
+* [OpenSHMEM v1.4 Status](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/20180322-OpenSHMEM.pptx)
