@@ -493,14 +493,18 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
    * Stuff to shoot the hardware from under you, to see how you handle.
    * Intel has a bunch of plugins to do various things.
       * Noel and RIcky have been doing much of the work.
-
+1. Encourage people to use "unset" MCA params (vs. sentinel values).
+   * Sentinal values, and where it came from.
+   * Mathias has added a new value like "unset".  If you have components that use -1, you should switch to 'unset', since that looks better.
+   * Auto-bool enumerator.  mpi-leave-pinned takes -1, 1, 0.  -1 means if I can do it, turn it on.
 1. Dealing with long standing Issues
    * Create a new testcase?
    * Add a severity tag? - So many unassigned issues, adding a severity tag for issues community wants help with (even for core developers) would help new developers prioritize where to start.
      https://help.github.com/articles/helping-new-contributors-find-your-project-with-labels/
+   * IBM will write up a proposal, email to devel-core and discuss on tuesday meeting.
+   * help us prioritize OMPI work with internal work.
 1. open Issue Round-up
 1. old PR Round-up
-1. Encourage people to use "unset" MCA params (vs. sentinel values).
 1. Default binding policy considering [#4799](https://github.com/open-mpi/ompi/issues/4799).
    * Answered on ticket and closed - concluded that current default bindings are the correct ones for OMPI
 1. MPIR deprecation warning
@@ -567,5 +571,12 @@ Tuesday Webex: https://cisco.webex.com/ciscosales/j.php?MTID=ma0d9503e06fc21eba8
 1. Re-evaluate compiler support for Open MPI v4.0.0 (drop older than gcc 5 support, etc)
    * Amazon, IBM, Cisco are still interested in older compilers
    * but some, like IBM is okay with requiring new compilers for configure/build, but want older compilers for customer apps.
-   * gcc 4.8.5 is default on RHEL7
+   * RHEL6 is End of Life 2020, no GCC v5 RPMs.
+   * gcc 4.8.5 is default on RHEL7 past that.
+   * Customers using RHEL6 and RHEL7.
+   * Developing New stuff, that only works with new stuff is fine, but breaking things that currently work is bad.
+   * OPAL_C_HAS_THREAD_LOCAL is another good canidate for macro to search for.
+   * gccv5 is first line, like to cross
+   * Next line is intel2018 is when they first added C11 atomics.
+
 
