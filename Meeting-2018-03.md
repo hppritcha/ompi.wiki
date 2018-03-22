@@ -177,7 +177,7 @@ Webex for joining remotely will be posted on the day of the meetings.
       * ??,Jeff must look at libtool c,r,a issue
    * **reCaptcha webex meeting info**
       * Ralph, Jeff
-1. OSHMEM status.
+1. OSHMEM status. [[Slides](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/20180322-OpenSHMEM.pptx)]
 1. Fujitsu's status [[Slides](https://github.com/open-mpi/ompi/wiki/Meeting-2018-03-attachments/20180320_Fujitsu-OMPI-Dev-Meeting.pdf)]
    * Persistent collective operations
    * MTT run on SPARC
