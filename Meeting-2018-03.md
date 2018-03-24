@@ -78,20 +78,6 @@ Webex for joining remotely will be posted on the day of the meetings.
 
 ## Everything else
 
-1. MTT update - status of the Python based client, server, viewer.
-   * Walkthrough of how to move from the Perl to Python client for Open MPI testing. (Howard?)
-1. Dealing with long standing Issues
-   * Create a new testcase?
-   * Add a severity tag? - So many unassigned issues, adding a severity tag for issues community wants help with (even for core developers) would help new developers prioritize where to start.
-     https://help.github.com/articles/helping-new-contributors-find-your-project-with-labels/
-1. Encourage people to use "unset" MCA params (vs. sentinel values).
-1. How do we expose MCA params in component packages such as PMIx?
-   * Do we need some kind of "registration" API that ompi_info can call to harvest them?
-1. Endpoint management (Ralph, Jeff, Howard)
-   * How to handle multiple libraries/plugins creating libfabric endpoints when "instant on" provides single endpoint?
-   * Can we define a single rendezvous connection point for each proc, and then exchange endpoint-specific info via that?
-   * Does that require an endpoint manager plugin for OFI?
-
 ## Done
 
 1. Trivial: add github contributor guidelines
@@ -182,6 +168,19 @@ Webex for joining remotely will be posted on the day of the meetings.
    * Persistent collective operations
    * MTT run on SPARC
    * Other development status
+1. MTT update - status of the Python based client, server, viewer.
+   * Walkthrough of how to move from the Perl to Python client for Open MPI testing. (Howard?)
+1. Dealing with long standing Issues
+   * Create a new testcase?
+   * Add a severity tag? - So many unassigned issues, adding a severity tag for issues community wants help with (even for core developers) would help new developers prioritize where to start.
+     https://help.github.com/articles/helping-new-contributors-find-your-project-with-labels/
+1. Encourage people to use "unset" MCA params (vs. sentinel values).
+1. How do we expose MCA params in component packages such as PMIx?
+   * Do we need some kind of "registration" API that ompi_info can call to harvest them?
+1. Endpoint management (Ralph, Jeff, Howard)
+   * How to handle multiple libraries/plugins creating libfabric endpoints when "instant on" provides single endpoint?
+   * Can we define a single rendezvous connection point for each proc, and then exchange endpoint-specific info via that?
+   * Does that require an endpoint manager plugin for OFI?
 
 # Presentation Material
 
