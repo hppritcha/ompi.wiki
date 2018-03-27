@@ -3,9 +3,8 @@
 * Dialup Info: (Do not post to public mailing list or public wiki)
 
 ## Attendees
-* Todd Kordenbrock
-* David Bernholdt
-* Nathan Hejlm
+* oops, forgot to gather this week, but had a good quarum.
+* Ralph not here.
 ## Agenda/New Business
 
 # Minutes
@@ -18,7 +17,7 @@
 * Relelase v2.1.3 - Saint Patty's day release.
 
 ### Review v3.0.x [Milestones v3.0.1](https://github.com/open-mpi/ompi/milestone/30)
-* Merged late minute fix from IBM.
+* Merged late minute fix from IBM. [PR4955](https://github.com/open-mpi/ompi/pull/4955)
    * IBM's MTT looked much better last night.
    * write memory barrier in vader.
    * PR4977 causes corruption.  Nathan just discovered, will PR today, possibly release tomorrow.
