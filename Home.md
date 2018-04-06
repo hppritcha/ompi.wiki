@@ -28,6 +28,7 @@ Generic Git information:
 
 ## Development Documents
 
+* [[Proposed v4.0.x feature list|4.0.xFeatureList]]
 * [[Are you a new developer to the Open MPI project?|NewDeveloper]]
 * [[Open MPI project infrastructure|infrastructure]]
 * [[Mailing lists used by the Open MPI development team|MailingLists]]
