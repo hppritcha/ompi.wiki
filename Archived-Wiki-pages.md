@@ -37,7 +37,7 @@ The following pages are very old and likely completely out of date.  They are re
   * [[Sample use cases showing how frameworks are used|OrteUseCases]]
 * [[ORTE Scalability Plan and Measurements|ORTEScalabilityTesting]]
 
-## Features
+# Features
 
 * [[Generic symbol visibility support|Visibility]]
 * [[Heterogeneous support|Heterogeneous]]
@@ -54,11 +54,10 @@ The following pages are very old and likely completely out of date.  They are re
 * [[Modex-less Launches: How to get faster and more scalable launches|ModexlessLaunch]]
 * [[Process placement|ProcessPlacement]]
 
-## Periodic maintenance / logistics
+# Periodic maintenance / logistics
 
 * [[2014 SVN write access summer cleaning|2014-SVN-summer-cleaning]]
 * [[2012 SVN write access summer cleaning|2012-SVN-summer-cleaning]]
-
 
 # Related projects
 
