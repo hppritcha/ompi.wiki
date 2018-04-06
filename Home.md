@@ -83,40 +83,14 @@ Generic Git information:
 * [[mid-July 2008, Louisville, KY, USA|Meeting-2008-07]]
 * [[June-July 2008, Menlo Park, CA, USA|Meeting-2008-06]]
 
-## Periodic maintenance / logistics
-
-* [[2014 SVN write access summer cleaning|2014-SVN-summer-cleaning]]
-* [[2012 SVN write access summer cleaning|2012-SVN-summer-cleaning]]
-
 ## Open MPI Portability
 
 * [[General notes on writing portable code|GeneralPortability]]
 * [[Escape sequences for printf()-like functions|PrintfCodes]]
 
-## Features
-
-* [[Generic symbol visibility support|Visibility]]
-* [[Heterogeneous support|Heterogeneous]]
-* [[multi-lib support|MultiLib]]
-  * [[Creating wrapper compilers with 32 & 64 bit support|compilerwrapper3264]]
-* [[Fault Tolerance|FaultTolerance]]
-  * [[Checkpoint/Restart Process Fault Tolerance|ProcessFT_CR]]
-  * [[Multi Automatic Protocols Fault Tolerant Framework|EventLog_CR]]
-  * [[On-the-fly Recovery with the Recovery Supervisor/Service (RecoS) Framework|RecoS]]
-* [[IPv6 Support|IPv6Support]]
-* [[Thread Safety Support|ThreadSafetySupport]]
-* [[Implementing Progress Threads|ProgressThreads]]
-* [[OpenMPI and Process Affinity: A primer for the hopelessly confused|ProcessAffinity]]
-* [[Modex-less Launches: How to get faster and more scalable launches|ModexlessLaunch]]
-* [[Process placement|ProcessPlacement]]
-
 ## Administrative documents
 
 * [[Administrative rules|Admistrative-rules]]
-
-## Related projects
-
-* [[OMPI-x|RelatedProjectsOmpiX]]
 
 ## Archived wiki pages 
 
