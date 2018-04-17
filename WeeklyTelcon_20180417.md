@@ -54,10 +54,14 @@
 ### Review Master [Master Pull Requests](https://github.com/open-mpi/ompi/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aopen+base%3Amaster)
 * OSHMEM v1.4 - not sure if we have to drop the depricated APIs, curious OMPI is dropping depricated APIs...
    * Only remove things removed from the OSHMEM standard, not things Deprecated as "deprecated" means it will be removed from a future version of the standard.  If some APIs were removed from the standard, then ask oshmem email list their thoughts.
-* v4.0 release manager
-   * Howard and Geoff have volunteered, but we can have other volunteers.
+
 
 ## Other topics
+* v4.0 release manager
+   * Howard and Geoff have volunteered, but we can have other volunteers.
+   * Start talking about now.  Plan to branch mid-july.
+   * Brian has automated much of the manual work, so now much of the work is coordinating with members, and encouraging testing, and fixing, etc.
+   * If others are interested please volunteer.
 * Want to understand PMIx cross version compatibility.
    * Jeff Squyres and Josh talked about PMIx cross version, pulled in Howard and Ralph and discussed some more.
    * Josh shared a link to a google doc of a matrix of data
