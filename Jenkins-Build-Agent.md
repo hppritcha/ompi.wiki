@@ -18,6 +18,7 @@ ExecStart=/usr/bin/java -jar /home/jenkins/agent.jar -jnlpUrl https://jenkins.op
 ExecReload=/bin/kill -HUP $MAINPID
 KillMode=process
 Restart=always
+RestartSec=10
 #RestartPreventExitStatus=255
 Type=simple
 User=jenkins
