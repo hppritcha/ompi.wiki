@@ -4,7 +4,7 @@
 
 ## Attendees
 * Geoff Paulsen
-* Jeff Squyrese
+* Jeff Squyres
 * David Bernholdt
 * Geoffroy Vallee
 * Howard Pritchard
