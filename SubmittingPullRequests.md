@@ -41,5 +41,3 @@ Developer assigns it to herself.
 Once the Pull Request against the master branch is filed, there can be discussion on the PR. It is critical that any changes resulting from the discussion be first committed to the master branch in the `ompi` repo on Github so they can be tested by the community prior to merging the corresponding changes into a release branch. 
 
 An example of this developer process -- and its associated git commands -- [[is shown on this wiki page|InitialGitSetup#workflow-for-cherry-pick-model]].
-
-We are working on a GitHub bot to automate checking many of the rules in this wiki, but it has not yet been deployed.  It will also automate removing target labels from issues and prompting to close tickets when there are no more target labels.  Yay automation?
