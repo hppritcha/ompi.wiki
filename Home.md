@@ -57,6 +57,7 @@ Generic Git information:
 * [[Weekly Telecons - 2015|WeeklyTelcon-2015]]
 
 ## Engineering / developer meetings
+* [Fall/winter 2018 meeting](https://github.com/open-mpi/ompi/wiki/Meeting-2018-fall-or-winter)
 * [[Week of Mar 21, 2018, Dallas, TX|Meeting-2018-03]]
    * [[Meeting Minutes - Geoff|Meeting-Minutes-2018-03]]
 * [[Week of Jul 11, 2017, Chicago, IL USA|Meeting-2017-07]]
