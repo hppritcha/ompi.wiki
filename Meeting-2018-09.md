@@ -8,7 +8,7 @@
 Please put your name on this list if you plan to attend any/all of the meeting so that Jeff can register you for a Cisco guest badge+wifi.
 
 * Jeff Squyres, Cisco
-*
+* George Bosilca, UTK
 
 # Agenda items
 
