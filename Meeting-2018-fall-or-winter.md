@@ -4,6 +4,13 @@
 
 Cisco, San Jose, CA, USA.
 
+# Attendees
+
+Please put your name on this list if you plan to attend any/all of the meeting
+
+* Jeff Squyres, Cisco
+*
+
 # Agenda items
 
 * [4.0.x status / roadmap](https://github.com/open-mpi/ompi/wiki/4.0.x-FeatureList)
