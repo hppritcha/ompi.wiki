@@ -1,10 +1,8 @@
 # Open MPI fall/winter 2018 developer meeting
 
-Date / location is still TBD.
+9am, Tuesday, Oct 16 - noonish Wednesday, Oct 18.
 
-[Doodle for dates](https://doodle.com/poll/rsf5gxsw9nypx3xe)
-
-Location will likely either be San Jose, CA, USA, or Dallas, TX, USA.
+Cisco, San Jose, CA, USA.
 
 # Agenda items
 
