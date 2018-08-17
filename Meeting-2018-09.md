@@ -10,9 +10,15 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * Jeff Squyres, Cisco
 * George Bosilca, UTK
 * Arm Thananon Patinyasakdikul, UTK
+* Ralph Castain, Intel
+* Andrew Friedley, Intel
 
 # Agenda items
 
 * [4.0.x status / roadmap](https://github.com/open-mpi/ompi/wiki/4.0.x-FeatureList)
 * [5.0.x roadmap](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
-
+* PMIx Roadmap
+  * Review of v3 and v4 features
+  * Outline changes in OMPI required to support them
+  * Outline changes for minimizing footprint
+  * Decide which features OMPI wants to use
