@@ -12,6 +12,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * Arm Thananon Patinyasakdikul, UTK
 * Ralph Castain, Intel
 * Andrew Friedley, Intel
+* Geoff Paulsen, IBM
 
 # Agenda items
 
