@@ -24,3 +24,11 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * Outline changes in OMPI required to support them
   * Outline changes for minimizing footprint
   * Decide which features OMPI wants to use
+* PMIx as "first class" citizen?
+  * Shall we remove the OPAL pmix framework and directly call PMIx functions?
+    * Require all with non-PMIx environments to provide a plugin that implements PMIx functions with their non-PMIx library
+    * In other words, invert the current approach that abstracted all PMIx-related interfaces
+* ORTE support model
+  * See https://docs.google.com/document/d/1VwqUVAhkeJt7PmaQCBQpUXBYdy9Elg5m-TBzY-6lLQY/edit
+  * Should we remove ORTE from the Open MPI repo and make it a separate project?
+  * How do we resolve the "one package" philosophy we have embraced from day one?
