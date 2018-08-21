@@ -13,6 +13,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * Ralph Castain, Intel
 * Andrew Friedley, Intel
 * Geoff Paulsen, IBM
+* Howard Pritchard, LANL
 
 # Agenda items
 
