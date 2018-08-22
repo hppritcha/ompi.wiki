@@ -7,13 +7,13 @@
 
 Please put your name on this list if you plan to attend any/all of the meeting so that Jeff can register you for a Cisco guest badge+wifi.
 
-* Jeff Squyres, Cisco
-* George Bosilca, UTK
-* Arm Thananon Patinyasakdikul, UTK
-* Ralph Castain, Intel
-* Andrew Friedley, Intel
-* Geoff Paulsen, IBM
-* Howard Pritchard, LANL
+1. Jeff Squyres, Cisco
+1. George Bosilca, UTK
+1. Arm Thananon Patinyasakdikul, UTK
+1. Ralph Castain, Intel
+1. Andrew Friedley, Intel
+1. Geoff Paulsen, IBM
+1. Howard Pritchard, LANL
 
 # Agenda items
 
