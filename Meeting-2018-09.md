@@ -43,3 +43,4 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * HWLOC devel/users/announce
   * MTT users/devel
   * Do we want to move to a commercial hosting site? Would cost about $21/month, or about $250/year
+    * https://www.mailmanhost.com/pricing/
