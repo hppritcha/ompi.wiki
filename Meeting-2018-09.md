@@ -46,3 +46,5 @@ Please put your name on this list if you plan to attend any/all of the meeting s
     * https://www.mailmanhost.com/pricing/
 * PR 5241: Add MCA param for multithread opal_progress() (George, Arm)
   * https://github.com/open-mpi/ompi/pull/5241
+* r2 / BTLs are initialized even when they are not used (Jeff)
+  * https://github.com/open-mpi/ompi/issues/5599
