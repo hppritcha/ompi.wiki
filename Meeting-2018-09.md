@@ -49,4 +49,4 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * https://github.com/open-mpi/ompi/pull/5241
 * r2 / BTLs are initialized even when they are not used (Jeff)
   * https://github.com/open-mpi/ompi/issues/5599
-* public ompi-tests repository for easier sharing of testsuites among collaborators
+* public ompi-tests repository for easier sharing of testsuites among collaborators (Edgar)
