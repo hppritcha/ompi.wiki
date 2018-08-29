@@ -14,6 +14,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 1. Andrew Friedley, Intel
 1. Geoff Paulsen, IBM
 1. Howard Pritchard, LANL
+1. Edgar Gabriel, UH
 
 # Agenda items
 
