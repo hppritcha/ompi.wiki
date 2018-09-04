@@ -47,6 +47,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
     * https://www.mailmanhost.com/pricing/
   * Additionally: The Mail Archive is going through some changes.  Unclear yet as to whether this will impact us or not
     * https://www.mail-archive.com/gossip@mail-archive.com/msg01586.html
+  * Per https://docs.google.com/spreadsheets/d/1rh-uNYwoa3thGUImP54PHZVjsI7yYM7ISfg5b5Mx2f0/edit#gid=0, Open MPI has $575 in the bank.
 * PR 5241: Add MCA param for multithread opal_progress() (George, Arm)
   * https://github.com/open-mpi/ompi/pull/5241
 * r2 / BTLs are initialized even when they are not used (Jeff)
