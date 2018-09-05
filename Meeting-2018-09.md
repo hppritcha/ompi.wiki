@@ -15,6 +15,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 1. Geoff Paulsen, IBM
 1. Howard Pritchard, LANL
 1. Edgar Gabriel, UH
+1. Shinji Sumimoto, Fujitsu
 
 # Agenda items
 
