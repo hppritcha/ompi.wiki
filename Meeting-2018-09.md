@@ -24,7 +24,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * PMIx Roadmap
   * Review of v3 and v4 features
   * Outline changes in OMPI required to support them
-  * Outline changes for minimizing footprint
+  * Outline changes for minimizing footprint (modex pointers instead of copies)
   * Decide which features OMPI wants to use
 * PMIx as "first class" citizen?
   * Shall we remove the OPAL pmix framework and directly call PMIx functions?
@@ -54,3 +54,4 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * r2 / BTLs are initialized even when they are not used (Jeff)
   * https://github.com/open-mpi/ompi/issues/5599
 * public ompi-tests repository for easier sharing of testsuites among collaborators (Edgar)
+* Remove orte-dvm and redirect users to PRRTE? (Ralph)
