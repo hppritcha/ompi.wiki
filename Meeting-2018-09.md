@@ -1,7 +1,9 @@
 # Open MPI fall/winter 2018 developer meeting
 
 * 9am, Tuesday, Oct 16, 2018 - noonish Thursday, Oct 18, 2018.
-* Cisco, San Jose, CA, USA.
+* Cisco buildings 2 and 3 (right next to each other), San Jose, CA, USA.
+  * [Cisco building 2](https://goo.gl/maps/QrU1PrSaHVp) (Google Maps link)
+  * [Cisco building 3](https://goo.gl/maps/A16GYM1K9Ap) (Google Maps link)
 
 # Attendees
 
