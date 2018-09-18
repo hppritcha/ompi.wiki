@@ -55,3 +55,5 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * https://github.com/open-mpi/ompi/issues/5599
 * public ompi-tests repository for easier sharing of testsuites among collaborators (Edgar)
 * Remove orte-dvm and redirect users to PRRTE? (Ralph)
+* PMIx/OMPI/Slurm compatibility
+  * How do we communicate all the dimensions?
