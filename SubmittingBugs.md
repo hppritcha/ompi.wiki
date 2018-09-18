@@ -55,14 +55,31 @@ Once you have submitted the initial issue, we ask that you do a few more things:
 Assigning labels are important.  If you don't assign appropriate labels, we may not see your issue.  You need to assign a label to indicate the type of bug, and optionally assign a label to indicate the severity of the issue:
 
 1. Pick one of these three labels to identify the type of issue:
-  * **Enhancement:** a request for a new feature
-  * **Bug:** a bug
-  * **Documentation:** fix something in Open MPI's documentation
+   * **Enhancement:** a request for a new feature
+   * **Bug:** a bug
+   * **Documentation:** fix something in Open MPI's documentation
 1. Pick one of these labels to assign the severity level of the bug:
-  * **Blocker:** this issue must be fixed ASAP
-  * **Critical:** this issue must be fixed before the next release
-  * **[no label at all]:** this is a "normal" severity issue
-  * **Minor:** this issue is minor/cosmetic, and should be fixed at some point, but there's no rush
+   * **Blocker:** this issue must be fixed ASAP
+   * **Critical:** this issue must be fixed before the next release
+   * **[no label at all]:** this is a "normal" severity issue
+   * **Minor:** this issue is minor/cosmetic, and should be fixed at some point, but there's no rush
+1. Set the target branch(es) to which the issue is relevant.  It is common to select more than one branch (e.g., if the branch exists in both `master` and one or more release branches).
+   * **Target: master:** This bug affects `master`
+   * **Target: v2.0.x:** This bug affects `v2.0.x`
+   * **Target: v2.x:** This bug affects `v2.x`
+   * **Target: v3.0.x:** This bug affects `v3.0.x`
+   * ...and so on
+   * These labels are important because Github only allows us to select one milestone -- even if an issue affects more than one branch (because Open MPI's milestones pretty much correspond directly to release branches).
+1. Set the state of this issue
+   * **State: Awaiting code:*** This issue has no PR / code fix submitted yet.
+   * **State: Awaiting developer information:*** Waiting for an Open MPI community developer to provide information (e.g., in a comment on this PR).
+   * **State: Awaiting user information:*** Waiting for a user (potentially the submitter) to provide information (e.g., in a comment on this PR).
+   * **State: Awaiting merge to release branches:*** The PR has been merged to `master`, but this issue is still open because corresponding PRs need to be opened and/or merged to relevant release branches (see the `Target:` labels).
+   * ***State: PR posted:*** A PR for this issue has been posted (likely to `master`), but has not been merged yet.
+   * ***State: Verification of fix:*** The issue has nominally been fixed; we're awaiting final confirmation that the fix is correct / verified.
+   * ***State: wontfix:*** It has been decided that this issue will not be fixed.
+
+Note that developers will need to manually update 'State:' labels when they reply on open issues.  This is a necessary evil; sorry.  The benefits outweigh the costs here -- the 'State:' labels helps us manage large numbers of issues over time.
 
 ### Assign a milestone
 
