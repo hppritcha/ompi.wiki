@@ -62,4 +62,4 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * And what about RM to PMIx compatibility?
   * How do we convey what this multi-dimensional variable space means to users in terms of delivered MPI features?
   * Case in point: https://github.com/open-mpi/ompi/issues/5260#issuecomment-421407400 (OMPI v3.0.x used with external PMIx 1.2.5, which resulted in some OMPI features not working).
-* Discuss memory utilization and scalability (ThomasN)
+* Discuss memory utilization/scalability (ThomasN)
