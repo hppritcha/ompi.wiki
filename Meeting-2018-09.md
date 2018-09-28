@@ -68,3 +68,5 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * Discuss [TCP multilink support](https://github.com/open-mpi/ompi-www/pull/23). What is possible, what we want to do and how can we do it.
 * Debugger transition from MPIR to PMIx
   * How to orchestrate it?
+* ABI-changing commit on master (after v4.0.x branch) which will affect future v5.0.x branch: https://github.com/open-mpi/ompi/commit/11ab621555876e3f116d65f954a6fe184ff9d522.
+  * Do we want to keep it?  It's a minor update / could easily be deferred.
