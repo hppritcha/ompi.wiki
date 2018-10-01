@@ -19,6 +19,9 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 1. Edgar Gabriel, UH
 1. Shinji Sumimoto, Fujitsu
 1. Thomas Naughton, ORNL
+1. Matias Cabral, Intel
+1. Aravind Gopalakrishnan, Intel
+1. Brian Barrett, Amazon (maybe)
 
 # Agenda items
 
@@ -70,3 +73,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * How to orchestrate it?
 * ABI-changing commit on master (after v4.0.x branch) which will affect future v5.0.x branch: https://github.com/open-mpi/ompi/commit/11ab621555876e3f116d65f954a6fe184ff9d522.
   * Do we want to keep it?  It's a minor update / could easily be deferred.
+* OFI scalable endpoints
+* Registering specialized communication functions in OFI/MTL
+  * m4 generated C code to avoid code duplication?
