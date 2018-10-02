@@ -26,6 +26,15 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 
 # Agenda items
 
+## Tues Oct 16 (to accommodate limited availability)
+
+* OFI scalable endpoints
+* Registering specialized communication functions in OFI/MTL
+  * m4 generated C code to avoid code duplication?
+* PR 5241: Add MCA param for multithread opal_progress() (George, Arm)
+  * https://github.com/open-mpi/ompi/pull/5241
+
+# To Be Scheduled
 * [4.0.x status / roadmap](https://github.com/open-mpi/ompi/wiki/4.0.x-FeatureList)
 * [5.0.x roadmap](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
 * PMIx Roadmap
@@ -56,8 +65,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * Additionally: The Mail Archive is going through some changes.  Unclear yet as to whether this will impact us or not
     * https://www.mail-archive.com/gossip@mail-archive.com/msg01586.html
   * As of 4 Sep 2018, Open MPI has $575 in our account at SPI.
-* PR 5241: Add MCA param for multithread opal_progress() (George, Arm)
-  * https://github.com/open-mpi/ompi/pull/5241
 * r2 / BTLs are initialized even when they are not used (Jeff)
   * https://github.com/open-mpi/ompi/issues/5599
 * public ompi-tests repository for easier sharing of testsuites among collaborators (Edgar)
@@ -76,6 +83,3 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * How to orchestrate it?
 * ABI-changing commit on master (after v4.0.x branch) which will affect future v5.0.x branch: https://github.com/open-mpi/ompi/commit/11ab621555876e3f116d65f954a6fe184ff9d522.
   * Do we want to keep it?  It's a minor update / could easily be deferred.
-* OFI scalable endpoints
-* Registering specialized communication functions in OFI/MTL
-  * m4 generated C code to avoid code duplication?
