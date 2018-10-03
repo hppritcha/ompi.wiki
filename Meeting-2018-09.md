@@ -28,11 +28,16 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 
 ## Tues Oct 16 (to accommodate limited availability)
 
-* OFI scalable endpoints
-* Registering specialized communication functions in OFI/MTL
-  * m4 generated C code to avoid code duplication?
+* OFI:
+     * Scalable endpoints support in MTL and BTL
+     * Registering specialized communication functions based on provider capabilities 
+         * m4 generated C code to avoid code duplication?
+     * Discussion: OFI components to set their priority based on the provider found. 
+     * OFI Common module creation. 
 * PR 5241: Add MCA param for multithread opal_progress() (George, Arm)
   * https://github.com/open-mpi/ompi/pull/5241
+* r2 / BTLs are initialized even when they are not used (Jeff)
+  * https://github.com/open-mpi/ompi/issues/5599
 
 # To Be Scheduled
 * [4.0.x status / roadmap](https://github.com/open-mpi/ompi/wiki/4.0.x-FeatureList)
@@ -65,8 +70,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * Additionally: The Mail Archive is going through some changes.  Unclear yet as to whether this will impact us or not
     * https://www.mail-archive.com/gossip@mail-archive.com/msg01586.html
   * As of 4 Sep 2018, Open MPI has $575 in our account at SPI.
-* r2 / BTLs are initialized even when they are not used (Jeff)
-  * https://github.com/open-mpi/ompi/issues/5599
 * public ompi-tests repository for easier sharing of testsuites among collaborators (Edgar)
 * Remove orte-dvm and redirect users to PRRTE? (Ralph)
 * Ralph+Jeff: discuss PMIx compatibility issues and how to communicate them
