@@ -12,7 +12,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 1. Jeff Squyres, Cisco
 1. George Bosilca, UTK
 1. Arm Thananon Patinyasakdikul, UTK
-1. Ralph Castain, Intel
 1. Andrew Friedley, Intel
 1. Geoff Paulsen, IBM
 1. Howard Pritchard, LANL
