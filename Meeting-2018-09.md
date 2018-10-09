@@ -86,3 +86,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * How to orchestrate it?
 * ABI-changing commit on master (after v4.0.x branch) which will affect future v5.0.x branch: https://github.com/open-mpi/ompi/commit/11ab621555876e3f116d65f954a6fe184ff9d522.
   * Do we want to keep it?  It's a minor update / could easily be deferred.
+* Nathan/Brian: Vader bug cleanups
+  * Want to strengthen the recent vader fixes to be fully bulletproof
+* Need vendors to reply to their issues on the github issue tracker
