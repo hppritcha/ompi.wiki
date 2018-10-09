@@ -90,3 +90,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * Want to strengthen the recent vader fixes to be fully bulletproof
 * Need vendors to reply to their issues on the github issue tracker
 * Performance optimization on OMPI/OSC/UCX multithreading
+* Should we limit the number of C compilers that can be used to compile the OMPI core (e.g., limit the amount of assembly/atomic stuff we need to support).
+  * E.g., PGI doesn't give us the guarantees we need
+  * Probably need to add some extra wrapper glue: e.g., compile OMPI core with C compiler X and use C compiler Y in `mpicc`.
+    * Are there any implications for Fortran?  Probably not, but Jeff worries that there may be some assumption(s) about LDFLAGS/LIBS (and/or other things?) such that: "if it works for the C compiler, it works for the Fortran compiler".
