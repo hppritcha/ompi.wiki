@@ -28,7 +28,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 
 ## Tues Oct 16 (to accommodate limited availability)
 
-* OFI:
+* OFI (Libfabric):
      * Scalable endpoints support in MTL and BTL
      * Registering specialized communication functions based on provider capabilities 
          * m4 generated C code to avoid code duplication?
