@@ -89,3 +89,4 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * Nathan/Brian: Vader bug cleanups
   * Want to strengthen the recent vader fixes to be fully bulletproof
 * Need vendors to reply to their issues on the github issue tracker
+* Performance optimization on OMPI/OSC/UCX multithreading
