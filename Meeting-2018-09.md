@@ -5,6 +5,8 @@
   * Tuesday: [Cisco building 2](https://goo.gl/maps/QrU1PrSaHVp) (Google Maps link)
   * Wednesday, Thursday: [Cisco building 3](https://goo.gl/maps/A16GYM1K9Ap) (Google Maps link)
 
+(yes, the "2018 09" title on this wiki page is a bit of a lie -- cope)
+
 # Attendees
 
 Please put your name on this list if you plan to attend any/all of the meeting so that Jeff can register you for a Cisco guest badge+wifi.
