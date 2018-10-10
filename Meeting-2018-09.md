@@ -22,7 +22,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 1. Thomas Naughton, ORNL
 1. Matias Cabral, Intel (16th only)
 1. Neil Spruit , Intel (16th only)
-1. Brian Barrett, Amazon (maybe)
+1. Brian Barrett, Amazon (16th only)
 1. Akshay Venkatesh, NVIDIA
 1. Xin Zhao, Mellanox
 
