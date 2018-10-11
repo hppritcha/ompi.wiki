@@ -96,3 +96,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * E.g., PGI doesn't give us the guarantees we need
   * Probably need to add some extra wrapper glue: e.g., compile OMPI core with C compiler X and use C compiler Y in `mpicc`.
     * Are there any implications for Fortran?  Probably not, but Jeff worries that there may be some assumption(s) about LDFLAGS/LIBS (and/or other things?) such that: "if it works for the C compiler, it works for the Fortran compiler".
+* Fujitsu's status
+  * Fujitsu MPI for Post-K Computer
+  * Development Status in Fujitsu
+  * QA Activity in Fujitsu
