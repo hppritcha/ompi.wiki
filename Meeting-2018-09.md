@@ -84,6 +84,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * TCP bric-a-brac:
   * Discuss [TCP multilink support](https://github.com/open-mpi/ompi-www/pull/23). What is possible, what we want to do and how can we do it.
   * Discuss [TCP multiple IP on the same interface](https://github.com/open-mpi/ompi/issues/5815). What we want to do, and how we plan to do it.
+  * [TCP BTL progress thread](https://github.com/open-mpi/ompi/issues/5902).  Does 1 IP interface vs. >1 IP interface matter?
 * Debugger transition from MPIR to PMIx
   * How to orchestrate it?
 * ABI-changing commit on master (after v4.0.x branch) which will affect future v5.0.x branch: https://github.com/open-mpi/ompi/commit/11ab621555876e3f116d65f954a6fe184ff9d522.
