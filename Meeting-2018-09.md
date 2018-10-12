@@ -102,3 +102,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * Fujitsu MPI for Post-K Computer
   * Development Status in Fujitsu
   * QA Activity in Fujitsu
+* openib: persistent error reported by multiple users
+  * https://github.com/open-mpi/ompi/issues/5914
+  * Feels like this should be easy to fix...?
