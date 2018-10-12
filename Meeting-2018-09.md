@@ -38,6 +38,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
      * OFI Common module creation. 
 * PR 5241: Add MCA param for multithread opal_progress() (George, Arm)
   * https://github.com/open-mpi/ompi/pull/5241
+* Multithreading stuff (George, Arm)
 * r2 / BTLs are initialized even when they are not used (Jeff)
   * https://github.com/open-mpi/ompi/issues/5599
 
