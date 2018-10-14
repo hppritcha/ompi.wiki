@@ -6,7 +6,7 @@
 * Cisco buildings 2 and 3 (right next to each other), San Jose, CA, USA.
   * Tuesday: [Cisco building 2](https://goo.gl/maps/QrU1PrSaHVp) (Google Maps link)
     * ***NOTE 1:*** The Tuesday meeting is immediately after the weekly Webex.  You're welcome to show up after 7:30am US Pacific to be in the Cisco conference room for the weekly Webex.
-    * ***NOTE 2:*** There is no Lobby Ambassador in Cisco building 2.  iMessage or SMS text Jeff Squyres and I'll come escort you to the meeting room.
+    * ***NOTE 2:*** There is no Lobby Ambassador in Cisco building 2.  You need to iMessage or SMS text Jeff Squyres, and I'll come escort you to the meeting room.
   * Wednesday, Thursday: [Cisco building 3](https://goo.gl/maps/A16GYM1K9Ap) (Google Maps link)
     * There is a Lobby Ambassador in Cisco building 3; they will alert me when you arrive (but iMessaging or SMS texting me wouldn't hurt, either).
 
