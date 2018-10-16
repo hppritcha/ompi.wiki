@@ -34,15 +34,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 
 ## Tues Oct 16 (to accommodate limited availability)
 
-* OFI (Libfabric):
-     * Scalable endpoints support in MTL and BTL
-     * Registering specialized communication functions based on provider capabilities 
-         * m4 generated C code to avoid code duplication?
-     * Discussion: OFI components to set their priority based on the provider found. 
-     * OFI Common module creation. 
-* PR 5241: Add MCA param for multithread opal_progress() (George, Arm)
-  * https://github.com/open-mpi/ompi/pull/5241
-* Multithreading stuff (George, Arm)
 * r2 / BTLs are initialized even when they are not used (Jeff)
   * https://github.com/open-mpi/ompi/issues/5599
 
@@ -109,3 +100,15 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * openib: persistent error reported by multiple users
   * https://github.com/open-mpi/ompi/issues/5914
   * Feels like this should be easy to fix...?
+
+## Done
+
+* OFI (Libfabric):
+     * Scalable endpoints support in MTL and BTL
+     * Registering specialized communication functions based on provider capabilities 
+         * m4 generated C code to avoid code duplication?
+     * Discussion: OFI components to set their priority based on the provider found. 
+     * OFI Common module creation. 
+* PR 5241: Add MCA param for multithread opal_progress() (George, Arm)
+  * https://github.com/open-mpi/ompi/pull/5241
+* Multithreading stuff (George, Arm)
