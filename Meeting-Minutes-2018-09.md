@@ -202,8 +202,21 @@ Please put your name on this list if you plan to attend any/all of the meeting s
     they can do a bit more work (3 lines)
   * Make 
 
-
 ## 5599 - BML initialization
+  * Conclusion, there's not a great solution for NOT initializing the
+    BTLs because of one-sided.
+      * If we did this we need an answer for what BTL to use when we
+        get there.  Right now only portal UCX have an answer for that.
+  * Also not a straightforward way for multiple components to have
+    OFI have one endpoint be shared across multiple components.
+    * Ralph says we DO have a way to Allow the OFI MTL component to
+      let the OFI BTL component know the other is using a certain
+      resource.
+      Could set a PMIx event that the other could catch.
+  * either extent libfabric / libpsm2, or write a common component
+    between ompi and opal.
+
+
 
 
 
