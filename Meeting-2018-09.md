@@ -34,7 +34,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 
 ## Any order / any day
 
-* [4.0.x status / roadmap](https://github.com/open-mpi/ompi/wiki/4.0.x-FeatureList)
 * [5.0.x roadmap](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
 * PMIx Roadmap
   * Review of v3 and v4 features
@@ -110,3 +109,4 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * Multithreading stuff (George, Arm)
 * r2 / BTLs are initialized even when they are not used (Jeff)
   * https://github.com/open-mpi/ompi/issues/5599
+* [4.0.x status / roadmap](https://github.com/open-mpi/ompi/wiki/4.0.x-FeatureList)
