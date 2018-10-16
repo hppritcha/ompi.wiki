@@ -34,7 +34,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 
 ## Tues Oct 16 (to accommodate limited availability)
 
-# OFI (Libfabric):
+## OFI (Libfabric):
 * Intel presenting some slides on OFI MTL
     * (pronounced _Oh_Ef_Eye_, or _Ooh_Fee_, or _Oh_Fie_)
     * Added support for remote CQ data.
@@ -136,7 +136,72 @@ Please put your name on this list if you plan to attend any/all of the meeting s
     * If a commit breaks master, we should revert it, or disable it
     * Doesn't shut the door to better fix / redesign later.
 
-## Multi-threaded OPAL Progress
+# Lunch
+
+## Multi-threaded OPAL Progress  
+* Arm presented some graph about ideas around multi-threaded   
+  opal_progress()
+* Old design still capped at single thread.
+   * luck based performance (threads are undeterministic)
+   * Current design performs well in oversubscribed case.
+* proposed design would be to move thread protection down to
+  component level.
+  * let every thread call opal_progress() to get the benefit of threads.
+  * can have some thread go through progress, and can have some in
+    thread pool to do tasks.
+* 1024 bytes +35% injection rate (shines at small msg, why not 1byte)
+* What can be taskify?
+  * Matching
+  * Pack, unpack
+  * Anything that does not need to be in critical section.
+* Downsides
+  * Task creation overhead.
+  * If only one thread waiting, more overhead/latency
+* What we need from components:
+  * They have to be thread safe (or disqualify with THREAD_MULTIPLE)
+* Components should not use lock in component_progress()
+  * For those not safe, can just use trylock instead.
+  * Using lock
+* Out of sequence impact
+  * receiving 
+  * MPI has a way to tell MPI not to enforce ordering
+     * Once you go multi-threaded, most of the time is then spent
+       ordering.
+     * can get 100% speed up if app doesn't need ordering (app handles
+       tags themselves).
+     * RDMA (bigger than FIFO), stalls pipelines, really bad.
+* MADNESS performance (C++, bad mem management)
+   * 5 times slower on openib btl
+  * RDMA path lose a lot of performance because of out of order seq.
+* We need to better educate users to use multiple communicators.
+  * Is this because of Communicator lock contention or seperate match space?
+     * Both.
+* What do we do today?
+  * btl modules needs lock to protect it's progress.
+* All agree that mt_opal_progress makes sense, in hopes to get better
+  injection rate.
+  * Looking for proposal on 'core' locking around btl progress functions.
+* What about the single threaded?
+  * Will affect, but should be a single thread through a trylock (~0)
+  * With this functionality, single thread can easily have multiple
+    progress threads.
+* WORK Phases:
+  1. mca param # threads allowed in opal_progress, default: 1
+    * Also means changing opal_progress() to be multi-threaded.
+    * ARM will PR
+  1. Arm provides recommendation(s)
+  1. maintainers update components w giant trylock().
+     * Any component that registers a progress function needs this
+       trylock()
+     * libnbc as well?  (libnbc already does this sort of)
+     * Everyone should do this, should be very simple.
+  1. maintainers update components to make use of multiple contexts.
+  1. Argue about default of mca param > 1
+* End Goal:
+  * If components want to take advantage of multi-threaded progress,
+    they can do a bit more work (3 lines)
+  * Make 
+
 
 ## 5599 - BML initialization
 
