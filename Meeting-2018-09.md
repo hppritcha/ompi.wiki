@@ -32,11 +32,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 
 # Agenda items
 
-## Tues Oct 16 (to accommodate limited availability)
-
-* r2 / BTLs are initialized even when they are not used (Jeff)
-  * https://github.com/open-mpi/ompi/issues/5599
-
 ## Any order / any day
 
 * [4.0.x status / roadmap](https://github.com/open-mpi/ompi/wiki/4.0.x-FeatureList)
@@ -113,3 +108,5 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * PR 5241: Add MCA param for multithread opal_progress() (George, Arm)
   * https://github.com/open-mpi/ompi/pull/5241
 * Multithreading stuff (George, Arm)
+* r2 / BTLs are initialized even when they are not used (Jeff)
+  * https://github.com/open-mpi/ompi/issues/5599
