@@ -414,6 +414,18 @@ PROPOSAL:
   * Lower level thought this error is critical,
     but higher level didn't think it was a critical error, because it can try
     other approaches.
+* Questions for PMIx
+  * Error runtime for pmix
+  * What about a tool that queries capability
+* What PMIx functionality won't work?  May not be that much.
+  * MPI_Comm_spawn - Spawn
+  * MPI_Connect
+  * Events - PMIx doesn't support this.
+* Need to find a use case, and drive that home.
+* Requirement is to identify where the error came from, and any additional
+  description along the way, all the way back up to MPI.
+
+
 
 =====
 
