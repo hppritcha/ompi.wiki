@@ -365,6 +365,9 @@ PROPOSAL:
 * It will still check external first. and then build the internal
   pieces that don't exist.
 
+* Should we publish Open MPI release tarballs to https://github.com/open-mpi/ompi/releases?
+  * Per https://github.com/open-mpi/ompi/issues/5604, I posted a bunch of "Official releases aren't here..." on the github releases page.
+  * We all agreed.  This is exactly the right amount of no work.
 
 
 
@@ -381,8 +384,6 @@ PROPOSAL:
   * See https://docs.google.com/document/d/1VwqUVAhkeJt7PmaQCBQpUXBYdy9Elg5m-TBzY-6lLQY/edit
   * Should we remove ORTE from the Open MPI repo and make it a separate project?
   * How do we resolve the "one package" philosophy we have embraced from day one?
-* Should we publish Open MPI release tarballs to https://github.com/open-mpi/ompi/releases?
-  * Per https://github.com/open-mpi/ompi/issues/5604, I posted a bunch of "Official releases aren't here..." on the github releases page.
 * Mail service (mailman, etc.) discussion - here are the lists we could consolidate down to:
   * OMPI core
   * OMPI devel/packagers
