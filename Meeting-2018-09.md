@@ -40,14 +40,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * Outline changes in OMPI required to support them
   * Outline changes for minimizing footprint (modex pointers instead of copies)
   * Decide which features OMPI wants to use
-* PMIx as "first class" citizen?
-  * Shall we remove the OPAL pmix framework and directly call PMIx functions?
-    * Require all with non-PMIx environments to provide a plugin that implements PMIx functions with their non-PMIx library
-    * In other words, invert the current approach that abstracted all PMIx-related interfaces
-* ORTE support model
-  * See https://docs.google.com/document/d/1VwqUVAhkeJt7PmaQCBQpUXBYdy9Elg5m-TBzY-6lLQY/edit
-  * Should we remove ORTE from the Open MPI repo and make it a separate project?
-  * How do we resolve the "one package" philosophy we have embraced from day one?
 * Should we publish Open MPI release tarballs to https://github.com/open-mpi/ompi/releases?
   * Per https://github.com/open-mpi/ompi/issues/5604, I posted a bunch of "Official releases aren't here..." on the github releases page.
 * Mail service (mailman, etc.) discussion - here are the lists we could consolidate down to:
@@ -111,3 +103,11 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * E.g., PGI doesn't give us the guarantees we need
   * Probably need to add some extra wrapper glue: e.g., compile OMPI core with C compiler X and use C compiler Y in `mpicc`.
     * Are there any implications for Fortran?  Probably not, but Jeff worries that there may be some assumption(s) about LDFLAGS/LIBS (and/or other things?) such that: "if it works for the C compiler, it works for the Fortran compiler".
+* PMIx as "first class" citizen?
+  * Shall we remove the OPAL pmix framework and directly call PMIx functions?
+    * Require all with non-PMIx environments to provide a plugin that implements PMIx functions with their non-PMIx library
+    * In other words, invert the current approach that abstracted all PMIx-related interfaces
+* ORTE support model
+  * See https://docs.google.com/document/d/1VwqUVAhkeJt7PmaQCBQpUXBYdy9Elg5m-TBzY-6lLQY/edit
+  * Should we remove ORTE from the Open MPI repo and make it a separate project?
+  * How do we resolve the "one package" philosophy we have embraced from day one?
