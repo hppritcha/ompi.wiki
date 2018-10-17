@@ -40,8 +40,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * Outline changes in OMPI required to support them
   * Outline changes for minimizing footprint (modex pointers instead of copies)
   * Decide which features OMPI wants to use
-* Should we publish Open MPI release tarballs to https://github.com/open-mpi/ompi/releases?
-  * Per https://github.com/open-mpi/ompi/issues/5604, I posted a bunch of "Official releases aren't here..." on the github releases page.
 * Mail service (mailman, etc.) discussion - here are the lists we could consolidate down to:
   * OMPI core
   * OMPI devel/packagers
@@ -56,7 +54,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
     * https://www.mail-archive.com/gossip@mail-archive.com/msg01586.html
   * As of 4 Sep 2018, Open MPI has $575 in our account at SPI.
 * public ompi-tests repository for easier sharing of testsuites among collaborators (Edgar)
-* Remove orte-dvm and redirect users to PRRTE? (Ralph)
 * Ralph+Jeff: discuss PMIx compatibility issues and how to communicate them
   * https://pmix.org/support/faq/how-does-pmix-work-with-containers/ addresses (some of) PMIx-to-PMIx compatibility issues.
   * But what about OMPI to PMIx compatibility?
@@ -68,11 +65,8 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * How to orchestrate it?
 * ABI-changing commit on master (after v4.0.x branch) which will affect future v5.0.x branch: https://github.com/open-mpi/ompi/commit/11ab621555876e3f116d65f954a6fe184ff9d522.
   * Do we want to keep it?  It's a minor update / could easily be deferred.
-* Nathan/Brian: Vader bug cleanups
-  * Want to strengthen the recent vader fixes to be fully bulletproof
 * Need vendors to reply to their issues on the github issue tracker
 * Mellanox/Xin: Performance optimization on OMPI/OSC/UCX multithreading
-
 * Fujitsu's status
   * Fujitsu MPI for Post-K Computer
   * Development Status in Fujitsu
@@ -80,6 +74,11 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * openib: persistent error reported by multiple users
   * https://github.com/open-mpi/ompi/issues/5914
   * Feels like this should be easy to fix...?
+
+## Didn't get to
+
+* Nathan/Brian: Vader bug cleanups
+  * Want to strengthen the recent vader fixes to be fully bulletproof
 
 ## Done
 
@@ -111,3 +110,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * See https://docs.google.com/document/d/1VwqUVAhkeJt7PmaQCBQpUXBYdy9Elg5m-TBzY-6lLQY/edit
   * Should we remove ORTE from the Open MPI repo and make it a separate project?
   * How do we resolve the "one package" philosophy we have embraced from day one?
+* Should we publish Open MPI release tarballs to https://github.com/open-mpi/ompi/releases?
+  * Per https://github.com/open-mpi/ompi/issues/5604, I posted a bunch of "Official releases aren't here..." on the github releases page.
+* Remove orte-dvm and redirect users to PRRTE? (Ralph)
