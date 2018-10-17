@@ -425,7 +425,33 @@ PROPOSAL:
 * Requirement is to identify where the error came from, and any additional
   description along the way, all the way back up to MPI.
 
+## public ompi-tests repository for easier sharing of testsuites among collaborators (Edgar)
+* originally ompi-tests repo was private because we didn't know where they
+  came from (and if we have redistribution rights)
+  * Move the _known safe_ things to a new repo that is public.
+  * Edgar developed some tests that are clearly ours.
+* Lets make a new public repo called 'tests' under 'open-mpi' group.
+  * Edgar had one project that could be released
+     * Latency test suite
+     * ompi2 test suite
+  * Needs a LICENSE
+  * May want a release cycles.
+  * may want two repos (to be checked out seperately) Edgar will think about.
 
+## Discuss memory utilization/scalability (ThomasN)
+* Thomas N has been on Oak Ridge National Lab ECP (Exascale Computing Project)
+* Scope and objectives:
+   - want to minimize memory usage per rank.
+   - using Tao for these.
+   - Small patch to easily instrument OPAL for memory tracking.
+   - opal_object - and a few spots get variable name, total size, and count.
+   - subsctructures - like proc_t and how much of that is from the group_t.
+* Example profiling run:
+` mpirun -np 2 tau_exec -T mpi.pdt ./a.out`
+
+# Lunch
+
+## Mellanox/Xin: Performance optimization on OMPI/OSC/UCX multithreading
 
 =====
 
@@ -453,9 +479,7 @@ PROPOSAL:
   * Additionally: The Mail Archive is going through some changes.  Unclear yet as to whether this will impact us or not
     * https://www.mail-archive.com/gossip@mail-archive.com/msg01586.html
   * As of 4 Sep 2018, Open MPI has $575 in our account at SPI.
-* public ompi-tests repository for easier sharing of testsuites among collaborators (Edgar)
 * Remove orte-dvm and redirect users to PRRTE? (Ralph)
-* Discuss memory utilization/scalability (ThomasN)
 * Debugger transition from MPIR to PMIx
   * How to orchestrate it?
 * ABI-changing commit on master (after v4.0.x branch) which will affect future v5.0.x branch: https://github.com/open-mpi/ompi/commit/11ab621555876e3f116d65f954a6fe184ff9d522.
@@ -463,7 +487,6 @@ PROPOSAL:
 * Nathan/Brian: Vader bug cleanups
   * Want to strengthen the recent vader fixes to be fully bulletproof
 * Need vendors to reply to their issues on the github issue tracker
-* Mellanox/Xin: Performance optimization on OMPI/OSC/UCX multithreading
 * Fujitsu's status
   * Fujitsu MPI for Post-K Computer
   * Development Status in Fujitsu
