@@ -53,13 +53,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * Additionally: The Mail Archive is going through some changes.  Unclear yet as to whether this will impact us or not
     * https://www.mail-archive.com/gossip@mail-archive.com/msg01586.html
   * As of 4 Sep 2018, Open MPI has $575 in our account at SPI.
-* public ompi-tests repository for easier sharing of testsuites among collaborators (Edgar)
-* Ralph+Jeff: discuss PMIx compatibility issues and how to communicate them
-  * https://pmix.org/support/faq/how-does-pmix-work-with-containers/ addresses (some of) PMIx-to-PMIx compatibility issues.
-  * But what about OMPI to PMIx compatibility?
-  * And what about RM to PMIx compatibility?
-  * How do we convey what this multi-dimensional variable space means to users in terms of delivered MPI features?
-  * Case in point: https://github.com/open-mpi/ompi/issues/5260#issuecomment-421407400 (OMPI v3.0.x used with external PMIx 1.2.5, which resulted in some OMPI features not working).
 * Discuss memory utilization/scalability (ThomasN)
 * Debugger transition from MPIR to PMIx
   * How to orchestrate it?
@@ -113,3 +106,10 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * Should we publish Open MPI release tarballs to https://github.com/open-mpi/ompi/releases?
   * Per https://github.com/open-mpi/ompi/issues/5604, I posted a bunch of "Official releases aren't here..." on the github releases page.
 * Remove orte-dvm and redirect users to PRRTE? (Ralph)
+* public ompi-tests repository for easier sharing of testsuites among collaborators (Edgar)
+* Ralph+Jeff: discuss PMIx compatibility issues and how to communicate them
+  * https://pmix.org/support/faq/how-does-pmix-work-with-containers/ addresses (some of) PMIx-to-PMIx compatibility issues.
+  * But what about OMPI to PMIx compatibility?
+  * And what about RM to PMIx compatibility?
+  * How do we convey what this multi-dimensional variable space means to users in terms of delivered MPI features?
+  * Case in point: https://github.com/open-mpi/ompi/issues/5260#issuecomment-421407400 (OMPI v3.0.x used with external PMIx 1.2.5, which resulted in some OMPI features not working).
