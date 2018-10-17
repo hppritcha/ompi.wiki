@@ -382,6 +382,38 @@ PROPOSAL:
 * do need our own errors.
 * Intended for Open MPI v5.0 1st half of 2019
 
+## discuss PMIx compatibility issues and how to communicate them
+* https://pmix.org/support/faq/how-does-pmix-work-with-containers/ addresses (some of) PMIx-to-PMIx compatibility issues.
+  * But what about OMPI to PMIx compatibility?
+  * And what about RM to PMIx compatibility?
+  * How do we convey what this multi-dimensional variable space means to users in terms of delivered MPI features?
+  * Case in point: https://github.com/open-mpi/ompi/issues/5260#issuecomment-421407400 (OMPI v3.0.x used with external PMIx 1.2.5, which resulted in some OMPI features not working).
+* At least three dimentions:
+  1. What does OMPI support and do?
+  1. What does PMIx client support and do?
+  1. What does PMIx server support and do?
+* Giant rat-hole of issues.
+* OMPI can choose which versions of PMIx OMPI will support.
+* Would like to know WHAT failed, and WHY it failed in that mode.
+   * Not just SLURM failed MPI_Comm_spawn.
+   * But SLURM failed _BECAUSE_ it was configured like.
+* Probably easier to do this at error gathering at end, rather than begining
+* Does PMIx have "WHO" is resource provider info?
+   * Artem (Ralph proxy) not now, but could add key/value,
+     without change in standard.
+   * This would be optional, so it wouldn't change the standard.
+* DONT MAKE THIS OPTIONAL!  This is why things are so _hard!_
+   * Mellanox has this problem also (not sure what names of some keys are)
+   * Places in PMIx standard which are obscure in some way.
+* Static capabilities we know at the begiing of time, we can put things in
+  and reference when we fail.
+* Dynamic capabilities are harder.
+* Error reporting to the user is _IMPORTANT_.
+* Scientists need error messages that they can understand what to do, and who to talk to.
+* Jeff showed Josh's _Opal_SOS_ - returned an error code at each level.
+  * Lower level thought this error is critical,
+    but higher level didn't think it was a critical error, because it can try
+    other approaches.
 
 =====
 
@@ -411,12 +443,6 @@ PROPOSAL:
   * As of 4 Sep 2018, Open MPI has $575 in our account at SPI.
 * public ompi-tests repository for easier sharing of testsuites among collaborators (Edgar)
 * Remove orte-dvm and redirect users to PRRTE? (Ralph)
-* Ralph+Jeff: discuss PMIx compatibility issues and how to communicate them
-  * https://pmix.org/support/faq/how-does-pmix-work-with-containers/ addresses (some of) PMIx-to-PMIx compatibility issues.
-  * But what about OMPI to PMIx compatibility?
-  * And what about RM to PMIx compatibility?
-  * How do we convey what this multi-dimensional variable space means to users in terms of delivered MPI features?
-  * Case in point: https://github.com/open-mpi/ompi/issues/5260#issuecomment-421407400 (OMPI v3.0.x used with external PMIx 1.2.5, which resulted in some OMPI features not working).
 * Discuss memory utilization/scalability (ThomasN)
 * Debugger transition from MPIR to PMIx
   * How to orchestrate it?
