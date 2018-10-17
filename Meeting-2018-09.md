@@ -110,6 +110,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * Discuss memory utilization/scalability (ThomasN)
 * Mellanox/Xin: Performance optimization on OMPI/OSC/UCX multithreading
 * Fujitsu's status
-  * Fujitsu MPI for Post-K Computer
-  * Development Status in Fujitsu
+  * [Fujitsu MPI](https://github.com/open-mpi/ompi/wiki/Meeting-2018-10-attachments/20181016_Fujitsu-OMPI-Dev-Meeting.pdf) for Post-K Computer
+  * Development Status in Fujitsu [Going ARM](https://github.com/open-mpi/ompi/wiki/Meeting-2018-10-attachments/2018-09-Going-ARM-WS-Fujitsu-1.pdf)
   * QA Activity in Fujitsu
