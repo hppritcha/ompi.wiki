@@ -139,7 +139,9 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 # Lunch
 
 ## Multi-threaded OPAL Progress  
-* Arm presented some graph about ideas around multi-threaded   
+* PR 5241: Add MCA param for multithread opal_progress() (George, Arm)
+  * https://github.com/open-mpi/ompi/pull/5241
+* Arm presented some graph about ideas around multi-threaded
   opal_progress()
 * Old design still capped at single thread.
    * luck based performance (threads are undeterministic)
@@ -203,6 +205,8 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * Make 
 
 ## 5599 - BML initialization
+* r2 / BTLs are initialized even when they are not used (Jeff)
+  * https://github.com/open-mpi/ompi/issues/5599
   * Conclusion, there's not a great solution for NOT initializing the
     BTLs because of one-sided.
       * If we did this we need an answer for what BTL to use when we
@@ -216,29 +220,163 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * either extent libfabric / libpsm2, or write a common component
     between ompi and opal.
 
+## [4.0.x status / roadmap](https://github.com/open-mpi/ompi/wiki/4.0.x-FeatureList)
+   * RC tomorrow
+   * Release Monday!
+   * Nathan just filed 5889 blocker.
+
+## TCP bric-a-brac:
+  * Discuss [TCP multilink support](https://github.com/open-mpi/ompi-www/pull/23). What is possible, what we want to do and how can we do it.
+     * Amazon signed up to do this, but might not happen until Q1 2019
+  * Discuss [TCP multiple IP on the same interface](https://github.com/open-mpi/ompi/issues/5815). What we want to do, and how we plan to do it.
+     * Right now if you have both IPv4 AND IPv6, only publish the IPv6
+       if they have IPv6 enabled on all nodes.
+     * Everyone's happy with this current behavior.
+  * [TCP BTL progress thread](https://github.com/open-mpi/ompi/issues/5902).  Does 1 IP interface vs. >1 IP interface matter?
+     * Discussed this morning. 
+
+## C compiler discussion
+* ISSUE:  Vader hit some bugs where compilers were ripping a 32bit
+     write into two different 16bit writes.
+* If you read the linux doc on evil things the compilers do.
+* Linux has some macros WRITE_ONCE, READ_ONCE, ACCESS_ONCE.
+  But the macro only works for gcc (> v4.1), llvm, and/or intelcc
+   * Not sure if this is just a temporary measure until we have C11
+     compilant compilers.
+* Should we limit the number of C compilers that can be used to compile the OMPI core (e.g., limit the amount of assembly/atomic stuff we need to support).
+  * E.g., PGI doesn't give us the guarantees we need
+  * Probably need to add some extra wrapper glue: e.g., compile OMPI core with C compiler X and use C compiler Y in `mpicc`.
+    * Are there any implications for Fortran?  Probably not, but Jeff worries that there may be some assumption(s) about LDFLAGS/LIBS (and/or other things?) such that: "if it works for the C compiler, it works for the Fortran compiler".
+* Decided to require compilers that can correctly guarantee
+  WRITE_ONCE, READ_ONCE, and ACCESS_ONCE macro
+* xlC does not guarantee and so can't compile Open MPI core.
+* Brian and Nathan will sort out who will do this work on master for
+  next release from master.
+* Will clearly state which dirs to be compiled with core, and what a
+  compiler needs to do to comiple the 'core'.
+* essentially configurey will ask fore 'core' compiler and 'main'
+  compiler.
+
+## PMIx as "first class" citizen?
+* Shall we remove the OPAL pmix framework and directly call PMIx functions?
+    * Require all with non-PMIx environments to provide a plugin that implements PMIx functions with their non-PMIx library
+    * In other words, invert the current approach that abstracted all PMIx-related interfaces.
+* Why does Open MPI need to know about pmix server code?
+    * Only reason it's here, is because of the OPAL abstraction layer.
+    * Coming into the abstraction layer, because you're coming in with
+      Opal types, and need to convert to pmix APIs.
+* Howard thought we'd already decided to just call PMIx directly.
+* And that this would be part of the same issue.
+
+* In the absence of ORTE, then have to download and use install PRTE 
+  and build it and do a LAMBOOT style.
+* LAMBOOT - could be buried under an mpirun like wrapper.
+* Engineering efforts?
+   1. Making mpirun hide PRTE - Ralph says it's pretty trivial 
+      (he has something similar in PRTE)
+   1. Would have a seperate "project" for this, and a number of ways
+      to do this.
+* It is another piece with a different release schedule, and with
+  different release goals.  May be broader than what Open MPI needs.
+* If PMIx adds a new 
+* New features coming down the road:
+   * Groups (part of sessions)
+   * Networking support in PMIx, but dont have a way to take advantage
+     of in OMPI.
+   * Containers.
+* About 4 or 5 things in next 6 months.
+* Ralph is having a talk at super computing about user's applications
+  using PMIx directly.  And more users will want to use this.
+* Is there a way a user who linked against pmix intercept our MODEX?
+* MODEX is special, but nothing stops a user from also getting a
+  callback on ceratin PMIx events.
+* If we get rid of opal wrappers that call PMIx, does that concern us
+  for future maintainability?
+  * No, that was done back when we had to support multiple things,
+    PMI1 and PMI2, and SLURM, etc.
+* If we did this, we the Open MPI community would expect PMIx to
+  behave as an interface, like we do with MPI interface.
+  * PMIx has made that promice, and now this is why they have PMIx
+    standard.
+* Following the shared library versioning, and API promices PMIx is
+  then in same boat as hwloc, libevent, etc.
+* Why not make hwloc and libevent 1st class citizens.
+* Talk about getting rid of libevent.
+  * Next time do the work for libevent, we might consider move it UP 
+    to top level 3rdLevel directory.
+  * Take a look at opal hwloc in PRTE.
+     * We don't have an hwloc object, it's just a name translation.
+     * We just call opal_hwloc...
+     * part we have to retain, we define binding policies in
+     * PRTE doesn't have imbedded hwloc.  All the base functions are
+       pulled into opal_hwloc
+  * Ralph also has an opal event directory in PRTE.
+  * In PRTE there is no abstractions
+  * Oh wait, There *IS* and opal_pmix in PRTE, since there's some
+    conversions in there.
+     * Howard is taking a look at this.
+* Discussion expanded from just PMIx to also direct calling hwloc and
+  libevent.
+  * Orte pushes events into libevent as a way to sequence them.
+    In a very large system, if you don't do things correctly, you can
+    see this.
+    * PMIx has been getting out of that habit and so everything's okay.
+* hwloc not much work.
+* pmix side would need to do translation.  (Error codes can't get rid
+  of, no way we can line up those error codes).
+  * PMIx_info_ts - nice to get rid of doing these translations.
+  * Easy for Ralph to update, since he's already done this in PRTE.
+* Difficulty - How do you deal with differences in version levels?
+  * Easy for compile time differences.  It either builds or doesn't.
+  * Runtime differences in PMIx support is more difficult.
+  * Example: Build OMPI against PMIx v4.0, but then RUN with v3.0
+             Linker should fail at runtime, if .so versioning is
+             done correctly.
+* What do we do with SLRUM PMIx (16.05 first), and ALPS PMI?
+  * Is there one for ALPs?   No, but no reason they couldn't 
+    implement PMIx.  They will support the launch mechnaism
+    at least.
+* If we do this for OMPI v5.0, and you still want to run under an
+  older SLURM, user _COULD_ launch PRTE_BOOT in their SLURM
+PROPOSAL:
+1. Remove ORTE
+1. Remove RTE layer?
+1. Add PRTE
+1. Modify mpirun / prterun - see if there's an existing PMIx server,
+   if not auto PRTE_BOOT the PRTE daemons, and then launch.
+* PRTE would _HAVE_ to go to formal release
+* Any components in ORTE not in PRTE.
+* QUESTION: could mpirun act like a wrapper around srun?
+   * No, but we could look at that.
+   * Does SLURM support spawn?
+   * If it did, could just call PMIx_Spawn, and let slurm launch the
+     PMIx daemon.
+* This will destroy years of power point slides.
+* OMPI layer will just call PMIx.
+* Not THAT much work, because we don't have to change the ORTE side.
+* Howard is going to remove bfo component (removes a trouble spot)
+* Howard (ECP) in January timeframe.
+* Are we going to redistribute PRTE?
+   * Yes, It's got same license as Open MPI.
+* Ralph moves hwloc and libevent up.
+   * Some things that needs translation
+   * But Don't do name shifting.
+   * Want to see where the glue goes.
+* It will still check external first. and then build the internal
+  pieces that don't exist.
 
 
 
 
 =====
-* PR 5241: Add MCA param for multithread opal_progress() (George, Arm)
-  * https://github.com/open-mpi/ompi/pull/5241
-* Multithreading stuff (George, Arm)
-* r2 / BTLs are initialized even when they are not used (Jeff)
-  * https://github.com/open-mpi/ompi/issues/5599
 
 # To Be Scheduled
-* [4.0.x status / roadmap](https://github.com/open-mpi/ompi/wiki/4.0.x-FeatureList)
 * [5.0.x roadmap](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
 * PMIx Roadmap
   * Review of v3 and v4 features
   * Outline changes in OMPI required to support them
   * Outline changes for minimizing footprint (modex pointers instead of copies)
   * Decide which features OMPI wants to use
-* PMIx as "first class" citizen?
-  * Shall we remove the OPAL pmix framework and directly call PMIx functions?
-    * Require all with non-PMIx environments to provide a plugin that implements PMIx functions with their non-PMIx library
-    * In other words, invert the current approach that abstracted all PMIx-related interfaces
 * ORTE support model
   * See https://docs.google.com/document/d/1VwqUVAhkeJt7PmaQCBQpUXBYdy9Elg5m-TBzY-6lLQY/edit
   * Should we remove ORTE from the Open MPI repo and make it a separate project?
@@ -267,10 +405,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * How do we convey what this multi-dimensional variable space means to users in terms of delivered MPI features?
   * Case in point: https://github.com/open-mpi/ompi/issues/5260#issuecomment-421407400 (OMPI v3.0.x used with external PMIx 1.2.5, which resulted in some OMPI features not working).
 * Discuss memory utilization/scalability (ThomasN)
-* TCP bric-a-brac:
-  * Discuss [TCP multilink support](https://github.com/open-mpi/ompi-www/pull/23). What is possible, what we want to do and how can we do it.
-  * Discuss [TCP multiple IP on the same interface](https://github.com/open-mpi/ompi/issues/5815). What we want to do, and how we plan to do it.
-  * [TCP BTL progress thread](https://github.com/open-mpi/ompi/issues/5902).  Does 1 IP interface vs. >1 IP interface matter?
 * Debugger transition from MPIR to PMIx
   * How to orchestrate it?
 * ABI-changing commit on master (after v4.0.x branch) which will affect future v5.0.x branch: https://github.com/open-mpi/ompi/commit/11ab621555876e3f116d65f954a6fe184ff9d522.
@@ -279,10 +413,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * Want to strengthen the recent vader fixes to be fully bulletproof
 * Need vendors to reply to their issues on the github issue tracker
 * Mellanox/Xin: Performance optimization on OMPI/OSC/UCX multithreading
-* Should we limit the number of C compilers that can be used to compile the OMPI core (e.g., limit the amount of assembly/atomic stuff we need to support).
-  * E.g., PGI doesn't give us the guarantees we need
-  * Probably need to add some extra wrapper glue: e.g., compile OMPI core with C compiler X and use C compiler Y in `mpicc`.
-    * Are there any implications for Fortran?  Probably not, but Jeff worries that there may be some assumption(s) about LDFLAGS/LIBS (and/or other things?) such that: "if it works for the C compiler, it works for the Fortran compiler".
 * Fujitsu's status
   * Fujitsu MPI for Post-K Computer
   * Development Status in Fujitsu
@@ -290,3 +420,5 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 * openib: persistent error reported by multiple users
   * https://github.com/open-mpi/ompi/issues/5914
   * Feels like this should be easy to fix...?
+
+
