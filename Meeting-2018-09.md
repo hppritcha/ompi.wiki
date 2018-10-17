@@ -53,17 +53,11 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * Additionally: The Mail Archive is going through some changes.  Unclear yet as to whether this will impact us or not
     * https://www.mail-archive.com/gossip@mail-archive.com/msg01586.html
   * As of 4 Sep 2018, Open MPI has $575 in our account at SPI.
-* Discuss memory utilization/scalability (ThomasN)
 * Debugger transition from MPIR to PMIx
   * How to orchestrate it?
 * ABI-changing commit on master (after v4.0.x branch) which will affect future v5.0.x branch: https://github.com/open-mpi/ompi/commit/11ab621555876e3f116d65f954a6fe184ff9d522.
   * Do we want to keep it?  It's a minor update / could easily be deferred.
 * Need vendors to reply to their issues on the github issue tracker
-* Mellanox/Xin: Performance optimization on OMPI/OSC/UCX multithreading
-* Fujitsu's status
-  * Fujitsu MPI for Post-K Computer
-  * Development Status in Fujitsu
-  * QA Activity in Fujitsu
 * openib: persistent error reported by multiple users
   * https://github.com/open-mpi/ompi/issues/5914
   * Feels like this should be easy to fix...?
@@ -113,3 +107,9 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * And what about RM to PMIx compatibility?
   * How do we convey what this multi-dimensional variable space means to users in terms of delivered MPI features?
   * Case in point: https://github.com/open-mpi/ompi/issues/5260#issuecomment-421407400 (OMPI v3.0.x used with external PMIx 1.2.5, which resulted in some OMPI features not working).
+* Discuss memory utilization/scalability (ThomasN)
+* Mellanox/Xin: Performance optimization on OMPI/OSC/UCX multithreading
+* Fujitsu's status
+  * Fujitsu MPI for Post-K Computer
+  * Development Status in Fujitsu
+  * QA Activity in Fujitsu
