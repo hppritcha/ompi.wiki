@@ -453,15 +453,36 @@ PROPOSAL:
 
 ## Mellanox/Xin: Performance optimization on OMPI/OSC/UCX multithreading
 
-=====
+## [5.0.x roadmap](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
+* SCHEDULE: Aiming for next summer (2019)
+* George will cleanup checkpoint restart
+* C++ gone
+* PRTE change
+* Will NOT remove `--enable-mpi1-compat`  or TKR version of `use mpi` module.
+* WILL put the TKR version of `use mpi` module under some new 
+  `--enable-SOMETHING` configury flag.
+   Geoff Paulsen will get with Jeff Squyres and do this
+* Remove RoCE and iWARP support
+  * Does UCX still work on older things?  - Yes new emulation handles it
+    except for very minor differences.
+  * We didn't do this in Open MPI v4.0.0 because libfabric v1.7 was AFTER
+    Open MPI v4.0.0
+  * We WILL remove openib btl for v5.0
+  * We do NOT need an iWARP (or ROCE) btl, UCX or Libfabric are fine.
+* So, This all means no v4.1.x
+* OMPIO automicity levels
+* OMPIO external 32
 
-# To Be Scheduled
-* [5.0.x roadmap](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
-* PMIx Roadmap
+
+## PMIx Roadmap
   * Review of v3 and v4 features
   * Outline changes in OMPI required to support them
   * Outline changes for minimizing footprint (modex pointers instead of copies)
   * Decide which features OMPI wants to use
+
+=====
+
+# To Be Scheduled
 * ORTE support model
   * See https://docs.google.com/document/d/1VwqUVAhkeJt7PmaQCBQpUXBYdy9Elg5m-TBzY-6lLQY/edit
   * Should we remove ORTE from the Open MPI repo and make it a separate project?
