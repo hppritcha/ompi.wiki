@@ -369,6 +369,18 @@ PROPOSAL:
   * Per https://github.com/open-mpi/ompi/issues/5604, I posted a bunch of "Official releases aren't here..." on the github releases page.
   * We all agreed.  This is exactly the right amount of no work.
 
+=====
+# Wednesday
+## Summarize PMIx first class citizen
+* Ompi will call PMIx directly without opal wrappers.
+* Non-PMIx approaches will need to provide PMIx translations
+   * For example PMI or PMI2
+* rip out ORTE
+* use released PRTE
+* mpirun would wrap prte_boot and boot it up launch, and shut down.
+* No name space shifting.
+* do need our own errors.
+* Intended for Open MPI v5.0 1st half of 2019
 
 
 =====
