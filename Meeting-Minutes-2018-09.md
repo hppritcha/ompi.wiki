@@ -449,12 +449,24 @@ PROPOSAL:
 * Example profiling run:
 ` mpirun -np 2 tau_exec -T mpi.pdt ./a.out`
 
+## Fujitsu's status
+  * Fujitsu MPI for Post-K Computer
+  * Development Status in Fujitsu
+  * QA Activity in Fujitsu
+
 # Lunch
 
 ## Mellanox/Xin: Performance optimization on OMPI/OSC/UCX multithreading
 
+## Need vendors to reply to their issues on the github issue tracker
+* Open MPI really _NEEDS_ vendors to check for new issues.
+
+
 ## [5.0.x roadmap](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
 * SCHEDULE: Aiming for next summer (2019)
+* ABI-changing commit on master (after v4.0.x branch) which will affect future v5.0.x branch: https://github.com/open-mpi/ompi/commit/11ab621555876e3f116d65f954a6fe184ff9d522.
+  * Do we want to keep it?  It's a minor update / could easily be deferred.
+  * Keep it on master, since v5.0.x will be next master release mid-late 2019
 * George will cleanup checkpoint restart
 * C++ gone
 * PRTE change
@@ -476,18 +488,54 @@ PROPOSAL:
 
 ## PMIx Roadmap
   * Review of v3 and v4 features
+     * v3 has shipped, in OMPI v4.0.0
+     * allows the scheduler/launcher to request a payload for PMIx that includes
+       whatever info you want.
+     * For example will pickup env variables in plugins and forward along.
+     * Can ask it to assign networking resources.
+     * PMIx puts all of this into the payload.  Launch message carries it along
+       to pmix daemons on the remote nodes, that knows how to pull out it's  
+       pieces.
+     * All preliminary work to take advantage of this, is in Open MPI.
+     * `pnet` framework has skeleton to use this.
+     * Tool support for IO forwarding in v3
+  * v4 - Howard
+     * v4 includes the network topology graph, and provide a graph
+       Right now, only doing it for Omnipath.
+     * Two ways to get this data:
+       1. pmixd query hwloc, and push it back up to head node, and wire up
+          and send back down 'roll up' meathod - doesn't get switches
+          * believe this appraoch only gets physical not virtual
+       1. Query the subnetmanager.
+  * Still talking about pointers to data, rather than copies of data.  not sure
+    if this will make PMIx v4
   * Outline changes in OMPI required to support them
+     * If we follow up where PMIx symbols are exposed
   * Outline changes for minimizing footprint (modex pointers instead of copies)
   * Decide which features OMPI wants to use
+* Are there potential problems with users making pmix calls on same namespace
+  as MPI?
+   * Only thing we could think of is if user's app compiled against a different
+     version of pmix.
+* Released the formal v2.0 standard.
+* Have a v3.0 draft standard sometime end of month.
 
-=====
 
-# To Be Scheduled
-* ORTE support model
-  * See https://docs.google.com/document/d/1VwqUVAhkeJt7PmaQCBQpUXBYdy9Elg5m-TBzY-6lLQY/edit
-  * Should we remove ORTE from the Open MPI repo and make it a separate project?
-  * How do we resolve the "one package" philosophy we have embraced from day one?
-* Mail service (mailman, etc.) discussion - here are the lists we could consolidate down to:
+## Debugger transition from MPIR to PMIx
+* How to orchestrate it?
+  * PRTE doesn't support MPIR.
+  * Publicly said:
+     * deprecate warning in mid-late 2018
+     * remove MPIR in mid-late 2019  (lines up nicely with move to PRTE change)
+  * If someone sets MPIR, can print a message to SHOW HELP
+     * mpirun has a function that checks the "being debugged" flag (defaults 0)
+     * `MPIR_being_debugged`
+     * Ralph will put a show-help message, Jeff will edit PR
+     * Will get this Deprecation warning into v4.0.0 in next few days.
+
+## Mail service (mailman, etc.) discussion - here are the lists we could consolidate down to:
+* Something happened in August where building was struck by lighting in basement
+* no redundancy or power strike.  Something got fried, and took up to 7 days.
   * OMPI core
   * OMPI devel/packagers
   * OMPI users/announce
@@ -497,23 +545,39 @@ PROPOSAL:
   * MTT users/devel
   * Do we want to move to a commercial hosting site? Would cost about $21/month, or about $250/year
     * https://www.mailmanhost.com/pricing/
-  * Additionally: The Mail Archive is going through some changes.  Unclear yet as to whether this will impact us or not
+* Additionally: The Mail Archive is going through some changes.  Unclear yet as to whether this will impact us or not
     * https://www.mail-archive.com/gossip@mail-archive.com/msg01586.html
-  * As of 4 Sep 2018, Open MPI has $575 in our account at SPI.
-* Remove orte-dvm and redirect users to PRRTE? (Ralph)
-* Debugger transition from MPIR to PMIx
-  * How to orchestrate it?
-* ABI-changing commit on master (after v4.0.x branch) which will affect future v5.0.x branch: https://github.com/open-mpi/ompi/commit/11ab621555876e3f116d65f954a6fe184ff9d522.
-  * Do we want to keep it?  It's a minor update / could easily be deferred.
+    * We imagine some Open Source friendly solution would also avail itself.
+
+* Ralph donated 3 years of hostgator (Expires July of next Year).
+   * When this runs out, move website to AWS.
+   * also hosting @openmpi.org emails for some developers.
+
+* As of 4 Sep 2018, Open MPI has $575 in our account at SPI.
+
+* How do we detect if mail server is down?
+* Could have an hourly cron that checks if latest commit is the same as the
+  last commit message.
+
+* Why don't we just move to AWS?
+  * It's non-zero work.  Lets just give mailman again, also $21/month is _CHEAP_
+  * This sounds good to pay $250/year
+
+## Slack
+* Jeff created open-mpi.slack.com workspace and invited us.
+
+
+=====
+
+# To Be Scheduled
+* ORTE support model
+  * See https://docs.google.com/document/d/1VwqUVAhkeJt7PmaQCBQpUXBYdy9Elg5m-TBzY-6lLQY/edit
+  * Should we remove ORTE from the Open MPI repo and make it a separate project?
+  * How do we resolve the "one package" philosophy we have embraced from day one?
+
 * Nathan/Brian: Vader bug cleanups
   * Want to strengthen the recent vader fixes to be fully bulletproof
-* Need vendors to reply to their issues on the github issue tracker
-* Fujitsu's status
-  * Fujitsu MPI for Post-K Computer
-  * Development Status in Fujitsu
-  * QA Activity in Fujitsu
+
 * openib: persistent error reported by multiple users
   * https://github.com/open-mpi/ompi/issues/5914
   * Feels like this should be easy to fix...?
-
-
