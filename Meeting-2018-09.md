@@ -39,6 +39,8 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 
 ## Done
 
+(Meeting minutes)[Meeting-Minutes-2018-09]
+
 * OFI (Libfabric):
      * Scalable endpoints support in MTL and BTL
      * Registering specialized communication functions based on provider capabilities 
