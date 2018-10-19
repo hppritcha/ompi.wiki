@@ -32,36 +32,6 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 
 # Agenda items
 
-## Any order / any day
-
-* [5.0.x roadmap](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
-* PMIx Roadmap
-  * Review of v3 and v4 features
-  * Outline changes in OMPI required to support them
-  * Outline changes for minimizing footprint (modex pointers instead of copies)
-  * Decide which features OMPI wants to use
-* Mail service (mailman, etc.) discussion - here are the lists we could consolidate down to:
-  * OMPI core
-  * OMPI devel/packagers
-  * OMPI users/announce
-  * OMPI commits
-  * HWLOC commits
-  * HWLOC devel/users/announce
-  * MTT users/devel
-  * Do we want to move to a commercial hosting site? Would cost about $21/month, or about $250/year
-    * https://www.mailmanhost.com/pricing/
-  * Additionally: The Mail Archive is going through some changes.  Unclear yet as to whether this will impact us or not
-    * https://www.mail-archive.com/gossip@mail-archive.com/msg01586.html
-  * As of 4 Sep 2018, Open MPI has $575 in our account at SPI.
-* Debugger transition from MPIR to PMIx
-  * How to orchestrate it?
-* ABI-changing commit on master (after v4.0.x branch) which will affect future v5.0.x branch: https://github.com/open-mpi/ompi/commit/11ab621555876e3f116d65f954a6fe184ff9d522.
-  * Do we want to keep it?  It's a minor update / could easily be deferred.
-* Need vendors to reply to their issues on the github issue tracker
-* openib: persistent error reported by multiple users
-  * https://github.com/open-mpi/ompi/issues/5914
-  * Feels like this should be easy to fix...?
-
 ## Didn't get to
 
 * Nathan/Brian: Vader bug cleanups
@@ -113,3 +83,30 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * [Fujitsu MPI](https://github.com/open-mpi/ompi/wiki/Meeting-2018-10-attachments/20181016_Fujitsu-OMPI-Dev-Meeting.pdf) for Post-K Computer
   * Development Status in Fujitsu [Going ARM](https://github.com/open-mpi/ompi/wiki/Meeting-2018-10-attachments/2018-09-Going-ARM-WS-Fujitsu-1.pdf)
   * QA Activity in Fujitsu
+* [5.0.x roadmap](https://github.com/open-mpi/ompi/wiki/5.0.x-FeatureList)
+* PMIx Roadmap
+  * Review of v3 and v4 features
+  * Outline changes in OMPI required to support them
+  * Outline changes for minimizing footprint (modex pointers instead of copies)
+  * Decide which features OMPI wants to use
+* Mail service (mailman, etc.) discussion - here are the lists we could consolidate down to:
+  * OMPI core
+  * OMPI devel/packagers
+  * OMPI users/announce
+  * OMPI commits
+  * HWLOC commits
+  * HWLOC devel/users/announce
+  * MTT users/devel
+  * Do we want to move to a commercial hosting site? Would cost about $21/month, or about $250/year
+    * https://www.mailmanhost.com/pricing/
+  * Additionally: The Mail Archive is going through some changes.  Unclear yet as to whether this will impact us or not
+    * https://www.mail-archive.com/gossip@mail-archive.com/msg01586.html
+  * As of 4 Sep 2018, Open MPI has $575 in our account at SPI.
+* Debugger transition from MPIR to PMIx
+  * How to orchestrate it?
+* ABI-changing commit on master (after v4.0.x branch) which will affect future v5.0.x branch: https://github.com/open-mpi/ompi/commit/11ab621555876e3f116d65f954a6fe184ff9d522.
+  * Do we want to keep it?  It's a minor update / could easily be deferred.
+* Need vendors to reply to their issues on the github issue tracker
+* openib: persistent error reported by multiple users
+  * https://github.com/open-mpi/ompi/issues/5914
+  * Feels like this should be easy to fix...?
