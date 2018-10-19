@@ -2,41 +2,13 @@
 
 (yes, the "2018 09" title on this wiki page is a bit of a lie -- cope)
 
-* 9am, Tuesday, Oct 16, 2018 - noonish Thursday, Oct 18, 2018.
-* Cisco buildings 2 and 3 (right next to each other), San Jose, CA, USA.
-  * Tuesday: [Cisco building 2](https://goo.gl/maps/QrU1PrSaHVp) (Google Maps link)
-    * ***NOTE 1:*** The Tuesday meeting is immediately after the weekly Webex.  You're welcome to show up after 7:30am US Pacific to be in the Cisco conference room for the weekly Webex.
-    * ***NOTE 2:*** There is no Lobby Ambassador in Cisco building 2.  You need to iMessage or SMS text Jeff Squyres, and I'll come escort you to the meeting room.
-  * Wednesday, Thursday: [Cisco building 3](https://goo.gl/maps/A16GYM1K9Ap) (Google Maps link)
-    * There is a Lobby Ambassador in Cisco building 3; they will alert me when you arrive (but iMessaging or SMS texting me wouldn't hurt, either).
-
-# Attendees
-
-Please put your name on this list if you plan to attend any/all of the meeting so that Jeff can register you for a Cisco guest badge+wifi.
-
-1. Jeff Squyres, Cisco
-1. Andrew Friedley, Intel
-1. Geoff Paulsen, IBM
-1. Howard Pritchard, LANL
-1. Edgar Gabriel, UH
-1. Shinji Sumimoto, Fujitsu
-1. Thomas Naughton, ORNL
-1. Matias Cabral, Intel (16th only)
-1. Neil Spruit , Intel (16th only)
-1. Brian Barrett, Amazon (16th only)
-1. Akshay Venkatesh, NVIDIA
-1. Xin Zhao, Mellanox
-1. Artem Polyakov, Mellanox
-1. George Bosilca, UTK
-1. Arm Thananon Patinyasakdikul, UTK
-
-# Agenda items
-
 ## Tues Oct 16 (to accommodate limited availability)
+
+[Meeting information / logistics page](Meeting-2018-09)
 
 ## OFI (Libfabric):
 * Intel presenting some slides on OFI MTL
-    * (pronounced _Oh_Ef_Eye_, or _Ooh_Fee_, or _Oh_Fie_)
+    * (pronounced _Oh_Eff_Eye_, or _Oh_Fee_, or _Oh_Fye_)
     * Added support for remote CQ data.
         * Not all providers support remote CQ data.
     * Affects MPI_Send/Isend/Irecv/Recv/Improbe/Iprobe
