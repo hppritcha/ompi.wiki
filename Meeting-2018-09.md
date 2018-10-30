@@ -81,6 +81,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
   * Case in point: https://github.com/open-mpi/ompi/issues/5260#issuecomment-421407400 (OMPI v3.0.x used with external PMIx 1.2.5, which resulted in some OMPI features not working).
 * Discuss memory utilization/scalability (ThomasN)
 * Mellanox/Xin: Performance optimization on OMPI/OSC/UCX multithreading
+  * [Optimizing Multithreading Performance (pptx)](https://raw.githubusercontent.com/wiki/open-mpi/ompi/Meeting-2018-10-attachments/20181017-osc-ucx-mt-perf.pptx)
 * Fujitsu's status
   * [Fujitsu MPI](https://github.com/open-mpi/ompi/wiki/Meeting-2018-10-attachments/20181016_Fujitsu-OMPI-Dev-Meeting.pdf) for Post-K Computer
   * Development Status in Fujitsu [Going ARM](https://github.com/open-mpi/ompi/wiki/Meeting-2018-10-attachments/2018-09-Going-ARM-WS-Fujitsu-1.pdf)
