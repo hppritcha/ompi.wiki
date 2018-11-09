@@ -42,6 +42,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 [Meeting minutes](Meeting-Minutes-2018-09)
 
 * OFI (Libfabric):
+     * [OFI Presentation](https://github.com/open-mpi/ompi/wiki/Meeting-2018-10-attachments/OMPI_OFI_2018_09.pdf)
      * Scalable endpoints support in MTL and BTL
      * Registering specialized communication functions based on provider capabilities 
          * m4 generated C code to avoid code duplication?
