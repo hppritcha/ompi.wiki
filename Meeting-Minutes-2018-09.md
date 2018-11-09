@@ -8,6 +8,7 @@
 
 ## OFI (Libfabric):
 * Intel presenting some slides on OFI MTL
+    * [OFI Presentation](https://github.com/open-mpi/ompi/wiki/Meeting-2018-10-attachments/OMPI_OFI_2018_09.pdf)
     * (pronounced _Oh_Eff_Eye_, or _Oh_Fee_, or _Oh_Fye_)
     * Added support for remote CQ data.
         * Not all providers support remote CQ data.
