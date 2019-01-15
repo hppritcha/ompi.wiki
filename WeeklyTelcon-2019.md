@@ -1,0 +1,12 @@
+Weekly Telcons in 2019
+==============================
+* [[Weekly Telcon Template|WeeklyTelconTemplate]]
+
+1. Taking the Minutes right in the same wiki page as the Agenda.
+   * Send out Agenda URL and WebEx info to devel-core the day before the meeting.
+1. If Anyone outside of devel-core would like to attend, please contact Jeff Squyres.
+
+Weekly Telcon Meeting Minutes (2019)
+====================================
+* [[WeeklyTelcon_20190108]
+* [[WeeklyTelcon_20190115]
