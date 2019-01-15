@@ -1,0 +1,1 @@
+Doodle poll to select the week of the next Open MPI dev meeting.  We're targeting April(ish), 2019: https://doodle.com/poll/vvvzwuiizy7mnx64
