@@ -50,7 +50,7 @@ Generic Git information:
 * [[Owners of each component (i.e., owner.txt file table)|ComponentOwners]]
 
 ## Weekly Telecon Agendas / Meetings
-
+* [[Weekly Telecons - 2019|WeeklyTelcon-2019]]
 * [[Weekly Telecons - 2018|WeeklyTelcon-2018]]
 * [[Weekly Telecons - 2017|WeeklyTelcon-2017]]
 * [[Weekly Telecons - 2016|WeeklyTelcon-2016]]
