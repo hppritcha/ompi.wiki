@@ -50,7 +50,7 @@ void yourcomponent_component_progress(void)
 Don't forget to initialize/cleanup the mutex!
 
 ## What NOT to do?
-Please refrain from blocking/waiting for the mutex in `component_progress()` as this will potentially stall every other component progression. You should **return immediately** if you cannot secure the mutex (use `TRYLOCK` as the example suggest).  The component that does not comply with this will be prosecuted. This is just a general suggestion. It is a bad practice and has nothing to do with this change.
+Please refrain from blocking/waiting for the mutex in `component_progress()` as this will potentially stall every other component progression. You should **return immediately** if you cannot secure the mutex (use `TRYLOCK` as the example suggest). If your component is doing that, please fix it. The component that does not comply with this will get called out and have to do trial by combat at the next meeting. Note that this is just a general suggestion. It is a bad practice and has nothing to do with this change.
 
 
 
