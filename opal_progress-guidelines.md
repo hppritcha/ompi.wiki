@@ -1,9 +1,9 @@
-Per discussion at OMPI dev meeting, we agreed to move forward to make `opal_progress()` multithreaded. This is the guideline to make your component in compliance with this change.
+Per discussion at [2018 OMPI dev meeting](https://github.com/open-mpi/ompi/wiki/Meeting-Minutes-2018-09), we agreed to move forward to make `opal_progress()` multithreaded. This is the guideline to make your component in compliance with this change.
 
-## What is this change?
-OMPI will not serialize call to `opal_progress()` anymore. This means your component's progress function might get invoked from multiple threads at the same time. This change allows every component to be more efficient in multithreaded scenario if they choose to (ie, parallelize your component by creating multiple working lanes). 
+## What will change?
+OMPI will not serialize calls to `opal_progress()` anymore. This means your component's progress function might get simultaneously invoked from multiple threads. This change allows a communication component to be more efficient in multithreaded scenario if they choose to (ie, parallelize your component by creating multiple working lanes). 
 
-At this state, we still serialize `opal_progress()` **to give grace period for the components to adjust**. We will be informing you via mailing list for the deadline that this change will take effect.
+At this stage, we still serialize `opal_progress()` **to give grace period for the components to adjust**. We will be informing you via mailing list for the deadline that this change will take effect.
 
 ## Do I have to modify my component?
 This depends on how your component works. Let's break it down.
