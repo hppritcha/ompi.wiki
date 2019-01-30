@@ -5,6 +5,9 @@ OMPI will not serialize calls to `opal_progress()` anymore. This means your comp
 
 At this stage, we still serialize `opal_progress()` **to give grace period for the components to adjust**. We will be informing you via mailing list for the deadline that this change will take effect.
 
+## What components are affected ?
+Not all OMPI MCA components will be affected by this change. Basically all communication components should be affected as well as any component that has registered a progress function. If your component works with timed triggers you might also be careful as the completion event might now be called from another thread, with opportunities for race conditions. 
+
 ## Do I have to modify my component?
 This depends on how your component works. Let's break it down.
 - If your component is **thread-safe**.
@@ -15,7 +18,7 @@ This depends on how your component works. Let's break it down.
 - If your component is **not thread-safe**.
   - Maybe it is time to make it so?
   - If you want your component to be compliance, **Yes, goto HOW**.
-  - If not, your component will have a bad time running in multithreaded mode. You might not care but someone will. Your component might create problem for others.
+  - If not, your component will have a hard time running in multithreaded mode. You might not care but someone will. Your component might create problem for others.
 
 ## How?
 Again, **this is the minimum requirement from the component**.
