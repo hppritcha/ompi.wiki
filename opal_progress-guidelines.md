@@ -15,7 +15,7 @@ This depends on how your component works. Let's break it down.
 - If your component is **not thread-safe**.
   - Maybe it is time to make it so?
   - If you want your component to be compliance, **Yes, goto HOW**.
-  - If not, your component will have a bad time.
+  - If not, your component will have a bad time running in multithreaded mode. You might not care but someone will. Your component might create problem for others.
 
 ## How?
 Again, **this is the minimum requirement from the component**.
