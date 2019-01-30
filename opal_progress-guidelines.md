@@ -49,8 +49,8 @@ void yourcomponent_component_progress(void)
 ```
 Don't forget to initialize/cleanup the mutex!
 
-## What NOT to do..
-Please refrain from blocking/waiting for the mutex as this will stall every component progression. The component that does not comply with this will be prosecuted.
+## What NOT to do?
+Please refrain from blocking/waiting for the mutex in `component_progress` as this will stall every other component progression. You should **return immediately** if you cannot secure the mutex. The component that does not comply with this will be prosecuted.
 
 
 
