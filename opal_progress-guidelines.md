@@ -24,7 +24,7 @@ This depends on how your component works. Let's break it down.
 Again, **this is the minimum requirement from the component**.
 
 - create a component mutex.
-- Do a trylock in your progress function.
+- Throw a **TRYLOCK** around your original `component_progress()`. **DO NOT USE LOCK.**
 
 ```c
 
