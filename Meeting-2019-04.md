@@ -1,19 +1,10 @@
-# Open MPI spring 2019 developer meeting
+# April 23-25, 2019
 
-* 9am, Tuesday, Apr 23, 2019 - noonish Thursday, Apr 25, 2019.
-* San Jose, CA (probably at Cisco)
+Location: San Jose, CA (probably at Cisco).
 
-# Attendees
-
-Please put your name on this list if you plan to attend any/all of the meeting so that Jeff can register you for a Cisco guest badge+wifi.
-
-1. Jeff Squyres, Cisco
-1. ...
-
-# Agenda items
-
-* MTT nightly testing
-* 5.0 planning:
-  * Release Managers
-  * Feature set
-* ...
+## Agenda Items:
+* How much MTT do we want to be running?
+   * If folks aren't going to be looking regularly, perhaps once a week would be more appropriate?
+   * How do we better present failure data to make analyzing results less off-putting?
+   * Any way we can help others learn how to setup and run MTT?
+* How do we get devs to set up to find and fix _*new*_ MTT errors?
