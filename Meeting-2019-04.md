@@ -1,5 +1,16 @@
-# April 23-25, 2019
+# Open MPI spring 2019 developer meeting
 
-Location: San Jose, CA (probably at Cisco).
+* 9am, Tuesday, Apr 23, 2019 - noonish Thursday, Apr 25, 2019.
+* San Jose, CA (probably at Cisco)
 
-More information soon.
+# Attendees
+
+Please put your name on this list if you plan to attend any/all of the meeting so that Jeff can register you for a Cisco guest badge+wifi.
+
+1. Jeff Squyres, Cisco
+1. ...
+
+# Agenda items
+
+* MTT nightly testing
+* ...
