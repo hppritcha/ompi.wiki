@@ -13,4 +13,7 @@ Please put your name on this list if you plan to attend any/all of the meeting s
 # Agenda items
 
 * MTT nightly testing
+* 5.0 planning:
+  * Release Managers
+  * Feature set
 * ...
