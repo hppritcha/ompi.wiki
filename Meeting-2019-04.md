@@ -1,6 +1,8 @@
 # April 23-25, 2019
 
-Location: San Jose, CA (probably at Cisco).
+* Location: [Cisco Building 2, San Jose, CA](https://goo.gl/maps/b7i2d3r335n)
+* Start: 9am US Pacific Time, Tuesday, April 23, 2019
+* End: noon US Pacific Time, Thursday, April 25, 2019
 
 ## Agenda Items:
 * How much MTT do we want to be running?
