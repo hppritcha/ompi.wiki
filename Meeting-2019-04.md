@@ -1,6 +1,6 @@
 # April 23-25, 2019
 
-* Location: [Cisco Building 2, San Jose, CA](https://goo.gl/maps/b7i2d3r335n)
+* Location: [Cisco Building 3, San Jose, CA](https://goo.gl/maps/QHCw3pKcoB22)
 * Start: 9am US Pacific Time, Tuesday, April 23, 2019
 * End: noon US Pacific Time, Thursday, April 25, 2019
 
