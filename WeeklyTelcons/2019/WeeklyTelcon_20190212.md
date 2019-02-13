@@ -53,7 +53,7 @@
 * Should resolve https://github.com/open-mpi/ompi/issues/6198 before releasing
 
 ### Review v3.1.x [Milestones v3.1.0](https://github.com/open-mpi/ompi/milestone/27)
-* Merging PRs this morniung
+* Merging PRs this morning
 * Create RC tomorrow.
 * Consider disabling pmix-new-shmem mca param. (see PMIx Issue 1114)
 * Should resolve https://github.com/open-mpi/ompi/issues/6198 before releasing
@@ -79,19 +79,19 @@
      And then we have the same risk profile as today.
    * PMIx handles this compatibilty issue, and detects versions inside and outside
      and adjust 
-   * We can not gaurantee this use case, but we can say we do a "Best Effort"
+   * We can not guarantee this use case, but we can say we do a "Best Effort"
      it's not just OOB, also OPAL Datatypes, messages we send, etc.  A whole bunch
    * If we start testing, people will expect we will fix if it breaks.
 
 ## v5.0.0
 * Schedule: Delaying post Summer ***
 * Discussion of schedule depends on scope discussion 
-   * if we want to seperate Orte out for that?  Would be a bit past summer.
+   * if we want to separate Orte out for that?  Would be a bit past summer.
    * Giles has a prototype of PRTE replacing ORTE
 * Want to open up release-manager elections.
    * Now that we're delaying, will decide at face2face.
 * Is anyone pushing for a Summer of 2019 schedule?
-   * It seems too agressive to everyone on the call
+   * It seems too aggressive to everyone on the call
    * One driver was to remove things to break ABI.
    * Not a bad idea to DO v5.0, but summer timing is bad.
    * Delaying would allow for switching to PRTE.
