@@ -4,6 +4,9 @@
 * Start: 9am US Pacific Time, Tuesday, April 23, 2019
 * End: noon US Pacific Time, Thursday, April 25, 2019
 
+## Attendees:
+* Ralph Castain, Intel
+
 ## Agenda Items:
 * How much MTT do we want to be running?
    * If folks aren't going to be looking regularly, perhaps once a week would be more appropriate?
@@ -13,3 +16,10 @@
 * Pick 5.0 RMs
 * Topic: move Open MPI Host Gator web site out to AWS
   * Because our pre-paid HG subscription is ending, so we might as well just move it over to AWS where we already have a PHP-enabled web site running.
+* Transition ORTE to PRRTE
+  * Gilles has a prototype - needs more work, testing
+  * How do we determine when to make the switch?
+* PMIx-based tools
+  * Ralph to provide status update
+* Resolve the "multiple OPALs" problem
+  * Brian to provide plan for git submodules
