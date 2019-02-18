@@ -14,8 +14,10 @@
    * Any way we can help others learn how to setup and run MTT?
 * How do we get devs to set up to find and fix _*new*_ MTT errors?
 * Pick 5.0 RMs
-* Topic: move Open MPI Host Gator web site out to AWS
-  * Because our pre-paid HG subscription is ending, so we might as well just move it over to AWS where we already have a PHP-enabled web site running.
+* Topic: move more Open MPI resources to AWS
+  * Move HostGator web site to AWS: Because our pre-paid HG subscription is ending, so we might as well just move it over to AWS where we already have a PHP-enabled web site running.
+  * Our DNS is hosted by ompiteam@gmail.com Google Domains: if we move it to AWS, SSL certificates become significantly easier.  Any downsides to this?
+  * Do we need to send any keys or something to SPI for "ownership" of our AWS account?
 * Transition ORTE to PRRTE
   * Gilles has a prototype - needs more work, testing
   * How do we determine when to make the switch?
