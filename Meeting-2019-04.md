@@ -8,6 +8,7 @@
 * Jeff Squyres, Cisco
 * Ralph Castain, Intel
 * Brian Barrett, AWS
+* Brice Goglin, Inria
 
 ## Agenda Items:
 * How much MTT do we want to be running?
