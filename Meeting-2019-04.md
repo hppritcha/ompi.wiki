@@ -10,6 +10,7 @@
 * Brian Barrett, AWS
 * Brice Goglin, Inria
 * Geoff Paulsen, IBM
+* George Bosilca, UTK
 
 #### Attending Remotely:
 * Josh Hursey - IBM (_Available from 8:30am-5pm Central_) (Added a :phone: icon next to the items I'd like to call in for, if possible)
