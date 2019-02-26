@@ -5,6 +5,7 @@
 * End: noon US Pacific Time, Thursday, April 25, 2019
 
 ## Attendees:
+* Jeff Squyres, Cisco
 * Ralph Castain, Intel
 * Brian Barrett, AWS
 
