@@ -6,6 +6,7 @@
 
 ## Attendees:
 * Ralph Castain, Intel
+* Brian Barrett, AWS
 
 ## Agenda Items:
 * How much MTT do we want to be running?
