@@ -99,7 +99,7 @@
   Need reading, and then vote, and another vote and another.
   So MPI Next would be in 2020 year.
   Language bindings, and some crazy proposals
-* Read MPI Forum link here: https://github.com/open-mpi/ompi/wiki/Meeting-Minutes-2018-03
+* Read MPI Forum link here: https://www.mpi-forum.org/
 
 ## face to face - 
 * how do we get more participation, and make MTT more meaningful?
