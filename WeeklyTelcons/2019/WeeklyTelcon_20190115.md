@@ -131,7 +131,7 @@
   * Pick a date first, and then figure out where.
   * Jeff will send out Doodle.
 * 
-* We have a new ibm-ompi SLACK channel for Open MPI developers.
+* We have a new open-mpi SLACK channel for Open MPI developers.
   * Not for users, just developers...
   * email Jeff If you're interested in being added.
 

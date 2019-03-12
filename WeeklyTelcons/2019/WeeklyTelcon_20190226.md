@@ -113,7 +113,7 @@
    * PMIx will be getting Python bindings about 80% done, summer?
 * Next week - March 4th is next MPI Forum (then June)
    * No Open MPI weekly web-ex next week.
-* We have a new ibm-ompi SLACK channel for Open MPI developers.
+* We have a new open-mpi SLACK channel for Open MPI developers.
   * Not for users, just developers...
   * email Jeff If you're interested in being added.
 

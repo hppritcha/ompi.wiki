@@ -97,7 +97,7 @@
 ### New topics
 * March 4th is next MPI Forum (then June)
 * 
-* We have a new ibm-ompi SLACK channel for Open MPI developers.
+* We have a new open-mpi SLACK channel for Open MPI developers.
   * Not for users, just developers...
   * email Jeff If you're interested in being added.
 
