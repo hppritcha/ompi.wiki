@@ -37,3 +37,5 @@
   * Ralph to provide status update
 * :phone: Resolve the "multiple OPALs" problem
   * Brian to provide plan for git submodules
+* Topic: Open MPI and containers
+  * low hanging fruit for improving interoperability with, e.g. Singulariy and Charliecloud?
