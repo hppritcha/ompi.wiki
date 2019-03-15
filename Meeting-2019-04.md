@@ -14,6 +14,7 @@
 * Shinji Sumimoto, Fujitsu
 * Harumi Kuno, HPE
 * Hunter Easterday, LANL
+* Artem Polyakov, Mellanox
 
 #### Attending Remotely:
 * Josh Hursey - IBM (_Available from 8:30am-5pm Central_) (Added a :phone: icon next to the items I'd like to call in for, if possible)
