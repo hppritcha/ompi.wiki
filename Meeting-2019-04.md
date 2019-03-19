@@ -4,6 +4,14 @@
 * Start: 9am US Pacific Time, Tuesday, April 23, 2019
 * End: noon US Pacific Time, Thursday, April 25, 2019
 
+
+***
+## NEW 03/19 - Should we Cancel this face-to-face!!!
+* It was discussed on our weekly call today(03/19) that there are not many items on the agenda, perhaps we don't need a face to face.  We will decide next week (03/26) if we will cancel this face to face.  Please make your thoughts known.
+![Should we Cancel this meeting?](http://rootsuccess.com/wp-content/uploads/2018/04/Cancel-meeting-short.png)
+***
+
+
 ## Attendees:
 * Jeff Squyres, Cisco
 * Ralph Castain, Intel
