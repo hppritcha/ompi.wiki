@@ -48,3 +48,4 @@
   * Brian to provide plan for git submodules
 * Topic: Open MPI and containers
   * low hanging fruit for improving interoperability with, e.g. Singulariy and Charliecloud?
+* Fujitsu's status (status report only)
