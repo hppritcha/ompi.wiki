@@ -4,7 +4,7 @@
 # ***CANCELLED***
 # ***CANCELLED***
 
-Turns out that we did not have enough working agenda items for this meeting.  So it has been canceled.
+Turns out that we did not have enough working agenda items for this meeting.  So this meeting has been canceled; see you all at the next one!
 
 # ***CANCELLED***
 # ***CANCELLED***
