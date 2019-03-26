@@ -1,9 +1,23 @@
 # April 23-25, 2019
 
-* Location: [Cisco Building 3, San Jose, CA](https://goo.gl/maps/QHCw3pKcoB22)
+# ***CANCELLED***
+# ***CANCELLED***
+# ***CANCELLED***
+
+Turns out that we did not have enough working agenda items for this meeting.  So it has been canceled.
+
+# ***CANCELLED***
+# ***CANCELLED***
+# ***CANCELLED***
+
+-------
+
+## Old information
+
+Just for archival purposes...
+
 * Start: 9am US Pacific Time, Tuesday, April 23, 2019
 * End: noon US Pacific Time, Thursday, April 25, 2019
-
 
 ***
 ## NEW 03/19 - Should we Cancel this face-to-face!!!
