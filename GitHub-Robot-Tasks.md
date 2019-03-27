@@ -5,6 +5,9 @@ This page documents the list of robots / GitHub apps that we'd like to build to 
     * Comment on ticket when no updates in 2 weeks, asking developers to update, if no label or 'State: Awaiting developer information'
     * Close ticket with note when in state 'State: Awaiting user information' for 1 week
     * when in state 'State: Awaiting merge to release branches' for more than 1 hour and no more 'Target: *' labels, remove 'State: Awaiting merge to release branches' label and close ticket
+    * **Jeff's thoughts on the above bullets**
+      * I'd like to add at least 1 week to each of the timeframes listed above.  I see the value of continually re-cerifying your interest, but sometimes 1 week just isn't enough (because of emergencies/fires at our "real" jobs, for example).
+      * Can there be some automation for adding/removing "Awaiting user information" / "Awaiting developer information"?  I've noticed that we're all terrible about adding/removing those manually.
 
 1. PR Lifecycle
     * For new PR, add label 'Target: <branch name>', where <branch name> is the target branch
