@@ -14,6 +14,9 @@ This page documents the list of robots / GitHub apps that we'd like to build to 
     * For PR, remove any labels 'Target: *' except for the one that is 'Target: <branch name>' (our developers like to add lots of targets
     * If PR has a "fixes" reference to a ticket, on merge, remove label 'Target: <branch name>' from the ticket
     * Add comment asking for change if there is a 'cherry picked from commit XXXX' in the commit and XXXX is not from master.
+      * **Jeff comment:** Maybe a little more fine-grained:
+        * If "cherry picked from commit XXXX" and XXXX does not exist anywhere, fail a CI test
+        * If "cherry picked from commit XXXX" and XXXX is not on master, ask for an explanation (or add a label that has to be removed by a human?)
 
 1. Block PRs in '⚠️ WIP-DNM!"
     * If there is a '⚠️ WIP-DNM!' label attached to a PR, block merging by failing CI test, otherwise pass CI test (we'll then make that a mandatory test for merge)
