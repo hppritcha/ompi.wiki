@@ -20,6 +20,7 @@ This page documents the list of robots / GitHub apps that we'd like to build to 
 
 1. Block PRs in '⚠️ WIP-DNM!"
     * If there is a '⚠️ WIP-DNM!' label attached to a PR, block merging by failing CI test, otherwise pass CI test (we'll then make that a mandatory test for merge)
+    * Pretty sure there's a Probot app to do this, but need to figure out how to make it run.
 
 1. Implement the DCO checker probot (signed-off-by checker)
     * Yes, we already have one, but it would be better if all the robots used the same infrastructure
