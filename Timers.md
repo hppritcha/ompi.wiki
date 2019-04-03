@@ -1,4 +1,4 @@
-A lot of discussions were made in [PR#3003](https://github.com/open-mpi/ompi/issues/3003) and related issues/PRs regarding timers used in Open MPI. This page marshals the information and explains the current implementation as of March, 2019 for Open MPI developers.
+A lot of discussions were made in the [issue#3003](https://github.com/open-mpi/ompi/issues/3003) and related issues/PRs regarding timers used in Open MPI. This page marshals the information and explains the current implementation as of March, 2019 for Open MPI developers.
 
 In this page, the word "timer" is defined as a function to give the current time. The time is expressed as an amount of time since a point in the past. In the MPI world, it can be used to implement the `MPI_WTIME` routine.
 
