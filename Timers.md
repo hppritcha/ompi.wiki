@@ -146,6 +146,8 @@ We need to trip the event library at some interval in the `opal_progress` functi
 
 # Current code
 
+As of Apr 2019 (HEAD [9bb8fd509b970d31232a430db73aa204b8a9b40d](https://github.com/open-mpi/ompi/commit/9bb8fd509b970d31232a430db73aa204b8a9b40d)).
+
 ## Macros defined by the `configure`
 
 - `OPAL_HAVE_CLOCK_GETTIME`  
