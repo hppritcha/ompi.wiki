@@ -25,3 +25,5 @@ This page documents the list of robots / GitHub apps that we'd like to build to 
 1. Implement the DCO checker probot (signed-off-by checker)
     * Yes, we already have one, but it would be better if all the robots used the same infrastructure
     * Basically, we want the DCO Probot app, but allowing the author emails to mismatch.  The person posting the PR's email should match the signed-off-by.
+
+1. Add CI for Absoft and NAG Fortran compilers.
