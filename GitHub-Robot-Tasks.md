@@ -26,4 +26,4 @@ This page documents the list of robots / GitHub apps that we'd like to build to 
     * Yes, we already have one, but it would be better if all the robots used the same infrastructure
     * Basically, we want the DCO Probot app, but allowing the author emails to mismatch.  The person posting the PR's email should match the signed-off-by.
 
-1. Add CI for Absoft and NAG Fortran compilers.
+1. Add CI for Absoft and NAG Fortran compilers (we have licenses from these vendors to allow us to do this).
