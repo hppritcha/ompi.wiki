@@ -94,7 +94,7 @@ Generic Git information:
 
 ## Administrative documents
 
-* [[Administrative rules|Admistrative-rules]]
+* [[Administrative rules|Administrative-rules]]
 
 ## Archived wiki pages 
 
