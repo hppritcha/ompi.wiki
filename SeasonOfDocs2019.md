@@ -17,8 +17,9 @@ development and maintenance both for end users as well as new developers has lag
 itself.  We have a number of documentation project ideas that may be of interest to participants in Google's Season of Docs.
 The proposed projects below are ranked in order complexity:
 
-Modernize the Open MPI FAQ pages
+Modernize the Open MPI [FAQ](https://www.open-mpi.org/faq/) pages
 -----
+
 
 Refactor the Open MPI [Contributing to Open MPI](https://www.open-mpi.org/community/contribute/) web pages
 -----
