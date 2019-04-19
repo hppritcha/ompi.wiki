@@ -20,9 +20,26 @@ The proposed projects below are ranked in order complexity:
 Modernize the Open MPI [FAQ](https://www.open-mpi.org/faq/) pages
 -----
 
+The project's FAQ pages are in need of significant modernization.  Among the issues with the FAQ pages currently are:
+
+* quite a lot of outdated content that either needs to be removed or updated.  We realize a lot of the content is pretty technical and would require a good deal of mentoring to get started
+* not easy to search.  It would be great if we could have the FAQ reorganized to be context based and have a query facility for faster lookup. 
+* improve FAQ portability to other web page organization and publishing schemes. 
+* FAQ like data has ended up on the project's GitHub [wiki pages](https://github.com/open-mpi/ompi/wiki).  This data should ideally be incorporated in a refactored FAQ.
+
+This project should be doable within the timeframe of **Season of Docs**.
 
 Refactor the Open MPI [Contributing to Open MPI](https://www.open-mpi.org/community/contribute/) web pages
 -----
 
+The contributing to the Open MPI web pages on the project's main website has also gotten dated.  A lot of content of interest to developers is now incorporated in a set of some loosely coupled [wiki pages](https://github.com/open-mpi/ompi/wiki) which are not that easy to navigate.  These deficiencies have contributed to the difficulty developers new to the Open MPI project have encountered trying to get up to speed on the code base and procedures for getting bug fixes and enhancements into the code base.
+
+This proposed project would focus on reworking the contributor section within the current Open MPI webpage framework to be more helpful to newbie Open MPI developers.  It should be doable within the timeframe of **Season of Docs**.
+
+
 Modernize the Open MPI web site
 -----
+
+The Open MPI web site is somewhat dated in appearance and organization.  It would be great if the project could have a more modern appearance.  For example, sister projects to Open MPI including [PMIx](https://pmix.org/) and  the middleware testing tool ([MTT])(https://open-mpi.github.io/mtt/) the Open MPI project uses have much more modern appearances.  
+
+This project would be too large to complete in the **Season of Docs** timeframe.  Rather than a completed website, the goal of this project would be to setup one or two proto-types of the web-site that members of the Open MPI project could evaluate.  The existing website has some significant functionality that would be need to be supportable by a proposed website framework.
